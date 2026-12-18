@@ -23,6 +23,7 @@ function oldCallEvent(id)
 end
 -- 对话默认确认。选择分支时按游戏菜单的初始光标（默认否）发送按键。
 function WaitKey()
+    if recording then delay(#keys>0 and 180 or 620) end
     return table.remove(keys,1) or VK_RETURN
 end
 local horizontal=ShowMenu2

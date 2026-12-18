@@ -14,6 +14,7 @@ from functools import lru_cache
 from pathlib import Path
 from threading import Lock
 
+import story_dump
 import test_game as game
 from story_routes import ROUTES, START
 
@@ -139,6 +140,11 @@ def main():
         action="store_true",
         help="模拟器仅省去画面显示和延时，保留按键和战斗结算",
     )
+    parser.add_argument(
+        "--dump",
+        action="store_true",
+        help="无窗口无外放，分别录制每条路线的双屏画面和声音",
+    )
     parser.add_argument("--list", action="store_true")
     parser.add_argument(
         "--host", action="store_true", help="Lua 5.4 无画面运行，默认使用 Azahar"
@@ -154,6 +160,8 @@ def main():
         if name not in ROUTES:
             parser.error(f"未知线路 {name}，用 --list 查看")
     cores = os.cpu_count() or 1
+    if args.dump and (args.host or args.fast):
+        parser.error("--dump 需要开启画面，不能与 --fast 或 --host 同用")
     if args.timeout <= 0:
         parser.error("--timeout 必须为正整数")
     if args.host and args.source_scripts:
@@ -171,7 +179,13 @@ def main():
     # 同一段 A* 只计算一次。锁仅覆盖生成路线，Lua 进程和模拟器仍并行运行。
     planning = Lock()
     if not args.host:
-        exe, core = game.emulator_paths()
+        if args.dump:
+            exe = story_dump.build(run)
+            core = os.environ.get(
+                "AZAHAR_CORE", game.ROOT / "build/mac-test/azahar_libretro.dylib"
+            )
+        else:
+            exe, core = game.emulator_paths()
         game.build_clzr.scripts(run / "expected")
 
     # 每个线程只负责启动和等待独立的 Lua / Azahar 进程，游戏状态不共享。
@@ -182,6 +196,7 @@ def main():
             work.mkdir()
             with planning:
                 probe = world.probe(name, args.host, args.fast)
+                probe = f"local recording={str(args.dump).lower()}\n" + probe
             if args.host:
                 (work / "probe.lua").write_text(probe, encoding="utf8")
                 with (work / "game.log").open("wb") as log:
@@ -206,7 +221,7 @@ def main():
                         tmp, run / "expected", probe, source_scripts=args.source_scripts
                     )
                     try:
-                        slot = game.boot(
+                        slot = (story_dump.capture if args.dump else game.boot)(
                             tmp, exe, core, "result.txt", timeout=args.timeout
                         )
                         shutil.copy(slot / "result.txt", work)
@@ -217,6 +232,10 @@ def main():
                 encoding="utf8" if args.host else "gbk", errors="replace"
             )
             lines = trace.splitlines()
+            if args.dump:
+                events = (work / "events.tsv").read_text().splitlines()
+                if [line.partition("\t")[2] for line in events] != lines:
+                    raise ValueError("录制事件与实际剧情不一致，请检查 events.tsv")
             # 开场事件 691 在进入测试循环前触发，随后应记录当前路线名。
             if name not in lines[:2]:
                 raise ValueError(f"测试结果与路线 {name} 不匹配，请检查 {work}")
@@ -262,6 +281,7 @@ def main():
         mode="host" if args.host else "azahar",
         jobs=jobs,
         seconds=elapsed,
+        dump=args.dump,
         fast=args.fast,
         source_scripts=args.source_scripts,
         covered=sorted(covered),

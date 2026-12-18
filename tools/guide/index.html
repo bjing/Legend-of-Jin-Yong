@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞狐双线与闯王宝藏 · 攻略目录</title>
+<style>
+*{box-sizing:border-box}body{margin:4vh auto;padding:0 3vw;max-width:1540px;color:#fff4dc;background:#0b1d25;font:16px/1.6 system-ui}
+h1{font:700 clamp(22px,3vw,42px) serif;margin:.35em 0 .7em}b,time{color:#ffcf82}main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px}video{width:100%;background:black;aspect-ratio:16/9}
+button,input,textarea{font:inherit;color:inherit;border:none;background:#17363e;padding:.48em .8em;border-radius:5px}
+button{cursor:pointer;text-align:left}nav button{background:transparent;width:100%}button:hover,button.active{background:#2d575d}
+time{font:16px monospace;margin-right:1em}textarea{width:100%;margin:.7em 0;height:19em;font-size:14px}
+p{color:#8ad3ca}input{width:min(100%,500px)}@media(max-width:820px){main{display:flex;flex-direction:column}nav{order:-1;max-height:220px;overflow:auto}}
+</style>
+<b>苍龙逐日　/　3DS 剧情攻略　01</b>
+<h1>飞狐双线与闯王宝藏</h1>
+<main><section>
+<video id="player" controls preload="metadata" playsinline src="飞狐双线与闯王宝藏.mp4"></video>
+<p>点选章节定位到实录片段。视频文件和本页需放在同一目录。</p>
+<h2>B 站简介</h2>
+<input id="bv" aria-label="BV 号或视频链接" placeholder="发布后粘贴 BV 号或视频链接，生成分段链接">
+<button id="copy">复制简介</button>
+<textarea id="text" aria-label="简介与时间索引" readonly></textarea>
+</section><nav id="toc" aria-label="章节"></nav></main>
+<script>
+const data=__GUIDE__;
+const player=document.querySelector('video'), input=document.querySelector('#bv'), box=document.querySelector('textarea');
+const buttons=data.chapters.map(([sec,title,stamp])=>{
+ const btn=document.createElement('button'), t=document.createElement('time');
+ t.textContent=stamp;btn.append(t,title);
+ btn.onclick=()=>{player.currentTime=sec};
+ document.querySelector('nav').append(btn);
+ return btn;
+});
+player.ontimeupdate=()=>buttons.forEach((b,i)=>b.classList.toggle('active',player.currentTime>=data.chapters[i][0]&&player.currentTime<(data.chapters[i+1]?.[0]??Infinity)));
+function update(){
+ const id=input.value.match(/BV[a-zA-Z0-9]{10}(?![a-zA-Z0-9])/);
+ box.value=data.intro+data.chapters.map(([sec,title,stamp])=>stamp+' '+title+(id?' https://www.bilibili.com/video/'+id[0]+'/?t='+sec:'')).join('\n');
+ document.querySelector('#copy').textContent='复制简介';
+}
+input.oninput=update;update();
+document.querySelector('#copy').onclick=async function(){
+ box.select();try{await navigator.clipboard.writeText(box.value);this.textContent='已复制'}catch{this.textContent='已全选，请手动复制'}
+}
+</script>
+</html>

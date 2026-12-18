@@ -1,0 +1,29 @@
+5.533	event 691 scene 70
+81.933	fox-evil
+81.967	step 36:729@234
+98.850	entered 36
+101.267	event 729 scene 36
+104.300	step -234
+104.333	step 0:1
+124.217	entered 0
+124.667	event 1 scene 0
+135.350	step p1
+135.383	step 3:3/y
+141.350	entered 3
+142.167	event 3 scene 3
+163.250	step q1
+163.283	step p72
+163.317	step 50:32
+190.733	entered 50
+191.267	event 32 scene 50
+201.267	step p4
+201.300	step 24:33
+220.150	entered 24
+220.183	event 33 scene 24
+230.717	battle 0 MP 9999
+238.917	hero skill 112 targets 1
+251.383	hero skill 112 targets 1
+256.567	battle 0 true ms 25887
+258.650	step +117
+258.683	world 1659 local 362 wins 0
+258.717	PASS

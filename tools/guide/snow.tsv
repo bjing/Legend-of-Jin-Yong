@@ -1,0 +1,80 @@
+5.550	event 691 scene 70
+81.950	snow
+81.983	step 36:729@234
+98.867	entered 36
+101.267	event 729 scene 36
+104.300	step -234
+104.333	step 0:1
+124.217	entered 0
+124.667	event 1 scene 0
+135.350	step p1
+135.383	step 3:3/n
+141.350	entered 3
+142.167	event 3 scene 3
+157.667	step p1
+157.700	step q72
+157.733	step 24:5
+169.850	entered 24
+169.883	event 5 scene 24
+179.133	battle 3 MP 9999
+187.467	hero skill 112 targets 4
+193.817	hero skill 112 targets 1
+197.083	battle 3 true ms 17973
+206.300	step 49:8
+206.400	event 7 scene 24
+219.417	entered 49
+219.917	event 8 scene 49
+238.533	step 50:10
+247.267	entered 50
+247.733	event 10 scene 50
+257.750	battle 1 MP 0
+268.017	hero skill 112 targets 1
+271.300	battle 1 true ms 13553
+282.333	battle 2 MP 9999
+290.650	hero skill 112 targets 1
+293.867	battle 2 true ms 11530
+294.600	step +199
+294.633	step +207
+294.667	step 49:11@207
+303.350	entered 49
+305.733	event 11 scene 49
+307.283	step -207
+307.317	step +204
+307.350	step 49:12
+307.400	event 12 scene 49
+313.200	step p2
+313.233	step 24:13@204
+326.617	entered 24
+328.817	event 13 scene 24
+365.500	step -204
+365.533	step q1
+365.567	step 24:15
+365.617	event 15 scene 24
+366.900	battle 4 MP 9989
+374.183	hero skill 112 targets 1
+377.400	battle 4 true ms 10494
+380.950	step 24:16
+381.017	event 16 scene 24
+389.033	step p1
+389.067	step +136
+389.100	step +227
+389.133	step 85:20
+406.783	entered 85
+407.433	event 20 scene 85
+407.500	battle 5 MP 9999
+415.950	hero skill 112 targets 3
+423.100	hero skill 112 targets 2
+426.333	battle 5 true ms 18850
+426.433	step 85:21
+427.583	event 21 scene 85
+427.650	battle 6 MP 9999
+436.050	hero skill 112 targets 4
+445.500	hero skill 112 targets 3
+453.150	hero skill 112 targets 3
+456.350	battle 6 true ms 28745
+456.450	step 85:18@202
+459.367	event 18 scene 85
+459.900	step 85:19
+460.250	event 19 scene 85
+461.033	world 2001 local 664 wins 3,1,2,4,5,6
+461.067	PASS

@@ -44,3 +44,31 @@ Azahar 需要 RetroArch、Azahar 核心、ctrtool、makerom、苍龙 CIA 和 bui
 [本机后端](walk_host.lua) 用 Lua 模拟地图和内存接口，固定随机种子，跳过显示、音频和对白文本。适合快速检查剧情逻辑，无法验证 3DS 原生接口或画面。Azahar 也由 Lua 注入按键，无需人工操作。
 
 当前清单包含十四天书的 26 条分线、17 条支线和 1 条单档通关路线。逐格覆盖取决于路线清单。所有 1087 个事件的指令测试由 [clzr_events.lua](clzr_events.lua) 单独完成，其中模拟的条件分支不能证明该事件在地图上可达。
+
+## 无窗口并发录制
+
+macOS 下加 `--dump`。需要本机 C 编译器、FFmpeg、Azahar libretro 动态库和上述 CIA 构建工具。默认核心在 build/mac-test/azahar_libretro.dylib，也可设置 AZAHAR_CORE。这个模式不启动 RetroArch，不创建显示窗口或打开音频设备，不录桌面或麦克风。不能和 `--fast`、`--host` 同用。省略路线名会录制全部已登记路线，长线需预留磁盘空间，必要时增大超时。
+
+```sh
+# 飞狐攻略需要的两路素材，snow 包含飞狐正线
+python3 tools/test_fox_walk.py --dump --source-scripts -j 2 snow fox-evil
+
+# 全套并发录制
+python3 tools/test_fox_walk.py --dump --source-scripts -j 8 --timeout 14400
+```
+
+[录制进程](../tools/azahar_dump.c) 从软件渲染回调读双屏，从同一个核心的音频回调读立体声，以采样数计时。每个进程的 HOME、存档、ROM、视频管道和临时音频单独创建。缺帧、完全静音、时间轴与游戏事件不符或编码失败会报错，不回退到桌面播放。每条路线输出以下文件。
+
+- capture.mp4 保存上下两屏 400×480、30 fps、H.264 和 AAC 双声道。
+- events.tsv 每行记录录像秒数和游戏动作，可按 event、battle、entered 查找剪辑点。
+- result.txt、game.log 和 dump.log 用于复查路线、加载过程和编码。
+
+## 复剪第一期攻略
+
+[飞狐剪辑脚本](../tools/guide/fox.py) 使用 macOS 系统字体、Python 的 OpenCV、Pillow 和 NumPy，以及 FFmpeg。两条路线必须在同一批中录制。解说分句见 [fox.json](../tools/guide/fox.json)，配音目录按从 0 起算的 段号-句号.wav 命名。剪辑脚本按参考时间表和实录事件重新定位镜头，重录后仍应检查战斗和道具弹窗是否对齐。
+
+```sh
+python3 tools/guide/fox.py build/clzr/story-批次号 build/guide/voice build/guide/out
+```
+
+输出的 MP4 自带章节。章节导航.html 和成片放在一起，打开网页可以手动跳转。发布后在页面输入 BV 号生成带时间参数的链接。也可在剪辑命令后加 `--index-only --bv 实际BV号` 重新生成索引文本。B 站端的章节展示和跳转需在投稿后确认。
