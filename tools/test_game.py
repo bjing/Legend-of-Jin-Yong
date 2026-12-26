@@ -89,7 +89,7 @@ def boot(work, executable, core, marker, timeout=180):
                     proc.kill()
 
 
-def prepare_probe(work, expected, probe, *, source_scripts=False):
+def prepare_probe(work, expected, probe, *, source_scripts=False, engine=None):
     rom = work / "romfs"
     with (work / "extract.log").open("wb") as log:
         subprocess.run([tool("ctrtool"), "--romfsdir=" + str(rom), "--exefsdir=" + str(work / "exefs"),
@@ -105,9 +105,19 @@ def prepare_probe(work, expected, probe, *, source_scripts=False):
     rsf = (ROOT / "meta/jy.rsf").read_text().replace("0x1985", "0x1986").replace("build/romfs", rom.as_posix())
     (work / "test.rsf").write_text(rsf)
     subprocess.run([tool("makerom"), "-f", "cxi", "-o", str(work / "probe.cxi"), "-elf",
-                    str(ROOT / "build/clzr/engine.elf"), "-rsf", str(work / "test.rsf"),
+                    str(engine or ROOT / "build/clzr/engine.elf"), "-rsf", str(work / "test.rsf"),
                     "-icon", str(work / "exefs/icon.bin"), "-banner", str(work / "exefs/banner.bin"),
                     "-target", "t"], check=True)
+    if engine:
+        # 录制指定发行版时直接核对可执行段，防止新版资源误配旧引擎。
+        import hashlib
+        with (work / "verify.log").open("wb") as log:
+            subprocess.run([tool("ctrtool"), "--exefsdir=" + str(work / "verify"),
+                            str(work / "probe.cxi")], stdout=log, check=True)
+        code = (work / "exefs/code.bin").read_bytes()
+        if code != (work / "verify/code.bin").read_bytes():
+            raise ValueError("测试引擎与 CIA 中的 code.bin 不相同")
+        (work / "engine.log").write_text("code.bin SHA256 " + hashlib.sha256(code).hexdigest())
     saves = work / "saves"
     saves.mkdir()
     (work / "retroarch.cfg").write_text(f'savefile_directory = "{saves.as_posix()}"\n'

@@ -169,6 +169,9 @@ def main():
         action="store_true",
         help="无窗口无外放，分别录制每条路线的双屏画面和声音",
     )
+    parser.add_argument(
+        "--engine", type=Path, help="指定与 CIA 可执行段一致的发行版引擎 ELF"
+    )
     parser.add_argument("--list", action="store_true")
     parser.add_argument(
         "--host", action="store_true", help="Lua 5.4 无画面运行，默认使用 Azahar"
@@ -184,6 +187,8 @@ def main():
         if name not in ROUTES:
             parser.error(f"未知线路 {name}，用 --list 查看")
     cores = os.cpu_count() or 1
+    if args.engine and (args.host or args.source_scripts):
+        parser.error("--engine 核验发行版时不能使用 --host 或 --source-scripts")
     if args.dump and (args.host or args.fast):
         parser.error("--dump 需要开启画面，不能与 --fast 或 --host 同用")
     if args.timeout <= 0:
@@ -255,7 +260,11 @@ def main():
                 with tempfile.TemporaryDirectory(dir=work) as tmp:
                     tmp = Path(tmp)
                     game.prepare_probe(
-                        tmp, run / "expected", probe, source_scripts=args.source_scripts
+                        tmp,
+                        run / "expected",
+                        probe,
+                        source_scripts=args.source_scripts,
+                        engine=args.engine,
                     )
                     try:
                         slot = (story_dump.capture if args.dump else game.boot)(

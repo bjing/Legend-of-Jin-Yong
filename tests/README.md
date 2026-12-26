@@ -66,7 +66,12 @@ python3 tools/test_fox_walk.py --dump --source-scripts -j 2 snow fox-evil
 
 # 全套并发录制
 python3 tools/test_fox_walk.py --dump --source-scripts -j 8 --timeout 14400
+
+# 单档录到结局。示例使用 v0.7 构建时留存的 ELF，根目录 CIA 也要对应同一版本。
+python3 tools/test_fox_walk.py --dump --engine build/map-delta/compile/game/build/clzr/engine.elf --timeout 14400 campaign
 ```
+
+录制发行版时可用 `--engine` 指定对应的 ELF。启动前会逐字节比对临时测试包和根目录 `canglong-zhuri-3ds.cia` 的 `code.bin`，匹配后把 SHA-256 写入路线目录的 `engine.log`。此模式保留 CIA 的资源和脚本，仅在临时副本追加自动操作脚本，不能和 `--host` 或 `--source-scripts` 同用。
 
 [录制进程](../tools/azahar_dump.c) 从软件渲染回调读双屏，从同一个核心的音频回调读立体声，以采样数计时。每个进程的 HOME、存档、ROM、视频管道和临时音频单独创建。缺帧、完全静音、时间轴与游戏事件不符或编码失败会报错，不回退到桌面播放。每条路线输出以下文件。
 
