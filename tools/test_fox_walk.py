@@ -4,6 +4,7 @@ import argparse
 import heapq
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -20,6 +21,23 @@ from story_routes import ROUTES, START
 
 # 无外景入口的子地图要从父地图的跳转口进入。
 PARENT = {13: 11, 14: 15, 88: 86, 89: 87, 28: 93, 42: 99, 81: 57, 82: 55, 83: 95}
+
+
+def party_cases():
+    # 以剧情脚本为准，独立于菜单配置，漏配的人也必须参加测试。
+    pairs = []
+    recruits = set()
+    for path in (game.build_clzr.MOD / "script/oldevent").glob("oldevent_*.lua"):
+        script = path.read_text(encoding="utf8")
+        event = int(path.stem.split("_")[1])
+        recruits.update(map(int, re.findall(r"instruct_10\(\s*(\d+)", script)))
+        if 100 <= event < 200 and event % 2 == 0:
+            pid = int(re.search(r"instruct_21\(\s*(\d+)", script)[1])
+            pairs.append((event, pid))
+    # 乔峰只在终局钓鱼岛参战，不能从大地图遣回小村。
+    assert len(pairs) == len({pid for _, pid in pairs}) == 50
+    assert recruits == {pid for _, pid in pairs} | {50}
+    return ",".join(f"{{{event},{pid}}}" for event, pid in sorted(pairs))
 
 
 class World:
@@ -105,6 +123,8 @@ class World:
                 key = pos * 128 + dest
                 pos, roads[key] = self.path(pos, dest)
             current = -1 if step in ("93:784", "55:801") else scene
+        if name == "party":
+            _, roads[pos * 128 + 70] = self.path(pos, 70)
         header = (
             f"local fast={str(fast).lower()}\n"
             + "local roads={\n"
@@ -118,7 +138,11 @@ class World:
         )
         header += f'local routeName,book,host="{name}",{book},{str(host).lower()}\n'
         header += f'local itinerary="{" ".join(steps)}"\n'
-        return header + (game.ROOT / "tests/fox_walk.lua").read_text(encoding="utf8")
+        probe = header + (game.ROOT / "tests/fox_walk.lua").read_text(encoding="utf8")
+        if name == "party":
+            probe += "\nlocal cases={" + party_cases() + "}\n"
+            probe += (game.ROOT / "tests/party.lua").read_text(encoding="utf8")
+        return probe
 
 
 def main():
@@ -175,6 +199,19 @@ def main():
     run = Path(tempfile.mkdtemp(dir=base, prefix="story-"))
     print(run, flush=True)
     print(f"{len(names)} 条路线，并发 {jobs}", flush=True)
+    if args.host and not args.routes:
+        for edition in ("clzr", "original"):
+            subprocess.run(
+                [
+                    shutil.which("lua5.4") or "lua",
+                    "tests/walk_host.lua",
+                    "--scenes",
+                    edition,
+                ],
+                cwd=game.ROOT,
+                timeout=args.timeout,
+                check=True,
+            )
     world = World()
     # 同一段 A* 只计算一次。锁仅覆盖生成路线，Lua 进程和模拟器仍并行运行。
     planning = Lock()

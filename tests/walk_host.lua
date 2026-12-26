@@ -1,7 +1,9 @@
 -- 无画面回归后端（Lua 5.4）。用内存模拟 3DS 的 Byte 和地图 API。
 -- 沿用正式 Lua 的移动、菜单、事件、战斗 AI、伤害和奖励逻辑，不预置剧情标志。
-local root="mods/clzr/"
-SavePath=arg[2].."/"
+local scenes=arg[1]=="--scenes"
+local original=scenes and arg[2]=="original"
+local root=original and "" or "mods/clzr/"
+SavePath=scenes and "" or arg[2].."/"
 CONFIG={Type=0,Rotate=0,Width=400,Height=240,XScale=18,YScale=9,FastShowScreen=0,
     OSCharSet=0,ScriptPath=root.."script/",OldEventPath=root.."script/oldevent/",
     DataPath=root.."data/",SoundPath="",PicturePath="",SkipLegacyImport=true}
@@ -42,8 +44,9 @@ Byte.setu16=Byte.set16
 function Byte.getstr(t,i,n) return t[i] or t.raw:sub(i+1,i+n):match("^[^%z]*") end
 function Byte.setstr(t,i,n,v) t[i]=v:sub(1,n) end
 local data=CONFIG.DataPath
-local S={raw=read(data.."save/allsin.grp")}
-local D={raw=read(data.."save/alldef.grp")}
+local template=original and data or data.."save/"
+local S={raw=read(template.."allsin.grp")}
+local D={raw=read(template.."alldef.grp")}
 local M={}
 for i,name in ipairs({"earth","surface","building","buildx","buildy"}) do
     M[i-1]={raw=read(data..name..".002")}
@@ -80,12 +83,17 @@ IncludeFile()
 SetGlobalConst()
 SetGlobal()
 SetModify()
-CC.R_IDXFilename[0]=data.."save/ranger.idx"
-CONFIG.DataPath=data.."save/"
+CC.R_IDXFilename[0]=template.."ranger.idx"
+CONFIG.DataPath=template
 -- 源文件对白未生成运行时字节索引。跳过纯显示，不跳过选择和事件分支。
 ReadTalk=function(id) return tostring(id) end
 DrawSMap=noop
 WarDrawMap=noop
+if scenes then
+    LoadRecord(0)
+    dofile("tests/scene_transitions.lua")
+    return
+end
 dofile(arg[1])
 math.randomseed(42)
 NewGame()

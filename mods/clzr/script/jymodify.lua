@@ -15,9 +15,78 @@
 
 
 
+-- 两个阶段的郭靖共享一个队伍名额，但离队和重招必须沿用当前阶段的人物编号。
+local function teamIdentity(id)
+    return id==55 and 30 or id
+end
+
+local function repairParty()
+    -- 同一编号重复时只压紧队伍，不卸下仍在队中的装备。
+    local active={[0]=true}
+    local nextSlot=2
+    local firstGuo
+    for i=2,CC.TeamNum do
+        local id=JY.Base["队伍"..i]
+        if id>=0 and not active[id] then
+            active[id]=true
+            if teamIdentity(id)==30 and not firstGuo then firstGuo=id end
+            JY.Base["队伍"..nextSlot]=id
+            nextSlot=nextSlot+1
+        end
+    end
+    for i=nextSlot,CC.TeamNum do JY.Base["队伍"..i]=-1 end
+    -- 旧版串号产生的第二个郭靖有独立装备。保留先入队的郭靖，按正常离队释放另一人的装备。
+    if active[30] and active[55] then instruct_21(firstGuo==30 and 55 or 30) end
+    if firstGuo then active[30],active[55]=true,true end
+
+    -- 旧档里霍都可能漏登记，或和宋青书覆盖了同一候战格。清除小村记录前先核对招募证据。
+    local reserve=GetD(104,70,2)
+    if GetD(104,86,2)==0 and (reserve==985 or active[84] or GetD(70,34,2)==183) then
+        instruct_3(104,86,1,0,985,0,0,7016,7016,7016,-2,-2,-2)
+    end
+    if reserve==985 then
+        if active[82] or GetD(70,54,2)==179 then
+            instruct_3(104,70,1,0,983,0,0,7040,7040,7040,-2,-2,-2)
+        else
+            instruct_3(104,70,0,0,0,0,0,0,0,0,-2,-2,-2)
+        end
+    end
+
+    -- 小村重招事件紧随各自的离队事件。只清理仍在队中的人，保留其他剧情事件。
+    local stale={}
+    for _,entry in ipairs(CC.PersonExit) do
+        if active[entry[1]] then stale[entry[2]+1]=true end
+    end
+    for slot=0,CC.DNum-1 do
+        local event=GetD(70,slot,2)
+        -- 初始数据在梅超风的位置多放了一个隐形胡斐，剧情启用的梅超风使用事件 171。
+        if stale[event] or (slot==59 and event==101) then
+            instruct_3(70,slot,0,0,0,0,0,0,0,0,-2,-2,-2)
+        end
+    end
+end
+
 --对jymain的修改，以及增加新的物品函数和场景事件函数。
 --注意这里可以定义全程变量。
 function SetModify()
+    local join=instruct_10
+    instruct_10=function(id)
+        for i=1,CC.TeamNum do
+            if teamIdentity(JY.Base["队伍"..i])==teamIdentity(id) then return end
+        end
+        return join(id)
+    end
+
+    JY.AfterLoadRecord=function()
+        repairParty()
+        -- 闯王宝藏第二座洞的军刀机关误挂在对话栏。新游戏和旧档只修复尚未开启的原机关。
+        local scene,slot=84,8
+        if GetD(scene,slot,2)==18 and GetD(scene,slot,3)==0
+            and GetD(scene,slot,9)==20 and GetD(scene,slot,10)==21 then
+            SetD(scene,slot,2,0)
+            SetD(scene,slot,3,18)
+        end
+    end
 
    --这是一个定义函数的例子。这里重新修改主菜单中的系统菜单，增加在游戏运行中控制音效的功能。
    --原来只能在jyconst.lua中通过参数在运行前控制，不能做到实时控制。

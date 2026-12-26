@@ -217,6 +217,28 @@ local function portal(id)
     assert(JY.SubScene==id,"portal blocked "..id)
     press(-1)
 end
+local function leaveScene()
+    local id=JY.SubScene
+    local s=JY.Scene[id]
+    local exit=({[94]=2,[56]=3})[id] or 1
+    walk(s["出口X"..exit],s["出口Y"..exit])
+    press(-1)
+    assert(JY.Status==GAME_MMAP,"exit blocked "..id)
+    -- 出口可能落在可站立的入口格。下一帧立刻走开会掩盖自动回场景的问题。
+    local x,y=position()
+    for i=1,3 do
+        press(-1)
+        assert(JY.Status==GAME_MMAP and JY.SubScene==-1,"idle re-entry "..id)
+        assert(JY.Base["人X"]==x and JY.Base["人Y"]==y,"moved on idle "..id)
+    end
+end
+local function dismissMember(id)
+    assert(instruct_16(id),"absent "..id)
+    dismiss=id
+    press(VK_ESCAPE)
+    dismiss=nil
+    assert(not instruct_16(id),"still in team "..id)
+end
 local releases={}
 local function visit(id)
     if id==JY.SubScene then return end
@@ -226,19 +248,10 @@ local function visit(id)
     end
     local dest=parents[id] or id
     if JY.SubScene~=dest then
-        if JY.Status==GAME_SMAP then
-            local s=JY.Scene[JY.SubScene]
-            local exit=({[94]=2,[56]=3})[JY.SubScene] or 1
-            walk(s["出口X"..exit],s["出口Y"..exit])
-            press(-1)
-        end
+        if JY.Status==GAME_SMAP then leaveScene() end
         assert(JY.Status==GAME_MMAP,"exit blocked")
         for _,id in ipairs(releases) do
-            assert(instruct_16(id),"absent "..id)
-            dismiss=id
-            press(VK_ESCAPE)
-            dismiss=nil
-            assert(not instruct_16(id),"still in team "..id)
+            dismissMember(id)
         end
         releases={}
         local x,y=position()
@@ -274,6 +287,7 @@ local function trigger(event,thing)
     end
     error("inactive event "..event.." scene "..scene)
 end
+local testParty
 local function run()
     -- 只强化测试主角。其他人物、任务物品、开门条件和胜负由游戏处理。
     local p=JY.Person[0]
@@ -284,7 +298,9 @@ local function run()
     p["武功1"],p["武功等级1"]=areaSkill,900
     p["左右互搏"]=1
     -- 仅高品德支线调整主角品德，不改 NPC 和剧情标志。
-    if routeName=="wudang" or routeName=="xuzhu" then p["品德"]=100 end
+    if routeName=="wudang" or routeName=="xuzhu" or routeName=="party-guo" then
+        p["品德"]=100
+    end
     if routeName=="wudang" then
         p["生命最大值"],p["生命"]=5,5
         p["攻击力"],p["防御力"],p["轻功"]=150,0,1
@@ -294,10 +310,22 @@ local function run()
     assert(has(234) and seen[691])
     for step in itinerary:gmatch("%S+") do
         log("step "..step)
-        local op,n=step:match("^([+pqd%-])(%d+)$")
+        -- 霍都只接受品德低于 30 的主角。
+        if (routeName=="party-reserve" or routeName=="party-final") and step:match("^60:589/") then
+            p["品德"]=10
+        end
+        local op,n=step:match("^([+pqdm%-])(%d+)$")
         if op then
             n=tonumber(n)
             if op=="d" then releases[#releases+1]=n
+            elseif op=="m" then
+                for i=1,CC.MyThingNum do
+                    if JY.Base["物品"..i]==CC.MoneyID then
+                        JY.Base["物品数量"..i]=n
+                        break
+                    end
+                end
+                assert(instruct_31(n) and not instruct_31(n+1),step)
             elseif op=="p" or op=="q" then assert(instruct_16(n)==(op=="p"),step)
             else assert(has(n)==(op=="+"),step) end
         else
@@ -313,8 +341,24 @@ local function run()
             assert(#answers==0,"unused choice "..step)
         end
     end
+    if testParty then testParty() end
+    if routeName=="party-reserve" then
+        assert(GetD(104,70,2)==983 and GetD(104,86,2)==985,"reserve overwritten")
+    end
     if book==0 then assert(JY.Status==GAME_END,"ending not reached")
     elseif book>0 then assert(has(book),"missing book "..book) end
+    if book==145 then
+        leaveScene()
+        if routeName=="snow" then
+            press(VK_DOWN)  -- 被山挡住，停在洞口
+            press(-1)
+            assert(JY.Status==GAME_MMAP and JY.Base["人X"]==45 and JY.Base["人Y"]==34)
+            move(3)
+            move(2)
+            assert(JY.Status==GAME_SMAP and JY.SubScene==85,"cannot re-enter cave")
+            leaveScene()
+        end
+    end
     if book==144 then
         assert(has(225) or has(226) or has(227))
         assert(table.concat(wins,",")==(routeName=="fox-good" and "3,1,2,4" or "0"))

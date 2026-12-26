@@ -65,7 +65,20 @@ local function testEvent(id, words)
                 error(string.format("event %d, word %d, choices '%s': %s", id, pc-1, path, message))
             end
         end
+        -- 原始 589 漏登记霍都，590 把他放在宋青书的 70 号位。严格核对修正后的整条指令。
+        local registered=false
         dispatch = function(op, ...)
+            if (id==589 and pc==139 or id==590 and pc==96) and not registered then
+                check(op==3 and table.concat({...},",")=="104,86,1,0,985,0,0,7016,7016,7016,-2,-2,-2",
+                      "incorrect Huo Du reserve")
+                registered=true
+                if id==590 then
+                    check(table.concat(words,",",pc,pc+13)=="3,104,70,1,0,985,0,0,7040,7040,7040,-2,-2,-2",
+                          "unexpected original instruction")
+                    pc=pc+14
+                end
+                return
+            end
             check(words[pc] == op, string.format("expected opcode %s, got %d", tostring(words[pc]), op))
             local n = widths[op]
             check(select("#", ...) == n, "incorrect operand count")

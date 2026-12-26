@@ -585,7 +585,11 @@ function Game_MMap()      --主地图
     local base=JY.Base
     local blocked=not RemakeEnabled() and base["乘船"]==0 and isWater(x,y)
         and (x~=base["船X"] or y~=base["船Y"])
-    JY.SubScene=blocked and -1 or CanEnterScene(x,y)
+    -- 出场后可能仍站在入口格。只检查方向键指向的新格，建筑入口仍可从邻格触发。
+    JY.SubScene=-1
+    if direct~=-1 and not blocked and (x~=base["人X"] or y~=base["人Y"]) then
+        JY.SubScene=CanEnterScene(x,y)
+    end
     if not blocked and lib.GetMMap(x,y,3)==0 and lib.GetMMap(x,y,4)==0 then
         base["人X"],base["人Y"]=x,y
     end
@@ -1906,6 +1910,7 @@ function LoadRecord(id)       -- 读取游戏进度
     end
 
     lib.LoadSMap(recordPath(dir, CC.S_Filename[id]),CC.TempS_Filename,JY.SceneNum,CC.SWidth,CC.SHeight,recordPath(dir, CC.D_Filename[id]),CC.DNum,11);
+    if JY.AfterLoadRecord then JY.AfterLoadRecord() end
 	collectgarbage();
 
 	lib.Debug(string.format("Loadrecord time=%d",lib.GetTime()-t1));

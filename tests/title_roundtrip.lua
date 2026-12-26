@@ -74,12 +74,31 @@ end
 local originalSave = SaveRecord
 function SaveRecord(id)
     assert(id==1 and not secondBoot)
+    -- 模拟旧版未开门的存档：军刀事件误填在对话栏。
+    assert(GetD(84,8,2)==0 and GetD(84,8,3)==18)
+    SetD(84,8,2,18)
+    SetD(84,8,3,0)
+    -- 旧版误招另一个阶段的郭靖，胡斐也被重复加入。李沅芷在小村等候，不能删掉。
+    for i,id in ipairs({0,30,1,55,1,35}) do JY.Base["队伍"..i]=id end
+    SetD(70,13,2,147)
+    SetD(70,1,2,199)
+    SetD(70,54,2,179)
+    SetD(104,70,2,985) -- 霍都覆盖了宋青书
     snapshot("before")
     originalSave(id)
 end
 function Game_Cycle()
     if secondBoot then
         assert(JY.Status==GAME_FIRSTMMAP)
+        for i,id in ipairs({0,30,1,35,-1,-1}) do assert(JY.Base["队伍"..i]==id) end
+        assert(GetD(70,13,2)==0 and GetD(70,1,2)==199)
+        assert(GetD(84,8,2)==0 and GetD(84,8,3)==18)
+        assert(GetD(104,70,2)==983 and GetD(104,86,2)==985)
+        -- 已经开过的门重新读档后不能恢复机关。
+        SetD(84,8,3,0)
+        originalSave(2)
+        LoadRecord(2)
+        assert(GetD(84,8,2)==0 and GetD(84,8,3)==0)
         snapshot("after")
     else
         assert(JY.Status==GAME_SMAP)
