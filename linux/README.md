@@ -40,6 +40,27 @@ build/linux/original/engine    # or build/linux/clzr/engine
 
 The 3DS bottom screen (map, zoom, restart button, editor) is not ported.
 
+## AppImage
+
+```sh
+make -C linux appimage
+```
+
+This writes one self-contained file per edition to `build/appimage/`:
+
+```
+jinyong-legend-v<version>-x86_64.AppImage
+canglong-zhuri-v<version>-x86_64.AppImage
+```
+
+Run one directly (`./jinyong-legend-v0.7.5-x86_64.AppImage`). `JY_SCALE` and
+the save locations work as above.
+
+- Needs x86-64 Linux with glibc 2.34 or newer, such as Ubuntu 22.04 or later.
+- SDL and Lua are bundled. Desktop basics come from the system: ALSA
+  (`libasound`), the Wayland client library and Mesa's `libgbm`.
+- Without FUSE, add `--appimage-extract-and-run`.
+
 ## Sanitizer build
 
 ```sh
