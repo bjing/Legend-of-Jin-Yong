@@ -191,7 +191,9 @@ int InitSDL(void)
     InitFont();  //初始化
     
 
+#ifdef __3DS__
 	soundInit();
+#endif
 	
     r=Mix_OpenAudio(11025, 0, 2, 4096);
 
@@ -229,7 +231,9 @@ int ExitSDL(void)
 		}
 	}
 
+#ifdef __3DS__
 	soundClose();
+#endif
 	Mix_CloseAudio();
 
     JY_LoadPicture("",0,0);    // 释放可能加载的图片表面

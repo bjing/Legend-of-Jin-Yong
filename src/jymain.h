@@ -10,7 +10,12 @@
 #include "SDL.h"
 #include "SDL_ttf.h"
 #include "SDL_image.h"
+#ifdef __3DS__
 #include "sound.h"
+#else
+#include <stdbool.h>
+#include "SDL_mixer.h"
+#endif
 
 
 #ifdef HAS_SDL_MPEG
@@ -18,7 +23,9 @@
 #endif
 
 
+#ifdef __3DS__
 #include <3ds.h>
+#endif
 #include "lua.h"
 #include "lualib.h"
 #include "lauxlib.h"
