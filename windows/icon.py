@@ -5,7 +5,7 @@ import sys
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-ART = {"original": "meta/logo.png", "clzr": "mods/clzr/data/dragon.png"}
+ART = {"original": "meta/logo.png", "clzr": "meta/logo.png"}
 
 art = Image.open(ROOT / ART[sys.argv[1]]).convert("RGBA")
 art.thumbnail((256, 256))

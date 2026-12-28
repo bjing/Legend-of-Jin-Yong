@@ -7,7 +7,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         ca-certificates curl file gcc make libc6-dev pkg-config \
         libsdl1.2-compat-dev libsdl2-2.0-0 libsdl-image1.2-dev \
-        libsdl-ttf2.0-dev libsdl-mixer1.2-dev liblua5.1-0-dev python3-pil \
+        libsdl-ttf2.0-dev libsdl-mixer1.2-dev liblua5.1-0-dev libminizip-dev zlib1g-dev python3-pil \
     && rm -rf /var/lib/apt/lists/*
 
 # Packaging tools. They are AppImages themselves and a container has no FUSE,

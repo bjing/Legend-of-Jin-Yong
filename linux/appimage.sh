@@ -10,14 +10,15 @@ version=$(sed -n 's/^CONFIG\.Version="\([0-9.]*\)".*/\1/p' config.lua)
 [ -n "$version" ] || { echo "No CONFIG.Version in config.lua" >&2; exit 1; }
 
 make -B -C linux engines BUILD=../build/appimage/obj \
-    PACKAGES="sdl SDL_image SDL_ttf SDL_mixer lua5.1"
+    PACKAGES="sdl SDL_image SDL_ttf SDL_mixer lua5.1 minizip zlib" \
+    ASSET_BASE_URL="${ASSET_BASE_URL:-}"
 
 package() {
     edition=$1 name=$2 title=$3 icon=$4
     appdir=$out/$name.AppDir
     rm -rf "$appdir"
     mkdir -p "$appdir/usr/bin" "$appdir/usr/share/jinyong"
-    cp -r "build/linux/$edition/data" "$appdir/usr/share/jinyong/data"
+    cp -r "build/linux/$edition/code" "$appdir/usr/share/jinyong/code"
 
     # Desktop files and icons must be named after the application.
     cat > "$out/$name.desktop" <<EOF
@@ -45,7 +46,7 @@ canvas.save(sys.argv[2])
     cat > "$out/AppRun" <<'EOF'
 #!/bin/sh
 here=$(dirname "$(readlink -f "$0")")
-exec "$here/usr/bin/engine" "$here/usr/share/jinyong/data" "$@"
+exec "$here/usr/bin/engine" "$@"
 EOF
     chmod +x "$out/AppRun"
 
@@ -66,6 +67,6 @@ EOF
 }
 
 package original jinyong-legend "金庸群侠传" meta/logo.png
-package clzr canglong-zhuri "苍龙逐日" mods/clzr/data/dragon.png
+package clzr canglong-zhuri "苍龙逐日" meta/logo.png
 
 rm -rf "$out/obj" "$out/AppRun" "$out"/*.desktop "$out"/*.png

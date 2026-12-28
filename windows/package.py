@@ -1,4 +1,4 @@
-"""Zip each edition's engine, DLLs and staged data into build/windows/."""
+"""Zip each edition's engine, DLLs and scripts into build/windows/."""
 from pathlib import Path
 import re
 import subprocess
@@ -39,15 +39,15 @@ def main():
     version = re.search(r'^CONFIG\.Version="([0-9.]+)"', config, re.MULTILINE).group(1)
     for edition, name in EDITIONS.items():
         engine = BUILD / edition / "engine.exe"
-        data = BUILD / edition / "data"
+        code = BUILD / edition / "code"
         target = BUILD / f"{name}-v{version}-windows-x86_64.zip"
         with ZipFile(target, "w", ZIP_DEFLATED) as archive:
             archive.write(engine, f"{name}/{name}.exe")
             for dll in required_dlls(engine):
                 archive.write(dll, f"{name}/{dll.name}")
-            for path in sorted(data.rglob("*")):
+            for path in sorted(code.rglob("*")):
                 if path.is_file():
-                    archive.write(path, f"{name}/data/{path.relative_to(data).as_posix()}")
+                    archive.write(path, f"{name}/code/{path.relative_to(code).as_posix()}")
         print(f"Wrote {target.relative_to(ROOT)}")
 
 

@@ -5,6 +5,7 @@
 #include <string.h>
 #include <windows.h>
 
+#include "../linux/assets.h"
 #include "jymain.h"
 #include "diagnostics.h"
 
@@ -30,19 +31,19 @@ int list_empty(struct list_head *head)
     return head->next == head;
 }
 
-// Game files are addressed relative to the data directory. It is the first
-// argument, or "data" next to the executable.
+// The program's directory holds its scripts, and may hold an asset pack.
 static bool EnterDataDirectory(const char *argument)
 {
-    if (argument) return SetCurrentDirectoryA(argument) != 0;
-
     wchar_t path[PATH_LENGTH];
     DWORD length = GetModuleFileNameW(NULL, path, PATH_LENGTH);
     if (length == 0 || length >= PATH_LENGTH) return false;
     wchar_t *slash = wcsrchr(path, L'\\');
     if (!slash) return false;
-    *slash = L'\0';
-    return SetCurrentDirectoryW(path) && SetCurrentDirectoryW(L"data");
+    slash[1] = L'\0';
+    char app[PATH_LENGTH];
+    if (!WideCharToMultiByte(CP_ACP, 0, path, -1, app, PATH_LENGTH, NULL, NULL))
+        return false;
+    return AssetsEnter(argument, savePath, app, app);
 }
 
 // Saves go in %APPDATA%. The C and Lua file functions take narrow strings in
@@ -86,7 +87,7 @@ int main(int argc, char *argv[])
     if (!InitSavePath()) return Fail("Cannot create the save folder.");
     OpenLog();
     if (!EnterDataDirectory(argc > 1 ? argv[1] : NULL))
-        return Fail("Cannot open the game data folder. Extract the whole zip first.");
+        return 1;    // setup was cancelled, or has already said what failed
     diagnosticsLog("BOOT", savePath);
 
     lua_State *L = lua_open();

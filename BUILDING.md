@@ -1,5 +1,18 @@
 # Building 3DS packages
 
+## Game assets
+
+A 3DS build takes game art, sound, maps and dialogue from these two files, which
+you supply:
+
+```
+assets/jinyong-legend-dos.zip       the DOS game's files and the port's extras
+assets/canglong-zhuri-assets.zip    the whole Canglong Zhuri mod
+```
+
+`make cia` needs the first, `make clzr-cia` the second. Linux and Windows builds
+need neither: players supply the assets on first run.
+
 ## Container build
 
 Install Docker or Podman with Linux container support. All compilation and
@@ -71,16 +84,19 @@ change over time.
 
 With devkitARM installed locally and `DEVKITARM` configured, use `make cia` for
 the original edition, `make clzr-cia` for Canglong Zhuri, or `make package` for
-both. Native packaging requires Python 3 and makerom on `PATH` (or set
-`MAKEROM=/path/to/makerom`). Canglong Zhuri also requires Pillow, FluidSynth,
-FFmpeg, and the bundled `mods/clzr/sound/mid.sf2` SoundFont.
+both. Native packaging requires Python 3 with Pillow, and `makerom` on `PATH`
+(or set `MAKEROM=/path/to/makerom`). The original edition also converts its
+asset zip on the build machine, which needs GCC, pkg-config, the SDL, SDL_image,
+SDL_ttf, SDL_mixer, Lua 5.1, minizip and zlib development files, and a General
+MIDI soundfont (`JY_SOUNDFONT=/path/to/TimGM6mb.sf2`). The container has all of
+these.
 
 ## Linux and AppImage
 
 With Podman or Docker installed, from the project root:
 
 ```sh
-make -C linux            # engines and game data in build/linux/
+make -C linux            # engines and scripts in build/linux/
 make -C linux appimage   # one AppImage per edition in build/appimage/
 ```
 

@@ -11,11 +11,15 @@ make -C linux
 This builds the tool image, then both editions:
 
 ```
-build/linux/original/engine   build/linux/original/data/
-build/linux/clzr/engine       build/linux/clzr/data/
+build/linux/original/engine   build/linux/original/code/
+build/linux/clzr/engine       build/linux/clzr/code/
 ```
 
-Run it again after changing code, scripts or assets.
+Run it again after changing code or scripts.
+
+The builds contain no game assets. On first run the original edition asks for the
+DOS game (its folder, a zip or a CD image) or `jinyong-legend-dos.zip`; Canglong
+Zhuri asks for `canglong-zhuri-assets.zip`.
 
 ## Run
 

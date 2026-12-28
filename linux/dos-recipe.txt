@@ -1,0 +1,8436 @@
+F data/alldef.grp alldef.grp 2b341845
+b 4818 01
+b 4820 13
+b 4824 ffffffff402040204020
+b 4836 0a
+b 4838 0e
+F data/alldef.idx alldef.idx 1e53c977
+F data/allsin.grp allsin.grp 02256bb7
+b 75540 1300
+F data/allsin.idx allsin.idx ab6b64b9
+F data/building.002 building.002 ecdef92a
+F data/buildx.002 buildx.002 0fefafca
+F data/buildy.002 buildy.002 0f65ec0d
+F data/d1.idx d1.idx 1e53c977
+F data/d2.idx d2.idx 1e53c977
+F data/d3.idx d3.idx 1e53c977
+F data/earth.002 earth.002 0cf3531b
+F data/eft.grp eft.grp c7f2582c
+F data/eft.idx eft.idx 9f2071c4
+F data/fight000.grp fight000.grp 91ca2cee
+F data/fight000.idx fight000.idx 971843c3
+F data/fight001.grp fight001.grp 776b9af8
+F data/fight001.idx fight001.idx d8a2b299
+F data/fight002.grp fight002.grp dbde7ed5
+F data/fight002.idx fight002.idx 456553f3
+F data/fight003.grp fight003.grp 2fc21940
+F data/fight003.idx fight003.idx 4e6f18ac
+F data/fight004.grp fight004.grp 1f60c8ad
+F data/fight004.idx fight004.idx 587da428
+F data/fight005.grp fight005.grp 4adadbdf
+F data/fight005.idx fight005.idx bc044f71
+F data/fight006.grp fight006.grp 1e499198
+F data/fight006.idx fight006.idx 9a1db445
+F data/fight007.grp fight007.grp f33e35c4
+F data/fight007.idx fight007.idx 9d14913e
+F data/fight008.grp fight008.grp 448d5d8c
+F data/fight008.idx fight008.idx e4dd2630
+F data/fight009.grp fight009.grp fee452e4
+F data/fight009.idx fight009.idx f3567b76
+F data/fight010.grp fight010.grp 11a889b6
+F data/fight010.idx fight010.idx 4eb79e5e
+F data/fight011.grp fight011.grp ce5e98cd
+F data/fight011.idx fight011.idx 93c41934
+F data/fight012.grp fight012.grp 74147f2e
+F data/fight012.idx fight012.idx 4b847e46
+F data/fight013.grp fight013.grp 469b7fd3
+F data/fight013.idx fight013.idx 8ed4e6d9
+F data/fight014.grp fight014.grp 00da0086
+F data/fight014.idx fight014.idx 37820fa8
+F data/fight015.grp fight015.grp 1092d83f
+F data/fight015.idx fight015.idx 2bcf20f5
+F data/fight016.grp fight016.grp 4e9e2d9e
+F data/fight016.idx fight016.idx c15c4891
+F data/fight017.grp fight017.grp 18723cd8
+F data/fight017.idx fight017.idx 952c04ba
+F data/fight018.grp fight018.grp d8f9d408
+F data/fight018.idx fight018.idx 42705671
+F data/fight019.grp fight019.grp dbd2f340
+F data/fight019.idx fight019.idx 14126388
+F data/fight020.grp fight020.grp b1005baa
+F data/fight020.idx fight020.idx 4a5b59b9
+F data/fight021.grp fight021.grp 0ceedfe8
+F data/fight021.idx fight021.idx 10f53844
+F data/fight022.grp fight022.grp ac03ea27
+F data/fight022.idx fight022.idx 8ca2561e
+F data/fight023.grp fight023.grp 6ce64409
+F data/fight023.idx fight023.idx 0749ba89
+F data/fight024.grp fight024.grp 568f716d
+F data/fight024.idx fight024.idx 1961777d
+F data/fight025.grp fight025.grp d6cdfeea
+F data/fight025.idx fight025.idx c431634e
+F data/fight026.grp fight026.grp 6513d4a4
+F data/fight026.idx fight026.idx 8c2ec75c
+F data/fight027.grp fight027.grp 1a23618f
+F data/fight027.idx fight027.idx 74b97404
+F data/fight028.grp fight028.grp cdbef74d
+F data/fight028.idx fight028.idx 9f0167a9
+F data/fight029.grp fight029.grp fb142735
+F data/fight029.idx fight029.idx 0b60ee79
+F data/fight031.grp fight031.grp a3e326ea
+F data/fight031.idx fight031.idx 842a7149
+F data/fight032.grp fight032.grp f5fdf9dc
+F data/fight032.idx fight032.idx caf93070
+F data/fight033.grp fight033.grp e72a6d1f
+F data/fight033.idx fight033.idx 4c00ebef
+F data/fight034.grp fight034.grp e085802d
+F data/fight034.idx fight034.idx a9ae49e0
+F data/fight035.grp fight035.grp e34ca34f
+F data/fight035.idx fight035.idx b7788f66
+F data/fight036.grp fight036.grp c650194f
+F data/fight036.idx fight036.idx e350a868
+F data/fight037.grp fight037.grp 04db3d42
+F data/fight037.idx fight037.idx 95324c0e
+F data/fight038.grp fight038.grp e0e76766
+F data/fight038.idx fight038.idx a35ec49a
+F data/fight043.grp fight043.grp 6526b664
+F data/fight043.idx fight043.idx 088f6dd3
+F data/fight044.grp fight044.grp 83c31bae
+F data/fight044.idx fight044.idx 0a960726
+F data/fight045.grp fight045.grp 62b728d7
+F data/fight045.idx fight045.idx 4767ff89
+F data/fight046.grp fight046.grp b26ca675
+F data/fight046.idx fight046.idx dc570b3d
+F data/fight047.grp fight047.grp c31f1b06
+F data/fight047.idx fight047.idx c9eba462
+F data/fight048.grp fight048.grp b178600f
+F data/fight048.idx fight048.idx e4201aa9
+F data/fight049.grp fight049.grp 20a80505
+F data/fight049.idx fight049.idx 7b87ff65
+F data/fight050.grp fight050.grp c22a77d8
+F data/fight050.idx fight050.idx f7c472d7
+F data/fight051.grp fight051.grp f371bb97
+F data/fight051.idx fight051.idx 14f4b897
+F data/fight053.grp fight053.grp 8de33c1d
+F data/fight053.idx fight053.idx d113e759
+F data/fight054.grp fight054.grp 97d3725f
+F data/fight054.idx fight054.idx a198aaef
+F data/fight055.grp fight055.grp 3d60bb4e
+F data/fight055.idx fight055.idx 4ae4294c
+F data/fight056.grp fight056.grp 01a2ff68
+F data/fight056.idx fight056.idx 2f458c7b
+F data/fight057.grp fight057.grp 5e148721
+F data/fight057.idx fight057.idx 4f9d0427
+F data/fight058.grp fight058.grp c449a026
+F data/fight058.idx fight058.idx f7a6cc50
+F data/fight059.grp fight059.grp 8c691cdd
+F data/fight059.idx fight059.idx 1e3f935e
+F data/fight060.grp fight060.grp c42cfad8
+F data/fight060.idx fight060.idx 35f1877c
+F data/fight061.grp fight061.grp 92363560
+F data/fight061.idx fight061.idx 16b94bf7
+F data/fight062.grp fight062.grp 4ad3d915
+F data/fight062.idx fight062.idx 9c7239eb
+F data/fight063.grp fight063.grp 6c14d4d3
+F data/fight063.idx fight063.idx a17c7099
+F data/fight064.grp fight064.grp e9522566
+F data/fight064.idx fight064.idx 31320901
+F data/fight065.grp fight065.grp afe10de0
+F data/fight065.idx fight065.idx c36598dd
+F data/fight067.grp fight067.grp aaf546ca
+F data/fight067.idx fight067.idx c231b2fd
+F data/fight068.grp fight068.grp edaab29e
+F data/fight068.idx fight068.idx 24a62ed2
+F data/fight069.grp fight069.grp 36fd9822
+F data/fight069.idx fight069.idx 744f5d7d
+F data/fight070.grp fight070.grp 5a4d823b
+F data/fight070.idx fight070.idx 360f213a
+F data/fight071.grp fight071.grp 057f3c43
+F data/fight071.idx fight071.idx 2f315d57
+F data/fight076.grp fight076.grp 6f9f6788
+F data/fight076.idx fight076.idx 89591a71
+F data/fight077.grp fight077.grp fc6b5445
+F data/fight077.idx fight077.idx c1db47e8
+F data/fight078.grp fight078.grp dfce6ce1
+F data/fight078.idx fight078.idx c0d10299
+F data/fight079.grp fight079.grp a9f86a1a
+F data/fight079.idx fight079.idx 5eb0fad2
+F data/fight080.grp fight080.grp 6bdbfe27
+F data/fight080.idx fight080.idx 3045d040
+F data/fight081.grp fight081.grp 990598d8
+F data/fight081.idx fight081.idx 080cd89c
+F data/fight082.grp fight082.grp c968c312
+F data/fight082.idx fight082.idx 702ffc7b
+F data/fight083.grp fight083.grp 8eff820d
+F data/fight083.idx fight083.idx e41b9866
+F data/fight084.grp fight084.grp ef10896d
+F data/fight084.idx fight084.idx 8bf06aba
+F data/fight085.grp fight085.grp 16c2e816
+F data/fight085.idx fight085.idx 9d4c3f06
+F data/fight086.grp fight086.grp 22288018
+F data/fight086.idx fight086.idx c34494b7
+F data/fight087.grp fight087.grp e4deca36
+F data/fight087.idx fight087.idx eba19143
+F data/fight088.grp fight088.grp f511eb29
+F data/fight088.idx fight088.idx 5b3c2f10
+F data/fight090.grp fight090.grp 98d3f8b3
+F data/fight090.idx fight090.idx 3ddd15f1
+F data/fight091.grp fight091.grp f020891f
+F data/fight091.idx fight091.idx ed8bb26b
+F data/fight092.grp fight092.grp a0d363a9
+F data/fight092.idx fight092.idx fce1978a
+F data/fight093.grp fight093.grp b7b26915
+F data/fight093.idx fight093.idx 387b9dac
+F data/fight094.grp fight094.grp a5374c62
+F data/fight094.idx fight094.idx 32e32837
+F data/fight095.grp fight095.grp 67512681
+F data/fight095.idx fight095.idx 7a350299
+F data/fight096.grp fight096.grp 3ab3c676
+F data/fight096.idx fight096.idx ed68a8be
+F data/fight097.grp fight097.grp a53b7585
+F data/fight097.idx fight097.idx 313bfe78
+F data/fight098.grp fight098.grp df17ba8a
+F data/fight098.idx fight098.idx 68bb5d16
+F data/fight099.grp fight099.grp ae9f46a2
+F data/fight099.idx fight099.idx 65844bca
+F data/fight100.grp fight100.grp cd87ab17
+F data/fight100.idx fight100.idx 75052cd1
+F data/fight101.grp fight101.grp 9815f896
+F data/fight101.idx fight101.idx 836aa545
+F data/fight102.grp fight102.grp 6d41fe65
+F data/fight102.idx fight102.idx 0d5ab5f6
+F data/fight109.grp fight109.grp 4ed4e937
+F data/fight109.idx fight109.idx 42261b6b
+F data/hdgrp.grp hdgrp.grp 62f33992
+F data/hdgrp.idx hdgrp.idx c4877123
+F data/mmap.col mmap.col 928b6c8a
+F data/mmap.grp mmap.grp 69bed818
+F data/mmap.idx mmap.idx 99c94a49
+F data/r1.idx r1.idx b7537ca9
+F data/r2.idx r2.idx b7537ca9
+F data/r3.idx r3.idx b7537ca9
+F data/ranger.grp ranger.grp 72ab66bb
+b 1758 c2d7
+b 2130 a8da
+b 4669 7e
+b 4676 f9da
+b 7580 a4aa
+b 17408 a8da
+b 17418 a8da
+b 17590 a8da
+b 17600 a8da
+b 17772 a8da
+b 17782 a8da
+b 17954 a8da
+b 17964 a8da
+b 18136 a8da
+b 18146 a8da
+b 18318 a8da
+b 18328 a8da
+b 18500 a8da
+b 18510 a8da
+b 18682 a8da
+b 18692 a8da
+b 18864 a8da
+b 18874 a8da
+b 19046 a8da
+b 19056 a8da
+b 33786 f9da
+b 33796 f9da
+b 33968 f9da
+b 33978 f9da
+b 34150 f9da
+b 34160 f9da
+b 34332 f9da
+b 34342 f9da
+b 34514 f9da
+b 34524 f9da
+b 34696 f9da
+b 34706 f9da
+b 34878 f9da
+b 34888 f9da
+b 35060 f9da
+b 35070 f9da
+b 35242 f9da
+b 35252 f9da
+b 35424 f9da
+b 35434 f9da
+b 59078 be4ba5cdb9daa6bab073
+b 59098 be4ba5cdb9daa6bab073
+b 59118 c160a6b3a440a8c7a8c6b1a1a741a4a3b751a6
+b 59138 b04fa6ed0000
+b 59172 00
+b 59458 c1d9bbeeb24700000000
+b 59478 c1d9bbeeb24700000000
+b 59498 aca1a6baa448a141a6d7a5d5b0a900000000
+b 59546 00
+b 60460 c96f
+b 60638 f9da
+b 60832 c96f
+b 61360 a4aa
+b 61380 a4aa
+b 61398 f9da
+b 61976 a8ee
+b 62168 c96f
+b 62544 a8ee
+b 62732 c96f
+b 63324 a8ee
+b 63496 a8ee
+b 65014 a8ee
+b 65206 a8ee
+b 65968 a8ee
+b 67630 a4aa
+b 67650 a4aa
+b 72188 a65e
+b 72208 a65e
+b 72610 a8da
+b 73372 c2d7
+b 74470 b54b
+b 74490 b54b
+b 76622 b173
+b 82116 b173
+b 82306 b173
+b 82496 a8ee
+b 82508 b173
+b 85166 a8ee
+b 89144 a8ee
+b 89332 c96f
+b 91620 a8ee
+b 91810 a8ee
+b 92564 aad4
+b 93334 aa4e
+b 93524 b56f
+b 93904 a874
+b 95184 b54b
+b 95204 b54b
+b 96570 b173
+b 97182 a4aa
+b 97288 a8da
+b 98690 f9da
+b 100616 a8da
+b 101394 c96f
+b 106070 f9da
+b 107702 a65e
+b 110424 b54b
+b 111238 c3ec
+b 111512 b54b
+F data/ranger.idx ranger.idx b7537ca9
+F data/s1.idx s1.idx ab6b64b9
+F data/s2.idx s2.idx ab6b64b9
+F data/s3.idx s3.idx ab6b64b9
+F data/surface.002 surface.002 911791f3
+F data/war.sta war.sta 9d0e1dae
+F data/warfld.grp warfld.grp 6b136b89
+F data/warfld.idx warfld.idx 148050a5
+F sound/atk00.wav atk00.wav 1a68d32c
+F sound/atk01.wav atk01.wav 1a68d32c
+F sound/atk02.wav atk02.wav 4c5f13b7
+F sound/atk03.wav atk03.wav 5c4a31e5
+F sound/atk04.wav atk04.wav aef8073a
+F sound/atk05.wav atk05.wav ff7fcca2
+F sound/atk06.wav atk06.wav ce199ef5
+F sound/atk07.wav atk07.wav 1ab46c96
+F sound/atk08.wav atk08.wav a54717ef
+F sound/atk09.wav atk09.wav d1eeca46
+F sound/atk10.wav atk10.wav a6f79749
+F sound/atk11.wav atk11.wav 9adb2d71
+F sound/atk12.wav atk12.wav 918fbbf5
+F sound/atk13.wav atk13.wav a3bce308
+F sound/atk14.wav atk14.wav fcebcbc7
+F sound/atk15.wav atk15.wav a83b4ee4
+F sound/atk16.wav atk16.wav 2cafeb50
+F sound/atk17.wav atk17.wav d5d1db7f
+F sound/atk18.wav atk18.wav a7eb0994
+F sound/atk19.wav atk19.wav ad977934
+F sound/atk20.wav atk20.wav 5db8b1f9
+F sound/atk21.wav atk21.wav 64129803
+F sound/atk22.wav atk22.wav 437475ed
+F sound/atk23.wav atk23.wav 98dc173c
+F sound/atk24.wav e00.wav dd51beb5
+F sound/e00.wav e00.wav dd51beb5
+F sound/e01.wav e01.wav 2d6eb35d
+F sound/e02.wav e02.wav cda62dc5
+F sound/e03.wav e03.wav 78794d10
+F sound/e04.wav e04.wav 9d0f35c6
+F sound/e05.wav e05.wav ea554967
+F sound/e06.wav e06.wav 48ba35c0
+F sound/e07.wav e07.wav eb2c9db6
+F sound/e08.wav e08.wav 5598f6df
+F sound/e09.wav e09.wav 9ff630be
+F sound/e10.wav e10.wav 865dc569
+F sound/e11.wav e11.wav 4f02c5fe
+F sound/e12.wav e12.wav 40c0abe4
+F sound/e13.wav e13.wav f1ed3997
+F sound/e14.wav e14.wav fbb1e13f
+F sound/e15.wav e15.wav 39292d62
+F sound/e16.wav e16.wav e56dd503
+F sound/e17.wav e17.wav 4f467d62
+F sound/e18.wav e18.wav cb499536
+F sound/e19.wav e19.wav e893ee4b
+F sound/e20.wav e20.wav 714194cc
+F sound/e21.wav e21.wav 6ed343e9
+F sound/e22.wav e22.wav 81d8f743
+F sound/e23.wav e23.wav f73dbade
+F sound/e24.wav e24.wav 79097eb8
+F sound/e25.wav e25.wav 868d4f14
+F sound/e26.wav e26.wav afce02b8
+F sound/e27.wav e27.wav dee5670b
+F sound/e28.wav e28.wav bf0e6f31
+F sound/e29.wav e29.wav 49cf0b21
+F sound/e30.wav e30.wav 09a34551
+F sound/e31.wav e31.wav 65e37af0
+F sound/e32.wav e32.wav c4d0d0c1
+F sound/e33.wav e33.wav 4be86063
+F sound/e34.wav e34.wav 84e3ec78
+F sound/e35.wav e35.wav e37b7a4a
+F sound/e36.wav e36.wav 97208069
+F sound/e37.wav e37.wav 9027c071
+F sound/e38.wav e38.wav 9c207c07
+F sound/e39.wav e39.wav 1fe132cc
+F sound/e40.wav e40.wav d957e15b
+F sound/e41.wav e41.wav 48275d33
+F sound/e42.wav e42.wav a33f912b
+F sound/e43.wav e43.wav 4c38feec
+F sound/e44.wav e44.wav 7a9b68dd
+F sound/e45.wav e45.wav 4f02c5fe
+F sound/e46.wav e46.wav a09effb6
+F sound/e47.wav e47.wav 7023a483
+F sound/e48.wav e48.wav 7ab54e1b
+F sound/e49.wav e49.wav e1dc301a
+F sound/e50.wav e50.wav 666b4700
+F sound/e51.wav e51.wav 69c39d3f
+F sound/e52.wav e52.wav 81d8f743
+G data/smap def93a73 4129
+r smp000 0
+e
+r fmap.grp 2
+r fmap.grp 3
+r fmap.grp 4
+r fmap.grp 5
+r fmap.grp 6
+r fmap.grp 7
+r fmap.grp 8
+r fmap.grp 9
+r fmap.grp 10
+r fmap.grp 11
+r fmap.grp 12
+r fmap.grp 13
+r fmap.grp 14
+r fmap.grp 15
+r fmap.grp 16
+r fmap.grp 17
+r fmap.grp 18
+r fmap.grp 19
+r fmap.grp 20
+r fmap.grp 21
+r fmap.grp 22
+r fmap.grp 23
+r fmap.grp 24
+r fmap.grp 25
+r fmap.grp 26
+r fmap.grp 27
+r fmap.grp 28
+r fmap.grp 29
+r fmap.grp 30
+r fmap.grp 31
+r fmap.grp 32
+r fmap.grp 33
+r fmap.grp 34
+r fmap.grp 35
+r fmap.grp 36
+r fmap.grp 37
+r fmap.grp 38
+r fmap.grp 39
+r fmap.grp 40
+r fmap.grp 6
+r fmap.grp 42
+r fmap.grp 43
+r fmap.grp 44
+r fmap.grp 45
+r fmap.grp 46
+r fmap.grp 47
+r fmap.grp 48
+r fmap.grp 49
+r fmap.grp 50
+r fmap.grp 51
+r fmap.grp 52
+r fmap.grp 53
+r fmap.grp 54
+r fmap.grp 55
+r fmap.grp 56
+r fmap.grp 57
+r fmap.grp 58
+r fmap.grp 59
+r fmap.grp 60
+r fmap.grp 61
+r fmap.grp 62
+r fmap.grp 63
+r fmap.grp 64
+r fmap.grp 65
+r fmap.grp 66
+r fmap.grp 67
+r fmap.grp 68
+r fmap.grp 69
+r fmap.grp 35
+r fmap.grp 36
+r fmap.grp 72
+r fmap.grp 73
+r fmap.grp 74
+r fmap.grp 75
+r fmap.grp 76
+r fmap.grp 77
+r fmap.grp 78
+r fmap.grp 79
+r fmap.grp 80
+r fmap.grp 81
+r fmap.grp 82
+r fmap.grp 83
+r fmap.grp 84
+r fmap.grp 85
+r fmap.grp 86
+r fmap.grp 87
+r fmap.grp 88
+r fmap.grp 89
+r fmap.grp 90
+r fmap.grp 91
+r fmap.grp 92
+r fmap.grp 93
+r fmap.grp 94
+r fmap.grp 95
+r fmap.grp 96
+r fmap.grp 97
+r fmap.grp 98
+e
+r fmap.grp 100
+r fmap.grp 101
+r fmap.grp 102
+r fmap.grp 103
+r fmap.grp 104
+r fmap.grp 105
+r fmap.grp 106
+e
+r fmap.grp 108
+e
+r fmap.grp 110
+e
+e
+e
+r fmap.grp 114
+r fmap.grp 115
+r fmap.grp 116
+r fmap.grp 117
+r fmap.grp 118
+r fmap.grp 119
+r fmap.grp 120
+r fmap.grp 121
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 154
+r fmap.grp 155
+r fmap.grp 156
+r fmap.grp 157
+r fmap.grp 158
+r fmap.grp 159
+r fmap.grp 160
+r fmap.grp 161
+r fmap.grp 162
+r fmap.grp 163
+r fmap.grp 164
+r fmap.grp 165
+r fmap.grp 166
+r fmap.grp 167
+r fmap.grp 168
+r fmap.grp 169
+r fmap.grp 170
+r fmap.grp 171
+r fmap.grp 172
+r fmap.grp 173
+r fmap.grp 174
+r fmap.grp 175
+r fmap.grp 176
+r fmap.grp 177
+r fmap.grp 178
+r fmap.grp 179
+r fmap.grp 180
+r fmap.grp 181
+r fmap.grp 182
+r fmap.grp 183
+r fmap.grp 184
+r fmap.grp 185
+r fmap.grp 186
+r fmap.grp 187
+r fmap.grp 188
+r fmap.grp 189
+r fmap.grp 190
+e
+e
+e
+e
+r fmap.grp 195
+e
+r fmap.grp 197
+e
+r fmap.grp 199
+e
+r fmap.grp 201
+e
+r fmap.grp 203
+e
+e
+r fmap.grp 206
+r fmap.grp 207
+e
+r fmap.grp 209
+e
+r fmap.grp 211
+e
+r fmap.grp 213
+r fmap.grp 214
+e
+e
+r fmap.grp 217
+e
+r fmap.grp 219
+e
+r fmap.grp 221
+e
+r fmap.grp 223
+r fmap.grp 224
+e
+e
+r fmap.grp 227
+e
+r fmap.grp 229
+e
+e
+r fmap.grp 232
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 261
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp025 306
+r smp025 307
+r smp025 308
+r smp025 309
+r smp031 310
+r smp031 311
+r smp031 312
+r smp025 313
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp025 330
+e
+e
+e
+e
+e
+r fmap.grp 336
+r fmap.grp 337
+r fmap.grp 338
+e
+e
+r fmap.grp 341
+r fmap.grp 342
+r fmap.grp 343
+r fmap.grp 344
+r fmap.grp 345
+r fmap.grp 346
+e
+e
+r fmap.grp 349
+e
+e
+r fmap.grp 352
+r fmap.grp 353
+r fmap.grp 354
+r fmap.grp 355
+r fmap.grp 356
+r fmap.grp 357
+r fmap.grp 358
+r fmap.grp 359
+r fmap.grp 360
+r fmap.grp 361
+r fmap.grp 362
+r fmap.grp 363
+r fmap.grp 364
+r fmap.grp 365
+r fmap.grp 366
+r fmap.grp 367
+r fmap.grp 368
+r fmap.grp 369
+r fmap.grp 370
+r fmap.grp 371
+r fmap.grp 372
+r fmap.grp 373
+r fmap.grp 374
+r fmap.grp 375
+r fmap.grp 376
+r fmap.grp 377
+r fmap.grp 378
+r fmap.grp 379
+r fmap.grp 380
+r fmap.grp 381
+r fmap.grp 382
+r fmap.grp 383
+r fmap.grp 384
+r fmap.grp 385
+r fmap.grp 386
+r fmap.grp 387
+r fmap.grp 388
+r fmap.grp 389
+r fmap.grp 390
+r fmap.grp 391
+e
+r fmap.grp 393
+r fmap.grp 394
+r fmap.grp 395
+r fmap.grp 396
+r fmap.grp 397
+r fmap.grp 398
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 469
+r fmap.grp 470
+r fmap.grp 471
+e
+e
+e
+e
+e
+e
+e
+r smp025 479
+r smp025 480
+r smp025 481
+e
+r smp025 483
+r smp025 484
+r smp025 485
+r smp025 486
+r smp025 487
+r smp025 488
+r smp025 489
+r smp025 490
+r smp025 491
+e
+r smp012 493
+r smp077 494
+r smp021 495
+e
+r fmap.grp 662
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 511
+r fmap.grp 512
+r fmap.grp 513
+r fmap.grp 514
+r fmap.grp 515
+r fmap.grp 516
+r fmap.grp 517
+e
+e
+e
+r fmap.grp 521
+r fmap.grp 522
+r fmap.grp 523
+r fmap.grp 524
+r fmap.grp 525
+r fmap.grp 526
+r fmap.grp 527
+r fmap.grp 528
+r fmap.grp 529
+r fmap.grp 530
+r fmap.grp 531
+r fmap.grp 532
+r fmap.grp 533
+r fmap.grp 534
+r fmap.grp 535
+r fmap.grp 536
+r fmap.grp 537
+r fmap.grp 538
+r fmap.grp 539
+r fmap.grp 540
+r fmap.grp 541
+r fmap.grp 542
+r fmap.grp 543
+r fmap.grp 544
+r fmap.grp 545
+r fmap.grp 546
+r fmap.grp 547
+r fmap.grp 548
+r fmap.grp 549
+r fmap.grp 550
+r fmap.grp 551
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 565
+r fmap.grp 566
+r fmap.grp 567
+r fmap.grp 568
+r fmap.grp 569
+r fmap.grp 570
+r fmap.grp 571
+r fmap.grp 572
+r fmap.grp 573
+r fmap.grp 574
+r fmap.grp 575
+r fmap.grp 576
+r fmap.grp 577
+r fmap.grp 578
+r fmap.grp 579
+r fmap.grp 580
+r fmap.grp 581
+r fmap.grp 582
+r fmap.grp 583
+r fmap.grp 584
+r fmap.grp 585
+r fmap.grp 586
+r fmap.grp 587
+r fmap.grp 588
+r fmap.grp 589
+r fmap.grp 590
+r fmap.grp 565
+r fmap.grp 566
+r fmap.grp 593
+r fmap.grp 594
+r fmap.grp 595
+r fmap.grp 596
+r fmap.grp 597
+r fmap.grp 598
+r fmap.grp 599
+r fmap.grp 600
+r fmap.grp 601
+r fmap.grp 602
+r fmap.grp 603
+r fmap.grp 604
+r fmap.grp 605
+r fmap.grp 606
+e
+r fmap.grp 608
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 621
+r fmap.grp 622
+r fmap.grp 623
+r fmap.grp 624
+r fmap.grp 625
+r fmap.grp 626
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 637
+r fmap.grp 638
+r fmap.grp 639
+r fmap.grp 640
+r fmap.grp 641
+r fmap.grp 642
+r fmap.grp 643
+r fmap.grp 644
+r fmap.grp 645
+r fmap.grp 646
+r fmap.grp 647
+r fmap.grp 648
+r fmap.grp 649
+r fmap.grp 650
+r fmap.grp 651
+r fmap.grp 652
+r fmap.grp 653
+r fmap.grp 654
+r fmap.grp 655
+r fmap.grp 656
+r fmap.grp 657
+r fmap.grp 658
+r fmap.grp 659
+r fmap.grp 660
+r fmap.grp 661
+r fmap.grp 662
+r fmap.grp 663
+r fmap.grp 664
+r fmap.grp 665
+r fmap.grp 666
+r fmap.grp 667
+r fmap.grp 668
+r fmap.grp 669
+r fmap.grp 670
+r fmap.grp 671
+r fmap.grp 672
+r fmap.grp 673
+r fmap.grp 674
+r fmap.grp 675
+r fmap.grp 676
+r fmap.grp 677
+r fmap.grp 678
+r fmap.grp 679
+r fmap.grp 680
+r fmap.grp 681
+r fmap.grp 682
+r fmap.grp 683
+r fmap.grp 684
+r fmap.grp 685
+r fmap.grp 686
+e
+e
+e
+r fmap.grp 675
+r fmap.grp 676
+r fmap.grp 677
+r fmap.grp 678
+r smp035 694
+r smp063 695
+r smp063 696
+r smp063 697
+r smp063 698
+r fmap.grp 478
+r fmap.grp 478
+r smp009 701
+r smp009 702
+r smp009 703
+r smp009 704
+r smp009 705
+r smp009 706
+r smp009 707
+r smp009 708
+r smp009 709
+r smp009 710
+r smp009 711
+r smp009 712
+r smp009 713
+r smp009 714
+r smp009 715
+e
+r smp009 717
+r smp009 718
+e
+r smp044 720
+r smp038 721
+e
+r smp009 723
+r smp009 724
+r smp009 725
+r smp009 726
+e
+e
+r smp038 729
+r smp038 730
+r smp047 731
+r smp047 732
+r smp047 733
+r smp047 734
+r smp047 735
+r smp038 736
+r smp038 737
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp021 748
+r smp021 749
+r smp021 750
+r smp021 751
+r smp021 752
+r smp053 753
+r smp021 754
+r smp021 755
+r smp021 756
+r smp021 757
+r smp021 758
+r smp021 759
+r smp021 760
+r smp021 761
+r smp021 762
+r smp053 763
+r smp053 764
+r smp053 765
+r smp021 766
+r smp021 767
+r smp021 768
+r smp021 769
+e
+e
+r smp021 772
+r smp021 773
+e
+e
+e
+r smp049 777
+e
+e
+e
+r smp070 781
+r smp073 782
+r smp070 783
+r smp053 784
+r smp053 785
+e
+r smp073 787
+r smp021 788
+r smp021 789
+r smp073 790
+r smp053 791
+r smp023 792
+r smp023 793
+r smp023 794
+r smp023 795
+r smp023 796
+r smp023 797
+r smp023 798
+r smp023 799
+r smp023 800
+r smp023 801
+e
+e
+r smp023 804
+r smp023 805
+r smp023 806
+e
+r smp020 808
+r smp019 809
+r smp019 810
+r smp019 811
+r smp019 812
+r smp001 813
+r smp019 814
+r smp019 815
+r smp001 816
+r smp001 817
+r smp001 818
+r smp001 819
+r smp001 820
+r smp020 821
+r smp028 822
+e
+r smp020 824
+r smp001 825
+r smp001 826
+e
+e
+r smp050 829
+r smp029 830
+r smp029 831
+r smp029 832
+r smp029 833
+r smp029 834
+r smp050 835
+r smp030 836
+r smp030 837
+r smp030 838
+r smp030 839
+r smp030 840
+r smp030 841
+e
+r smp030 843
+r smp030 844
+r smp030 845
+r smp030 846
+r smp030 847
+r smp030 848
+r smp030 849
+r smp030 850
+r smp019 851
+r smp000 852
+r smp001 853
+r smp001 854
+r smp001 855
+r smp001 856
+r smp036 857
+r smp030 858
+r smp030 859
+r smp030 860
+r smp036 861
+r smp036 862
+e
+r fmap.grp 801
+r fmap.grp 802
+r fmap.grp 803
+r fmap.grp 804
+r fmap.grp 805
+r fmap.grp 806
+r fmap.grp 807
+r fmap.grp 808
+r fmap.grp 809
+r fmap.grp 810
+r fmap.grp 811
+r fmap.grp 812
+e
+r fmap.grp 814
+e
+r fmap.grp 816
+r fmap.grp 817
+r fmap.grp 818
+r fmap.grp 819
+r fmap.grp 820
+r fmap.grp 821
+r smp059 885
+r smp075 886
+r smp059 887
+r smp075 888
+r smp059 889
+r smp059 890
+e
+e
+r smp001 893
+r smp001 894
+r smp028 895
+r smp028 896
+r smp028 897
+r smp028 898
+r smp028 899
+r smp028 900
+r smp028 901
+r smp001 902
+r smp001 903
+e
+r smp011 905
+r smp029 906
+r smp029 907
+r smp011 908
+r smp003 909
+r smp027 910
+r smp001 911
+r smp011 912
+r smp029 913
+r smp029 914
+r smp011 915
+r smp002 916
+r smp027 917
+r smp002 918
+r smp008 919
+r smp011 920
+r smp008 921
+r smp011 922
+r smp011 923
+r smp011 924
+r smp016 925
+r smp016 926
+r smp022 927
+r smp055 928
+r smp022 929
+r smp016 930
+r smp016 931
+r smp016 932
+r smp016 933
+r smp016 934
+e
+r smp016 936
+r smp016 937
+r smp024 938
+e
+e
+e
+e
+r smp059 943
+r smp059 944
+e
+e
+e
+e
+r smp024 949
+r smp024 950
+r smp022 951
+r smp022 952
+r smp068 953
+r smp055 954
+r smp055 955
+r smp055 956
+r smp055 957
+r smp055 958
+r smp068 959
+r smp068 960
+r smp055 961
+r smp022 962
+r smp022 963
+r smp016 964
+r smp016 965
+r smp016 966
+r smp048 967
+r smp048 968
+r smp016 969
+r smp016 970
+r smp016 971
+e
+e
+r smp011 974
+r smp001 975
+r smp011 976
+r smp011 977
+r smp026 978
+r smp011 979
+r smp011 980
+r smp011 981
+r smp001 982
+r smp031 983
+r smp011 984
+r smp048 985
+r smp040 986
+e
+r smp040 988
+r smp011 989
+r fmap.grp 822
+r fmap.grp 823
+r fmap.grp 824
+r fmap.grp 825
+e
+e
+e
+r fmap.grp 829
+r fmap.grp 830
+r fmap.grp 831
+e
+r fmap.grp 833
+r fmap.grp 834
+e
+r fmap.grp 836
+r fmap.grp 837
+e
+e
+e
+e
+e
+r fmap.grp 843
+r fmap.grp 844
+r fmap.grp 845
+r fmap.grp 846
+r fmap.grp 847
+r fmap.grp 848
+r fmap.grp 849
+r fmap.grp 850
+e
+e
+r smp011 1021
+r smp011 1022
+r smp011 1023
+r smp011 1024
+r smp011 1025
+r smp011 1026
+r smp011 1027
+r smp001 1028
+r smp001 1029
+r smp001 1030
+e
+r smp025 1032
+e
+e
+e
+e
+e
+r smp069 1038
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp008 1049
+r smp008 1050
+r smp008 1051
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp022 1071
+r smp022 1072
+r smp022 1073
+r smp022 1074
+r smp071 1075
+r smp022 1076
+e
+r smp022 1078
+r smp071 1079
+r smp022 1080
+r smp022 1081
+r smp022 1082
+r smp022 1083
+r smp022 1084
+r smp022 1085
+r smp064 1086
+e
+e
+e
+e
+e
+r smp034 1092
+e
+r smp034 1094
+r smp034 1095
+r smp034 1096
+r smp034 1097
+r smp034 1098
+e
+e
+e
+r smp034 1102
+r smp034 1103
+e
+e
+r smp034 1106
+r smp034 1107
+r smp034 1108
+r smp034 1109
+r smp034 1110
+r smp034 1111
+r smp057 1112
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp022 1124
+e
+r smp022 1126
+r smp022 1127
+e
+e
+e
+e
+e
+r smp011 1133
+r smp016 1134
+r smp011 1135
+r smp026 1136
+r smp037 1137
+r smp026 1138
+r smp028 1139
+e
+e
+e
+r fmap.grp 1151
+r fmap.grp 1152
+r fmap.grp 1153
+r fmap.grp 1154
+r fmap.grp 1155
+r fmap.grp 1156
+r fmap.grp 1157
+r fmap.grp 1158
+r fmap.grp 1159
+r fmap.grp 1160
+r fmap.grp 1161
+r fmap.grp 1162
+r fmap.grp 1163
+r fmap.grp 1164
+r fmap.grp 1165
+r fmap.grp 1166
+r fmap.grp 1167
+r fmap.grp 1168
+r fmap.grp 1169
+r fmap.grp 1170
+r fmap.grp 1171
+r fmap.grp 1172
+r fmap.grp 1173
+r fmap.grp 1174
+r smp020 1167
+r fmap.grp 1176
+r fmap.grp 1177
+r fmap.grp 1178
+r fmap.grp 1179
+r smp020 1172
+r smp020 1173
+r fmap.grp 1182
+r fmap.grp 1183
+r smp008 1176
+r smp008 1177
+r fmap.grp 1186
+r smp001 1179
+r smp001 1180
+r smp001 1181
+r smp001 1182
+r smp001 1183
+r smp001 1184
+r smp004 1185
+r smp004 1186
+r smp001 1187
+r smp001 1188
+r smp001 1189
+r smp048 1190
+r smp019 1191
+r smp001 1192
+r smp051 1193
+r smp021 1194
+r smp021 1195
+r smp022 1196
+r smp022 1197
+r smp032 1198
+r smp030 1199
+r smp001 1200
+r smp023 1201
+r smp016 1202
+r smp026 1203
+r smp011 1204
+r smp011 1205
+r smp011 1206
+r smp016 1207
+r smp016 1208
+r smp016 1209
+r smp032 1210
+r smp047 1211
+r smp047 1212
+r smp047 1213
+e
+e
+e
+r smp020 1217
+r smp011 1218
+r smp027 1219
+r smp027 1220
+r smp030 1221
+r smp026 1222
+r smp000 1223
+r smp012 1224
+r smp000 1226
+r smp000 1226
+r smp001 1228
+r smp001 1228
+r smp000 1229
+r smp000 1230
+r smp000 1231
+r smp000 1232
+r smp000 1233
+r smp000 1234
+r smp000 1235
+r smp000 1236
+r smp000 1237
+r smp000 1238
+r smp009 1239
+r smp009 1240
+r smp009 1241
+r smp009 1242
+r smp002 1243
+r smp000 1244
+r smp001 1245
+r smp001 1246
+r smp000 1247
+r smp009 1248
+r smp002 1249
+r smp045 1250
+r smp001 1251
+r smp001 1252
+r smp022 1253
+r smp001 1254
+r smp001 1255
+r smp023 1256
+r smp055 1257
+r smp022 1258
+e
+r smp002 1260
+r smp000 1261
+r smp008 1262
+e
+e
+r smp023 1265
+r smp023 1266
+r smp023 1267
+r smp023 1268
+r smp028 1269
+r smp003 1270
+r smp003 1271
+r smp027 1272
+r smp027 1273
+r smp027 1274
+r smp027 1275
+r smp031 1276
+r smp024 1277
+r smp001 1278
+r smp028 1279
+r smp028 1280
+r smp022 1281
+r smp022 1282
+r smp011 1283
+r smp011 1284
+r smp011 1285
+r smp001 1286
+r smp001 1287
+r smp001 1288
+r smp001 1289
+r smp001 1290
+r smp001 1291
+r smp008 1292
+r smp020 1293
+r smp012 1294
+r smp001 1295
+r smp006 1296
+r smp011 1297
+r smp006 1298
+r smp033 1299
+r smp001 1300
+e
+r smp027 1302
+r smp001 1303
+r smp001 1304
+r smp001 1305
+r smp001 1306
+r smp022 1307
+r smp022 1308
+r smp022 1309
+r smp011 1310
+r smp011 1311
+r smp011 1312
+r smp006 1313
+r smp006 1314
+r smp006 1315
+r smp011 1316
+r smp011 1317
+r smp011 1318
+r smp000 1319
+r smp011 1320
+r smp008 1262
+r smp011 1322
+r smp011 1323
+r smp011 1324
+r smp043 1325
+r smp006 1326
+r smp006 1327
+r smp006 1328
+r smp012 1329
+r smp012 1330
+r smp012 1330
+r smp012 1332
+r smp012 1333
+r smp012 1334
+r smp012 1335
+r smp012 1336
+r smp000 1337
+r smp000 1338
+r smp002 1339
+r smp068 1340
+r smp031 1341
+r smp000 1342
+r smp000 1343
+r smp000 1344
+r smp011 1345
+r smp011 1346
+e
+r smp001 1348
+r smp001 1349
+r smp001 1350
+r smp011 1351
+r smp011 1352
+r smp011 1353
+r smp011 1354
+r smp020 1355
+r smp000 1356
+r smp030 1357
+r smp022 1358
+r smp000 1359
+r smp000 1360
+r smp030 1361
+r smp022 1362
+r smp022 1363
+r smp019 1364
+r smp019 1365
+r smp019 1366
+r smp019 1367
+r smp019 1368
+r smp019 1369
+r smp012 1370
+r smp012 1371
+r smp012 1372
+r smp012 1373
+r smp016 1374
+r smp016 1375
+r smp016 1376
+r smp012 1377
+r smp012 1378
+r smp011 1379
+r smp011 1380
+r smp011 1381
+r smp011 1382
+e
+e
+r smp028 1385
+r smp028 1386
+r smp028 1387
+r smp028 1388
+r smp011 1389
+r smp011 1390
+r smp026 1391
+r smp054 1392
+r smp054 1393
+r fmap.grp 853
+r fmap.grp 854
+r fmap.grp 855
+r fmap.grp 856
+r fmap.grp 857
+r fmap.grp 858
+r fmap.grp 859
+r fmap.grp 860
+r fmap.grp 861
+r fmap.grp 862
+r fmap.grp 863
+r fmap.grp 864
+r fmap.grp 865
+r fmap.grp 866
+e
+e
+r fmap.grp 867
+r fmap.grp 868
+r fmap.grp 869
+r fmap.grp 870
+r fmap.grp 871
+r fmap.grp 872
+r fmap.grp 873
+r fmap.grp 874
+r fmap.grp 875
+r fmap.grp 876
+r fmap.grp 877
+r fmap.grp 878
+r fmap.grp 879
+r fmap.grp 880
+r fmap.grp 881
+r fmap.grp 882
+r fmap.grp 883
+r fmap.grp 884
+r fmap.grp 885
+r smp001 1429
+r smp001 1430
+r smp001 1431
+r smp001 1432
+r smp001 1433
+r smp001 1434
+r smp001 1435
+r smp001 1436
+r smp002 1437
+r smp002 1438
+e
+r smp016 1440
+r smp016 1441
+e
+e
+e
+e
+r smp026 1446
+r smp026 1447
+r smp026 1448
+r smp011 1449
+r smp028 1450
+r smp028 1451
+e
+e
+r smp011 1454
+r smp011 1455
+r smp043 1456
+r smp031 1457
+r smp019 1458
+r smp006 1459
+r smp019 1460
+r smp019 1461
+r smp019 1462
+r smp017 1463
+r smp017 1464
+r smp017 1465
+r smp022 1466
+r smp011 1467
+r smp016 1468
+r smp016 1469
+r smp016 1470
+r smp016 1471
+r smp008 1472
+r smp011 1473
+r smp031 1474
+r smp001 1475
+r smp001 1476
+r smp001 1477
+r smp001 1478
+e
+r smp019 1480
+r smp028 1481
+e
+e
+r smp011 1484
+r smp016 1485
+r fmap.grp 886
+r fmap.grp 887
+r fmap.grp 888
+r fmap.grp 889
+r fmap.grp 890
+r fmap.grp 891
+r fmap.grp 892
+r fmap.grp 893
+r fmap.grp 894
+r fmap.grp 895
+r fmap.grp 896
+r fmap.grp 897
+r fmap.grp 898
+r fmap.grp 899
+r fmap.grp 900
+r fmap.grp 901
+r fmap.grp 902
+e
+e
+r fmap.grp 905
+r fmap.grp 906
+r fmap.grp 907
+r fmap.grp 908
+r fmap.grp 909
+r fmap.grp 910
+r fmap.grp 911
+r fmap.grp 912
+r fmap.grp 913
+e
+r fmap.grp 915
+e
+e
+r fmap.grp 918
+r fmap.grp 919
+r fmap.grp 920
+r fmap.grp 921
+r fmap.grp 922
+r fmap.grp 923
+r fmap.grp 924
+r fmap.grp 925
+e
+r fmap.grp 927
+e
+e
+e
+r fmap.grp 931
+r fmap.grp 932
+r fmap.grp 933
+e
+r fmap.grp 935
+r fmap.grp 936
+r fmap.grp 937
+e
+e
+e
+e
+r fmap.grp 935
+e
+e
+e
+e
+e
+r fmap.grp 948
+r fmap.grp 949
+r fmap.grp 950
+e
+e
+e
+r fmap.grp 954
+r fmap.grp 955
+r fmap.grp 956
+r fmap.grp 957
+r fmap.grp 958
+r fmap.grp 959
+r fmap.grp 960
+r fmap.grp 961
+r fmap.grp 962
+r fmap.grp 963
+r fmap.grp 964
+r fmap.grp 965
+r fmap.grp 966
+r fmap.grp 967
+r fmap.grp 968
+r fmap.grp 969
+r fmap.grp 970
+r smp000 1571
+r smp000 1572
+r smp000 1573
+r smp000 1574
+r smp000 1575
+r smp000 1576
+e
+e
+r smp002 1579
+r smp000 1580
+r smp000 1581
+r smp000 1582
+r smp039 1583
+e
+r smp000 1585
+r smp000 1586
+e
+e
+e
+e
+e
+e
+e
+e
+r smp003 1595
+e
+r smp003 1597
+r smp003 1598
+r smp003 1599
+e
+e
+e
+e
+e
+e
+e
+r smp003 1607
+e
+e
+e
+e
+e
+e
+r smp000 1614
+e
+r smp000 1616
+r smp003 1617
+r smp000 1618
+r smp000 1619
+r smp001 1620
+r smp001 1621
+r fmap.grp 972
+r fmap.grp 973
+r fmap.grp 974
+r fmap.grp 975
+r fmap.grp 976
+r fmap.grp 977
+r fmap.grp 978
+r fmap.grp 979
+r fmap.grp 980
+r fmap.grp 981
+r fmap.grp 982
+r fmap.grp 983
+r fmap.grp 984
+r fmap.grp 985
+r fmap.grp 986
+r fmap.grp 987
+r fmap.grp 988
+r fmap.grp 989
+r fmap.grp 990
+r fmap.grp 991
+r fmap.grp 992
+r fmap.grp 993
+r fmap.grp 994
+r fmap.grp 995
+r fmap.grp 996
+r fmap.grp 997
+r fmap.grp 998
+r fmap.grp 999
+r fmap.grp 1000
+r fmap.grp 1001
+r fmap.grp 1002
+r fmap.grp 1003
+r fmap.grp 1004
+r fmap.grp 1005
+r fmap.grp 1006
+r fmap.grp 1007
+r fmap.grp 1008
+r fmap.grp 1009
+r fmap.grp 1010
+r fmap.grp 1011
+r fmap.grp 1012
+r fmap.grp 1013
+e
+e
+r fmap.grp 1016
+r fmap.grp 1017
+r fmap.grp 1018
+r fmap.grp 1019
+r fmap.grp 1020
+r fmap.grp 1021
+r fmap.grp 1022
+r fmap.grp 1023
+r fmap.grp 1024
+r fmap.grp 1025
+r fmap.grp 1026
+r fmap.grp 1027
+r fmap.grp 1028
+r fmap.grp 1029
+r fmap.grp 1030
+r fmap.grp 1031
+r fmap.grp 1032
+r fmap.grp 1033
+r fmap.grp 1034
+r fmap.grp 1035
+r fmap.grp 1036
+r fmap.grp 1037
+r fmap.grp 1038
+r fmap.grp 1039
+r fmap.grp 1040
+e
+e
+r fmap.grp 1043
+r fmap.grp 1044
+r fmap.grp 1045
+r fmap.grp 1046
+r fmap.grp 1047
+r fmap.grp 1048
+r fmap.grp 1049
+r fmap.grp 1050
+r fmap.grp 1051
+r fmap.grp 1052
+r smp004 1703
+r smp004 1704
+r smp004 1705
+r smp004 1706
+r smp004 1707
+r smp004 1708
+r smp004 1709
+r smp004 1710
+r smp004 1711
+r smp004 1712
+r smp004 1713
+r smp004 1714
+r smp004 1715
+r smp004 1716
+r smp004 1717
+r smp011 1718
+r smp004 1719
+r smp004 1720
+r smp004 1721
+r smp004 1722
+r smp004 1723
+r smp004 1724
+r smp004 1725
+r smp004 1726
+r smp004 1727
+r smp004 1728
+r smp004 1729
+r smp004 1730
+r smp004 1731
+r smp004 1732
+r smp004 1733
+r smp004 1734
+r smp019 1735
+r smp004 1736
+e
+e
+e
+r smp007 1740
+r smp007 1741
+r smp007 1742
+r smp015 1743
+r smp053 1744
+r smp074 1745
+r smp074 1746
+r smp001 1747
+r smp001 1748
+r smp001 1749
+r smp001 1750
+r smp005 1751
+r smp005 1752
+r smp005 1753
+r smp005 1754
+r smp005 1755
+r smp007 1756
+r smp007 1757
+r smp007 1758
+e
+r smp007 1760
+r smp008 1761
+e
+e
+r smp008 1764
+r smp008 1765
+r smp008 1766
+r smp007 1767
+r smp008 1768
+e
+r smp082 1770
+r smp007 1771
+r smp007 1772
+r smp042 1773
+r smp042 1774
+r fmap.grp 1053
+r fmap.grp 1054
+r fmap.grp 1055
+r fmap.grp 1056
+r fmap.grp 1057
+r fmap.grp 1058
+r fmap.grp 1059
+r fmap.grp 1060
+r fmap.grp 1061
+r fmap.grp 1062
+r fmap.grp 1063
+r fmap.grp 1064
+r fmap.grp 1065
+r fmap.grp 1066
+r fmap.grp 1067
+r smp000 1790
+r smp000 1791
+r smp000 1792
+r smp000 1793
+r smp000 1794
+r smp000 1795
+r smp000 1796
+r smp000 1797
+r smp000 1798
+r smp000 1799
+r smp000 1800
+r smp000 1801
+r smp000 1802
+r smp000 1803
+r smp026 1804
+r smp026 1805
+r smp026 1806
+r smp026 1807
+e
+e
+e
+e
+e
+r fmap.grp 1068
+r fmap.grp 1069
+r fmap.grp 1070
+r smp049 1816
+r smp049 1817
+e
+e
+e
+e
+r smp049 1822
+r smp049 1823
+r smp049 1824
+r smp049 1825
+e
+r smp049 1827
+r smp049 1828
+r smp049 1829
+r smp049 1830
+r smp049 1831
+r smp049 1832
+r smp049 1833
+r smp049 1834
+r smp049 1835
+r smp049 1836
+e
+e
+e
+e
+e
+r smp005 1842
+r smp008 1843
+r smp049 1844
+r smp008 1845
+r smp018 1846
+r smp005 1847
+r smp008 1848
+r smp008 1849
+r smp050 1850
+r smp034 1851
+e
+e
+e
+e
+e
+e
+r smp049 1858
+r smp049 1859
+r smp049 1860
+r smp049 1859
+r fmap.grp 1071
+r fmap.grp 1072
+r fmap.grp 1073
+r fmap.grp 1074
+r fmap.grp 1075
+r fmap.grp 1076
+r fmap.grp 1077
+r fmap.grp 1078
+r fmap.grp 1079
+r fmap.grp 1080
+r fmap.grp 1081
+r fmap.grp 1082
+r fmap.grp 1083
+r fmap.grp 1084
+r fmap.grp 1085
+r fmap.grp 1086
+e
+r fmap.grp 1088
+r fmap.grp 1089
+r fmap.grp 1090
+r fmap.grp 1091
+r fmap.grp 1092
+r fmap.grp 1093
+r fmap.grp 1094
+r fmap.grp 1095
+r fmap.grp 1096
+r fmap.grp 1097
+r fmap.grp 1098
+r fmap.grp 1099
+r fmap.grp 1100
+r fmap.grp 1101
+r fmap.grp 1102
+e
+r fmap.grp 1104
+r fmap.grp 1105
+r fmap.grp 1106
+r fmap.grp 1107
+r fmap.grp 1108
+r fmap.grp 1109
+r fmap.grp 1110
+r fmap.grp 1111
+e
+e
+r fmap.grp 1114
+r fmap.grp 1115
+r fmap.grp 1116
+r fmap.grp 1117
+r fmap.grp 1118
+r fmap.grp 1119
+r fmap.grp 1120
+r fmap.grp 1121
+r fmap.grp 1122
+r fmap.grp 1123
+r fmap.grp 1124
+r smp005 1916
+r smp005 1917
+r smp005 1918
+r smp005 1919
+r smp005 1920
+r smp005 1921
+r smp005 1922
+r smp005 1923
+r smp005 1924
+r smp005 1925
+r smp005 1926
+r smp018 1927
+r smp005 1928
+e
+e
+r smp005 1931
+r smp018 1932
+r smp005 1933
+r smp018 1934
+r smp005 1935
+r smp005 1936
+r smp005 1937
+r smp005 1938
+r smp005 1939
+r smp005 1940
+r smp005 1941
+r smp039 1942
+r smp039 1943
+r smp039 1944
+e
+e
+r smp039 1947
+r smp039 1948
+r smp039 1949
+r smp039 1950
+r smp039 1951
+r smp039 1952
+r smp039 1953
+r smp039 1954
+r smp039 1955
+r smp039 1956
+r smp039 1957
+r smp039 1958
+r smp039 1959
+r smp039 1960
+r smp039 1961
+e
+r smp017 1963
+r smp006 1964
+r smp017 1965
+e
+r smp035 1967
+r smp017 1968
+r smp017 1969
+r smp035 1970
+r smp017 1971
+e
+r smp017 1973
+r smp017 1974
+e
+r smp006 1976
+r smp017 1977
+r smp017 1978
+r smp017 1979
+r smp017 1980
+r smp006 1981
+r smp006 1982
+e
+r smp017 1984
+r smp017 1985
+r smp017 1986
+r smp006 1987
+r smp006 1988
+e
+r smp006 1990
+r smp017 1991
+r smp006 1992
+r smp006 1993
+r smp006 1994
+r smp017 1995
+r smp017 1996
+e
+r smp006 1998
+r smp006 1999
+e
+r smp006 2001
+r smp006 2002
+e
+r smp006 2004
+r smp006 2005
+e
+r smp006 2007
+r smp006 2008
+e
+r smp006 2010
+r smp006 2011
+r smp006 2012
+r smp006 2013
+r smp006 2014
+e
+e
+e
+r smp006 2018
+r smp006 2019
+e
+r smp006 2021
+r smp006 2022
+r smp006 2023
+r smp006 2024
+e
+r smp006 2026
+r smp006 2027
+r smp018 2028
+e
+r smp005 2030
+r smp018 2031
+r smp005 2032
+r smp018 2033
+e
+r smp005 2035
+r smp065 2036
+r smp065 2037
+r smp065 2038
+r smp065 2039
+r smp065 2040
+r smp065 2041
+r smp065 2042
+r smp066 2043
+r smp066 2044
+r smp065 2045
+r smp065 2046
+r smp065 2047
+r smp065 2048
+r smp065 2049
+e
+r smp065 2051
+r smp066 2052
+r smp065 2053
+r smp065 2054
+r smp066 2055
+r smp065 2056
+r smp066 2057
+r smp065 2058
+r smp065 2059
+r smp066 2060
+r smp065 2061
+r smp066 2062
+r smp066 2063
+e
+r smp066 2065
+e
+r smp066 2067
+r smp066 2068
+e
+r smp065 2070
+r smp065 2071
+r smp065 2072
+r smp065 2073
+r smp065 2074
+r smp065 2075
+r smp065 2076
+e
+e
+r smp066 2079
+r smp065 2080
+r smp065 2081
+r smp079 2082
+r smp066 2083
+r smp065 2084
+r smp065 2085
+r smp065 2086
+r smp065 2087
+r smp065 2088
+r smp065 2089
+r fmap.grp 1027
+r fmap.grp 1028
+r fmap.grp 1029
+r fmap.grp 1030
+r fmap.grp 1031
+r fmap.grp 1032
+r fmap.grp 1033
+r fmap.grp 1034
+r fmap.grp 1035
+r fmap.grp 1036
+r fmap.grp 1037
+r fmap.grp 1038
+e
+e
+r fmap.grp 1041
+e
+r fmap.grp 1043
+r fmap.grp 1044
+r fmap.grp 1045
+r fmap.grp 1046
+r fmap.grp 1047
+r fmap.grp 1048
+r fmap.grp 1049
+r fmap.grp 1050
+r fmap.grp 1051
+r fmap.grp 1052
+r smp008 2116
+r smp012 2117
+r smp012 2118
+r smp008 2119
+e
+r smp008 2121
+r smp008 2122
+r smp008 2123
+r smp008 2124
+r smp008 2125
+r smp008 2126
+r smp008 2127
+r smp008 2128
+r smp008 2129
+r smp008 2130
+r smp008 2131
+r smp008 2132
+r smp008 2133
+r smp008 2134
+e
+r smp012 2136
+e
+r smp008 2138
+r smp012 2139
+r smp012 2140
+r smp008 2141
+r smp008 2142
+r smp076 2143
+r smp008 2144
+e
+e
+e
+r smp008 2148
+r smp008 2149
+r smp008 2150
+r smp008 2151
+r smp008 2152
+r smp008 2153
+r smp008 2154
+r smp008 2155
+r smp008 2156
+r smp008 2157
+r smp008 2158
+e
+e
+e
+r smp001 1429
+r smp001 1430
+r smp001 1431
+r smp022 2165
+r smp001 1433
+r smp001 1434
+r smp001 1435
+r smp068 2169
+r smp006 2170
+r smp006 2171
+r smp006 2172
+r smp032 2173
+r smp032 2174
+r smp032 2175
+r smp064 2176
+r smp064 2177
+r smp054 2178
+e
+r smp054 2180
+r smp054 2181
+r smp032 2182
+r smp032 2183
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp013 2204
+r smp013 2205
+r smp013 2206
+r smp013 2207
+r smp013 2208
+r smp013 2209
+r smp013 2210
+r smp013 2211
+r smp013 2212
+r smp013 2213
+r smp013 2214
+r smp013 2215
+r smp013 2216
+r smp013 2217
+e
+r smp013 2219
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp005 2230
+r smp019 2231
+r smp019 2232
+r smp049 2233
+e
+e
+e
+r smp056 2237
+e
+e
+r smp056 2240
+r smp012 2241
+r smp012 2242
+r smp012 2243
+r smp012 2244
+e
+r smp012 2246
+e
+r smp012 2248
+r smp012 2249
+r smp012 2250
+r smp029 2251
+r smp076 2252
+r smp076 2253
+r smp076 2254
+r smp015 2255
+r smp015 2256
+e
+r smp015 2258
+r smp015 2259
+r smp015 2260
+r smp015 2261
+r smp015 2262
+r smp015 2263
+r smp015 2264
+r smp015 2265
+r smp015 2266
+r smp015 2267
+r smp015 2268
+e
+r smp015 2270
+r smp015 2271
+r smp015 2272
+r smp015 2273
+r smp015 2274
+r smp015 2275
+r smp015 2276
+r smp015 2277
+r smp015 2278
+r smp015 2279
+r smp015 2280
+r smp015 2281
+r smp015 2282
+r smp015 2283
+r smp015 2284
+r smp015 2285
+r smp015 2286
+r smp015 2287
+r smp015 2288
+r smp055 2289
+r smp055 2290
+r smp075 2291
+r smp075 2292
+r smp025 2293
+r smp025 2294
+r smp025 2295
+e
+e
+r smp063 2298
+e
+e
+e
+e
+e
+e
+e
+e
+r smp002 2307
+e
+e
+e
+e
+e
+e
+e
+r smp022 2315
+r smp022 2316
+r smp022 2317
+r smp022 2318
+r smp022 2319
+r smp022 2320
+r smp022 2321
+r smp022 2322
+r smp022 2323
+r smp022 2324
+r smp022 2325
+r smp055 2326
+r smp018 2327
+r smp018 2328
+r smp018 2329
+r smp018 2330
+r smp083 2331
+r smp083 2332
+r smp037 2333
+e
+e
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp037 2339
+r smp037 2339
+r smp037 2339
+r smp037 2339
+r smp037 2339
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp037 2336
+r smp083 2351
+r smp083 2352
+r smp083 2353
+r smp083 2354
+r smp083 2355
+r smp083 2356
+r smp083 2357
+r smp083 2358
+r smp083 2359
+r smp083 2360
+r smp083 2361
+r smp083 2362
+r smp083 2363
+r smp083 2364
+r smp004 2365
+r smp004 2366
+r smp046 2367
+r smp046 2368
+r smp020 2369
+r smp020 2370
+r smp079 2371
+r smp079 2372
+e
+e
+e
+e
+r smp074 2377
+r smp074 2378
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp000 2401
+r smp009 2402
+r smp000 2403
+r smp002 2404
+r smp009 2405
+r smp000 2406
+r smp000 2407
+r smp001 2408
+e
+e
+r smp030 2411
+r smp055 2412
+r smp022 2413
+r smp024 2414
+r smp000 2415
+r smp011 2416
+r smp011 2417
+r smp001 2418
+r smp000 2419
+r smp030 2420
+r smp040 2421
+r smp022 2422
+e
+r smp040 2424
+r smp001 2425
+r smp040 2426
+r smp002 2427
+r smp009 2428
+r smp001 2429
+r smp000 2430
+r smp022 2431
+r smp032 2432
+r smp022 2433
+r smp024 2434
+r smp022 2435
+r smp050 2436
+r smp043 2437
+r smp043 2438
+r smp044 2439
+r smp028 2440
+r smp000 2441
+r smp019 2442
+r smp038 2443
+e
+r smp033 2445
+r smp033 2446
+e
+r smp013 2448
+r smp014 2449
+e
+r smp013 2451
+e
+e
+e
+r smp019 2455
+r smp016 2456
+r smp016 2457
+r smp016 2458
+r smp019 2459
+r smp019 2460
+r smp016 2461
+r smp016 2462
+r smp016 2463
+r smp010 2464
+r smp010 2465
+r smp010 2466
+r smp010 2467
+r smp010 2468
+r smp010 2469
+r smp010 2470
+r smp010 2471
+r smp006 2472
+r smp064 2473
+e
+r smp055 2475
+r smp055 2476
+r smp055 2477
+r smp055 2478
+r smp055 2479
+r smp055 2480
+r smp043 2481
+r smp043 2482
+r smp032 2483
+r smp032 2484
+r smp031 2485
+r smp031 2486
+r smp031 2487
+r smp006 2488
+e
+r smp006 2490
+r smp006 2491
+r smp006 2492
+r smp006 2493
+e
+e
+e
+e
+e
+e
+e
+r smp000 2501
+r smp000 2502
+r smp000 2503
+r smp000 2504
+r smp000 2505
+r smp000 2506
+r smp000 2507
+r smp000 2508
+r smp000 2509
+r smp000 2510
+r smp000 2511
+r smp000 2512
+r smp000 2513
+r smp000 2514
+r smp000 2515
+r smp000 2516
+r smp000 2517
+r smp000 2518
+r smp000 2519
+r smp000 2520
+r smp000 2521
+r smp000 2522
+r smp000 2523
+r smp000 2524
+r smp000 2525
+r smp000 2526
+r smp000 2527
+r smp000 2528
+r smp066 2529
+r smp066 2530
+r smp066 2531
+r smp066 2532
+r smp066 2533
+r smp066 2534
+r smp066 2535
+r smp066 2535
+r smp066 2537
+r smp066 2537
+r smp066 2539
+r smp066 2539
+r smp066 2537
+r smp066 2537
+r smp066 2530
+r smp066 2529
+r smp001 2545
+r smp001 2546
+r smp001 2547
+r smp064 2548
+r smp064 2549
+r smp032 2550
+e
+e
+r smp001 2553
+r smp001 2554
+r smp001 2555
+r smp001 2556
+r smp001 2557
+r smp001 2558
+r smp001 2559
+r smp001 2560
+r smp001 2561
+r smp001 2562
+r smp001 2563
+r smp001 2564
+r smp001 2565
+r smp074 2566
+r smp074 2567
+r smp074 2568
+r smp074 2569
+r smp039 2570
+r smp039 2571
+r smp039 2572
+r smp039 2573
+r smp039 2574
+r smp039 2575
+r smp038 2576
+r smp038 2577
+r smp038 2578
+r smp038 2579
+r smp038 2580
+r smp038 2581
+r smp038 2577
+r smp000 2583
+r smp050 2584
+r smp029 2585
+r smp027 2586
+r smp029 2587
+r smp026 2588
+r smp025 2589
+r smp025 2590
+r smp011 2591
+r smp026 2592
+r smp041 2593
+r smp041 2594
+r smp027 2595
+r smp026 2596
+r smp031 2597
+r smp031 2598
+r smp027 2599
+r smp026 2600
+r smp027 2601
+r smp027 2602
+r smp027 2603
+r smp026 2604
+r smp049 2605
+r smp024 2606
+r smp024 2607
+r smp024 2608
+r fight097.grp 7
+r fight097.grp 21
+r fight097.grp 0
+r fight097.grp 14
+r fight019.grp 42
+r smp027 2614
+r smp025 2977
+r smp025 2969
+r fight022.grp 16
+r fight022.grp 0
+r smp033 2619
+r smp050 2620
+r smp050 2621
+r smp050 2622
+r smp050 2623
+r smp050 2624
+r smp050 2625
+r smp050 2626
+r smp050 2627
+r smp050 2628
+r fight099.grp 12
+r fight099.grp 36
+r fight099.grp 0
+r smp039 2632
+r smp039 2633
+r smp039 2634
+r smp039 2635
+r smp039 2636
+r smp039 2637
+r fight101.grp 8
+r fight101.grp 24
+r fight101.grp 0
+r fight101.grp 16
+r smp004 2642
+r fight016.grp 13
+r smp011 2644
+r smp044 2645
+r smp072 2646
+r smp011 2647
+r smp009 2648
+r smp012 2649
+r smp011 2650
+r smp011 2651
+r smp012 2652
+r smp011 2653
+r smp011 2654
+r smp011 2655
+r smp011 2656
+r smp011 2657
+r smp011 2658
+r smp011 2659
+e
+e
+r smp011 2662
+e
+e
+r smp011 2665
+e
+r smp011 2667
+e
+e
+r smp012 2670
+r smp011 2671
+e
+e
+r smp011 2674
+e
+r smp025 2676
+r smp074 2677
+e
+r smp033 2679
+e
+r smp011 2681
+r smp011 2682
+e
+r smp025 2684
+e
+r fight070.grp 14
+e
+e
+r smp011 2689
+r fight005.grp 15
+e
+e
+e
+r smp043 2694
+r smp043 2695
+r smp011 2696
+r smp043 2697
+r smp033 2698
+r smp033 2699
+e
+r smp011 2701
+r smp011 2702
+r smp034 2703
+r smp034 2704
+r smp011 2705
+r smp011 2706
+r smp068 2707
+r smp068 2708
+r smp068 2709
+r smp028 2710
+r smp028 2711
+r smp028 2712
+r smp011 2713
+r smp011 2714
+r smp011 2715
+r smp011 2716
+r smp011 2717
+r smp011 2718
+e
+r smp011 2720
+e
+r smp011 2722
+e
+r smp013 2724
+r smp013 2725
+r smp011 2726
+r smp011 2727
+r smp011 2728
+r smp068 2729
+r smp012 1332
+r smp068 2731
+r smp068 2732
+r smp068 2733
+r smp033 2734
+r smp033 2735
+r smp033 2736
+r smp033 2737
+r smp033 2738
+r smp033 2739
+r smp033 2740
+r smp033 2741
+r smp033 2742
+r smp033 2743
+r smp033 2744
+r smp033 2745
+r smp033 2746
+r smp033 2747
+r smp033 2748
+r smp011 2749
+r smp033 2750
+r smp011 2751
+r smp033 2752
+r smp011 2753
+r smp033 2754
+r smp011 2755
+r smp026 2756
+r smp026 2757
+r smp026 2758
+r smp026 2759
+r smp026 2760
+r smp026 2761
+r smp026 2762
+r smp033 2763
+r smp033 2764
+r smp033 2765
+r smp033 2766
+r smp033 2767
+r smp033 2768
+r smp033 2769
+r smp033 2770
+r smp033 2771
+r smp033 2772
+r smp033 2773
+r smp033 2774
+r smp033 2775
+r smp033 2776
+r smp025 2777
+r smp025 2778
+r smp025 2779
+r smp025 2780
+r smp025 2781
+r smp025 2782
+r smp025 2783
+r smp025 2784
+r smp025 2785
+r smp025 2786
+r smp025 2787
+r smp025 2788
+r smp025 2789
+r smp025 2790
+r smp025 2791
+r smp025 2792
+r smp025 2793
+r smp025 2794
+r smp025 2795
+r smp025 2796
+r smp025 2797
+r smp025 2798
+r smp025 2799
+r smp025 2800
+r smp025 2801
+r smp025 2802
+r smp025 2803
+r smp025 2804
+r smp025 2805
+r smp025 2806
+r smp025 2807
+r smp011 2808
+r smp025 2809
+r smp025 2810
+r smp025 2811
+r smp025 2812
+r smp025 2813
+r smp025 2814
+r smp025 2815
+r smp025 2816
+r smp025 2817
+r smp025 2818
+r smp025 2819
+r smp025 2820
+r smp025 2821
+r smp025 2822
+r smp025 2823
+r smp025 2824
+r smp025 2825
+r smp025 2826
+r smp025 2827
+r smp025 2828
+r smp025 2829
+r smp025 2830
+r smp025 2831
+r smp025 2832
+r smp025 2833
+r smp025 2834
+r smp025 2835
+r smp025 2836
+r smp025 2837
+r smp025 2838
+r smp025 2839
+r smp025 2840
+r smp025 2841
+r smp025 2842
+r smp025 2843
+r smp025 2844
+r smp025 2845
+r smp025 2846
+r smp057 2847
+r smp057 2848
+r smp041 2849
+r smp041 2850
+r smp041 2851
+r smp027 2852
+r smp027 2853
+r smp029 2854
+r smp029 2855
+r smp016 1374
+r smp031 2857
+r smp031 2858
+r smp026 2859
+r smp026 2860
+r smp040 2861
+r smp040 2862
+r smp040 2861
+r smp040 2862
+r smp040 2861
+r smp040 2866
+r smp040 2867
+r smp040 2868
+r smp040 2869
+r smp040 2868
+r smp040 2871
+r smp040 2867
+r smp040 2866
+r smp040 2861
+r fight031.grp 11
+r smp055 2876
+r smp055 2877
+r smp055 2877
+r smp055 2879
+r smp055 2879
+r smp055 2881
+r smp055 2879
+r smp055 2883
+r smp055 2884
+r smp055 2885
+r smp055 2885
+r smp055 2887
+r smp055 2885
+r smp055 2889
+r smp055 2890
+r smp055 2891
+r smp055 2892
+r smp055 2893
+r smp055 2894
+r smp055 2895
+r smp055 2896
+r smp055 2897
+r smp055 2898
+r smp055 2899
+r smp055 2900
+r smp055 2901
+r smp055 2902
+r smp055 2895
+r smp055 2896
+r smp055 2905
+r smp055 2906
+r smp055 2907
+r smp055 2908
+r smp055 2909
+r smp055 2910
+r smp055 2911
+r smp055 2912
+r smp055 2913
+r smp055 2914
+r smp055 2915
+r smp055 2916
+r smp055 2917
+r smp055 2918
+r smp055 2919
+r smp055 2918
+r smp055 2918
+r smp055 2922
+r smp055 2923
+r smp055 2924
+r smp055 2923
+r smp055 2926
+r smp055 2923
+r smp055 2928
+r smp055 2918
+r smp055 2930
+r smp056 2931
+r fight036.grp 1
+r smp056 2933
+r smp056 2934
+r smp056 2935
+r smp056 2936
+r smp056 2937
+r smp056 2938
+r smp056 2939
+r smp056 2940
+r smp056 2941
+r smp056 2942
+r smp056 2942
+r smp026 2944
+r smp026 2945
+r smp009 2946
+r smp026 2947
+r smp081 2948
+e
+e
+e
+r smp030 2952
+e
+r smp026 2954
+r smp026 2955
+r smp059 2956
+r smp059 2957
+r smp059 2958
+r smp059 2959
+r smp059 2960
+r smp059 2961
+r smp059 2956
+r smp036 2963
+r smp036 2964
+r smp036 2965
+r smp036 2966
+e
+e
+r smp025 2969
+r smp026 2970
+e
+e
+r fight022.grp 0
+r fight022.grp 32
+e
+e
+r smp025 2977
+r smp026 2978
+r smp025 2979
+e
+e
+r smp026 2982
+e
+e
+r smp025 2985
+r smp026 2986
+r smp049 2987
+r smp049 2988
+r smp049 2989
+r smp049 2989
+r smp049 2988
+r smp049 2992
+r smp049 2993
+r smp049 2993
+r smp049 2995
+r smp049 2996
+r smp050 2997
+r smp050 2998
+r smp050 2999
+r smp050 2999
+r smp050 2998
+r smp050 3002
+r smp050 3003
+r smp050 3003
+r smp050 3005
+r smp050 3006
+r smp049 2996
+r smp049 2995
+r smp049 2993
+r smp049 2993
+r smp049 2992
+r smp049 2987
+r smp050 3006
+r smp050 3005
+r smp050 3003
+r smp050 3003
+r smp050 3002
+r smp050 2997
+r smp036 3019
+r smp036 3020
+r smp036 3021
+r smp036 3022
+r fight031.grp 11
+r fight031.grp 33
+r fight031.grp 0
+e
+r smp026 3027
+r smp025 3028
+e
+r smp055 3030
+r smp026 3031
+r smp025 3032
+e
+r smp018 3034
+r smp026 3035
+r smp025 3036
+r smp055 3037
+e
+r fight026.grp 27
+r smp069 3040
+r smp069 3041
+r smp069 3042
+r smp069 3043
+r smp075 3044
+r smp075 3045
+r smp009 3046
+r smp048 3047
+r smp048 3048
+r smp048 3049
+r smp048 3050
+r smp048 3051
+r smp025 3994
+r smp019 3053
+r smp019 3054
+r smp019 3055
+r smp019 3056
+r smp019 3057
+r smp019 3058
+e
+r smp045 3060
+r smp023 3061
+r smp023 3062
+r smp023 3063
+r smp023 3064
+r smp023 3065
+r smp023 3066
+r smp023 3067
+r smp023 3068
+r smp023 3069
+r smp023 3068
+r smp023 3069
+r smp023 3068
+r smp023 3073
+r smp023 3066
+r smp047 3075
+r smp020 3076
+r smp020 3077
+e
+r smp020 3079
+r smp021 3080
+r smp021 3081
+r smp021 3082
+r smp021 3083
+r smp021 3084
+r smp021 3084
+r smp021 3086
+r smp021 3087
+r smp021 3088
+r smp021 3089
+r smp021 3090
+r smp021 3091
+r smp021 3092
+r smp007 3093
+r smp018 3094
+r smp007 3095
+r smp007 3096
+r smp007 3097
+r smp007 3098
+r smp007 3099
+r smp007 3100
+r smp007 3099
+r smp007 3100
+r smp007 3098
+r smp007 3099
+r smp007 3105
+r smp007 3106
+r smp007 3107
+r smp007 3108
+r smp007 3109
+r smp007 3110
+r smp007 3111
+r smp007 3112
+r smp047 3113
+r fight069.grp 14
+r fight069.grp 15
+r fight069.grp 16
+r fight069.grp 17
+r fight069.grp 18
+r fight069.grp 19
+r fight069.grp 20
+r fight069.grp 21
+r fight069.grp 22
+r fight069.grp 23
+r fight069.grp 24
+r fight069.grp 25
+r fight069.grp 26
+r fight069.grp 27
+r smp020 3128
+r smp020 3129
+r smp020 3130
+r smp020 3131
+r smp051 3132
+r smp051 3133
+r smp051 3134
+r smp051 3135
+r smp051 3136
+r smp051 3137
+r smp051 3138
+r smp051 3139
+r smp051 3140
+r smp051 3141
+r smp003 3142
+r smp003 3143
+r smp003 3144
+r smp003 3145
+r smp051 3146
+r smp051 3147
+r fight109.grp 10
+r fight109.grp 30
+r smp052 3150
+e
+e
+r smp051 3153
+r smp042 3154
+r smp052 3155
+r smp042 3156
+r smp051 3157
+r smp042 3158
+r smp042 3159
+r smp042 3160
+r smp042 3161
+r smp042 3162
+r smp042 3163
+r smp042 3162
+r smp042 3161
+r smp042 3160
+r smp042 3159
+r smp042 3168
+r smp042 3169
+r smp053 3170
+r smp053 3171
+r smp053 3172
+r smp053 3173
+r smp053 3174
+r smp053 3175
+r smp053 3176
+r smp053 3177
+r smp053 3178
+r smp053 3179
+r smp035 3180
+r smp035 3181
+r smp035 3182
+r smp035 3183
+r smp035 3184
+r smp035 3185
+r smp035 3186
+r smp062 3187
+r smp062 3188
+r smp062 3189
+r smp062 3190
+r fight048.grp 17
+r smp028 3192
+r smp028 3193
+r smp028 3194
+r smp028 3195
+r smp028 3196
+r smp028 3197
+r smp028 3198
+r smp028 3199
+r smp028 3200
+r smp028 3201
+r smp028 3202
+r smp028 3203
+r smp028 3194
+r smp040 3205
+r smp040 3206
+r smp077 3207
+r smp054 3208
+e
+r smp077 3210
+r smp077 3211
+r smp077 3212
+r smp077 3213
+r smp077 3214
+r smp077 3215
+r smp077 3216
+r smp077 3217
+r smp077 3218
+r smp077 3219
+r smp077 3220
+r smp077 3221
+r smp077 3222
+r smp077 3223
+r smp077 3224
+r smp053 3225
+r smp053 3226
+r smp053 3227
+r smp053 3228
+r smp053 3229
+r smp053 3230
+r smp053 3231
+r smp053 3232
+r smp053 3233
+r smp053 3234
+r smp053 3235
+r smp053 3236
+r smp053 3237
+r smp053 3238
+r smp053 3239
+r smp053 3240
+r smp053 3241
+r smp053 3225
+r smp053 3243
+r smp053 3244
+r smp053 3245
+r smp053 3246
+r smp053 3247
+r smp053 3248
+r smp053 3249
+r smp053 3250
+r smp053 3251
+r smp053 3252
+r smp053 3253
+r smp053 3254
+r smp053 3243
+r smp053 3243
+r smp053 3243
+r smp053 3243
+r smp053 3243
+r smp053 3243
+r smp053 3261
+r smp053 3262
+r fight096.grp 0
+r fight096.grp 1
+r fight096.grp 1
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r fight096.grp 10
+r smp042 3274
+r smp040 3275
+r smp040 3276
+r smp040 3277
+r smp040 3278
+r smp001 3279
+r smp001 3280
+r smp001 3281
+r smp001 3282
+r smp003 3283
+r smp003 3284
+r smp003 3285
+e
+e
+e
+e
+r smp001 3290
+r smp001 3291
+r smp001 3292
+r smp001 3293
+e
+e
+e
+e
+r smp061 3298
+r smp061 3299
+r smp035 3300
+e
+r smp060 3302
+r smp060 3303
+r smp060 3304
+r smp060 3305
+r smp060 3306
+r smp060 3307
+r smp060 3308
+r smp060 3309
+r smp060 3310
+r smp060 3311
+r smp060 3312
+r smp060 3313
+r smp060 3314
+r smp060 3315
+r smp060 3316
+r smp060 3317
+r smp060 3318
+r smp060 3319
+r smp060 3319
+r smp060 3318
+r smp060 3322
+r smp060 3323
+r smp060 3324
+r smp060 3325
+r smp060 3326
+r smp060 3327
+r smp060 3328
+r smp060 3329
+r smp060 3330
+r smp060 3331
+r smp060 3330
+r smp060 3333
+r smp060 3334
+r smp060 3325
+r smp060 3336
+r smp060 3337
+r smp060 3338
+r smp060 3339
+r smp060 3340
+r smp060 3341
+r smp060 3342
+r smp060 3342
+r smp060 3341
+r smp060 3345
+r smp060 3346
+r smp060 3347
+r smp062 3348
+r smp062 3349
+r smp062 3350
+r smp062 3351
+r smp062 3352
+r smp062 3353
+r smp062 3354
+r smp062 3355
+r smp062 3356
+r smp062 3357
+r smp062 3358
+r smp062 3358
+r smp062 3360
+r smp062 3361
+r smp062 3362
+r smp062 3363
+r smp062 3364
+r smp062 3365
+r smp062 3366
+r smp062 3367
+r smp062 3368
+r smp062 3369
+r smp062 3370
+r smp062 3371
+r fight092.grp 8
+r fight092.grp 24
+r fight092.grp 0
+r fight092.grp 16
+r fight102.grp 22
+e
+r smp008 3378
+r smp008 3379
+r smp008 3380
+r smp008 3381
+r smp008 3382
+r fight078.grp 22
+r fight079.grp 0
+r fight085.grp 8
+r fight086.grp 33
+r fight094.grp 0
+r smp063 3388
+r fight094.grp 20
+r fight094.grp 30
+r smp071 3391
+r smp071 3392
+r smp071 3393
+r smp009 3394
+r smp071 3395
+r smp071 3396
+r smp071 3397
+r smp037 3398
+r smp037 3399
+r smp037 3400
+r smp037 3401
+r smp037 3402
+r smp017 3403
+r smp017 3404
+r smp017 3405
+r smp016 3406
+r smp016 3407
+r smp016 3408
+r smp078 3409
+r smp070 3410
+r smp070 3411
+r smp070 3412
+r smp070 3413
+r smp070 3414
+r smp070 3415
+r smp070 3416
+r smp070 3417
+r smp070 3418
+r smp070 3419
+r smp070 3420
+r smp070 3421
+r smp070 3422
+r smp070 3423
+r smp070 3424
+r smp070 3425
+r smp070 3426
+r smp070 3427
+r smp070 3428
+r smp070 3428
+r smp070 3428
+r smp070 3428
+r smp070 3432
+r smp070 3433
+r smp070 3434
+r smp070 3435
+r smp070 3435
+r smp070 3437
+r smp070 3438
+r smp070 3439
+r smp070 3440
+r smp070 3441
+r smp070 3442
+r smp070 3443
+r smp070 3428
+r smp070 3445
+r smp070 3446
+r smp070 3447
+r smp070 3448
+r smp070 3449
+r smp070 3450
+r smp070 3451
+r smp070 3452
+r smp070 3453
+r smp070 3454
+r smp070 3455
+r smp070 3456
+r smp070 3457
+r smp070 3458
+r smp070 3459
+r smp070 3460
+r smp070 3461
+r smp070 3462
+r smp070 3463
+r smp070 3464
+r smp070 3465
+r smp070 3466
+r smp070 3467
+r smp070 3468
+r smp070 3469
+r smp070 3470
+r smp070 3471
+r smp070 3472
+r smp070 3473
+r smp070 3474
+r smp070 3475
+r smp070 3476
+r smp070 3477
+r smp070 3478
+r smp070 3479
+r smp070 3480
+r smp070 3481
+r smp070 3482
+r smp070 3483
+r smp070 3483
+r smp070 3485
+r smp070 3486
+r smp070 3487
+r smp070 3485
+r smp070 3489
+r smp070 3490
+r smp070 3491
+r smp070 3492
+r smp070 3493
+r smp070 3494
+r smp070 3495
+r smp070 3467
+r smp070 3497
+r smp070 3498
+r smp070 3497
+r smp070 3467
+r mmap.grp 3501
+r mmap.grp 3502
+r mmap.grp 3503
+r mmap.grp 3504
+r fmap.grp 3002
+r fmap.grp 3003
+r fmap.grp 3001
+r fmap.grp 3004
+r fmap.grp 3006
+r fmap.grp 3005
+r mmap.grp 3511
+r fmap.grp 3013
+r fmap.grp 3007
+r fmap.grp 3009
+r fmap.grp 3012
+r fmap.grp 3011
+r fmap.grp 3016
+r fmap.grp 3010
+r fmap.grp 3015
+r fmap.grp 3008
+r fmap.grp 3018
+r mmap.grp 3522
+r mmap.grp 3523
+r fmap.grp 3022
+r fmap.grp 3023
+r fmap.grp 3024
+r fmap.grp 3027
+r fmap.grp 3025
+r fmap.grp 3014
+r fmap.grp 3020
+r fmap.grp 3021
+r fmap.grp 3026
+r mmap.grp 3533
+r mmap.grp 3534
+r fmap.grp 3019
+r mmap.grp 3536
+r fmap.grp 3029
+r mmap.grp 3538
+r mmap.grp 3539
+r fmap.grp 3067
+r fmap.grp 3089
+r fmap.grp 3096
+r fmap.grp 3094
+r fmap.grp 3091
+r mmap.grp 3545
+r fmap.grp 3079
+r mmap.grp 3547
+r fmap.grp 3092
+r mmap.grp 3549
+r mmap.grp 3550
+r fmap.grp 3082
+r fmap.grp 3070
+r fmap.grp 3081
+r fmap.grp 3084
+r mmap.grp 3555
+r fmap.grp 3072
+r fmap.grp 3088
+r fmap.grp 3073
+r fmap.grp 3077
+r mmap.grp 3560
+r mmap.grp 3561
+r mmap.grp 3562
+r fmap.grp 3099
+r fmap.grp 3090
+r fmap.grp 3065
+r mmap.grp 3566
+r mmap.grp 3567
+r mmap.grp 3568
+r mmap.grp 3569
+r mmap.grp 3570
+r mmap.grp 3571
+r fmap.grp 3074
+r mmap.grp 3573
+r fmap.grp 3069
+r fmap.grp 3086
+r fmap.grp 3078
+r mmap.grp 3577
+r mmap.grp 3578
+r mmap.grp 3579
+r fmap.grp 3097
+r fmap.grp 3095
+r fmap.grp 3093
+r mmap.grp 3583
+r mmap.grp 3584
+r fmap.grp 3085
+r mmap.grp 3586
+r mmap.grp 3587
+r mmap.grp 3588
+r mmap.grp 3589
+r mmap.grp 3590
+r mmap.grp 3591
+r fmap.grp 3080
+r fmap.grp 3080
+r fmap.grp 3068
+r fmap.grp 3076
+r fmap.grp 3075
+r fmap.grp 3055
+r fmap.grp 3052
+r fmap.grp 3053
+r mmap.grp 3600
+r mmap.grp 3601
+r mmap.grp 3602
+r mmap.grp 3603
+r mmap.grp 3604
+r mmap.grp 3605
+r mmap.grp 3606
+r mmap.grp 3607
+r fmap.grp 3033
+r fmap.grp 3034
+r mmap.grp 3610
+r mmap.grp 3611
+r fmap.grp 3037
+r fmap.grp 3038
+r fmap.grp 3039
+r fmap.grp 3040
+r fmap.grp 3041
+r fmap.grp 3042
+r mmap.grp 3618
+r fmap.grp 3044
+r mmap.grp 3620
+r fmap.grp 3048
+r fmap.grp 3049
+r fmap.grp 3050
+r fmap.grp 3051
+r fmap.grp 3017
+r fmap.grp 3100
+r fmap.grp 3101
+r mmap.grp 3628
+r fmap.grp 3103
+r fmap.grp 3104
+r fmap.grp 3105
+r fmap.grp 3106
+r fmap.grp 3107
+r fmap.grp 3108
+r mmap.grp 3635
+r mmap.grp 3636
+r fmap.grp 3111
+r mmap.grp 3638
+r fmap.grp 3113
+r fmap.grp 3114
+r fmap.grp 3115
+r fmap.grp 3116
+r fmap.grp 3117
+r mmap.grp 3644
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r mmap.grp 3659
+r fmap.grp 3148
+r fmap.grp 3083
+r mmap.grp 3662
+r mmap.grp 3663
+r mmap.grp 3664
+r mmap.grp 3665
+r mmap.grp 3666
+r mmap.grp 3667
+r mmap.grp 3668
+r mmap.grp 3669
+r mmap.grp 3670
+r mmap.grp 3671
+r mmap.grp 3672
+r mmap.grp 3673
+r mmap.grp 3674
+r mmap.grp 3675
+r mmap.grp 3676
+r mmap.grp 3677
+r mmap.grp 3678
+r mmap.grp 3679
+r mmap.grp 3680
+r mmap.grp 3681
+r mmap.grp 3682
+r mmap.grp 3683
+r mmap.grp 3684
+r mmap.grp 3685
+r mmap.grp 3686
+r mmap.grp 3687
+r mmap.grp 3688
+r mmap.grp 3689
+r mmap.grp 3690
+r mmap.grp 3691
+r mmap.grp 3692
+r mmap.grp 3693
+r mmap.grp 3694
+r mmap.grp 3695
+r mmap.grp 3696
+r mmap.grp 3697
+r mmap.grp 3698
+r mmap.grp 3699
+r mmap.grp 3700
+e
+e
+r smp006 3703
+r smp006 3704
+r smp006 3705
+r smp006 3704
+r smp006 3705
+r smp006 3708
+r smp006 3709
+r smp006 3710
+r smp006 3711
+r smp006 3710
+r smp006 3711
+r smp006 3714
+r smp006 3708
+r smp006 3716
+r smp006 3717
+r smp006 3718
+e
+e
+r smp076 3721
+r smp076 3722
+r smp076 3723
+r smp032 3724
+r smp032 3725
+r smp032 3726
+r smp032 3727
+r smp032 3728
+r smp032 3729
+r smp032 3730
+r smp032 3727
+r smp032 3732
+r smp032 3729
+r smp032 3734
+r smp032 3727
+r smp032 3736
+r smp032 3730
+r smp032 3727
+r smp032 3739
+r smp032 3727
+r smp032 3741
+r smp032 3742
+r smp032 3743
+r smp032 3744
+r smp032 3744
+r smp032 3746
+r smp032 3747
+r smp032 3748
+r smp032 3749
+r smp032 3750
+r smp032 3751
+r smp032 3752
+r smp032 3751
+r smp032 3750
+r smp032 3751
+r smp032 3756
+r smp032 3751
+r smp032 3750
+r smp032 3752
+r smp032 3751
+r smp032 3761
+r smp032 3751
+r smp032 3763
+r smp032 3764
+r smp032 3765
+r smp032 3766
+r smp032 3767
+r smp032 3768
+r smp032 3769
+r smp032 3770
+r smp032 3770
+r smp032 3768
+r smp032 3769
+r smp032 3774
+r smp032 3775
+r smp032 3776
+r smp032 3777
+r smp032 3778
+r smp032 3779
+r smp032 3780
+r smp032 3781
+r smp032 3782
+r smp032 3783
+r smp032 3784
+r smp032 3785
+r smp032 3786
+r smp032 3787
+r smp032 3781
+r smp032 3780
+r smp032 3790
+r smp032 3791
+r smp032 3792
+r smp032 3793
+r smp032 3794
+r smp032 3795
+r smp032 3796
+r smp032 3797
+r smp032 3798
+r smp032 3796
+r smp032 3800
+r smp032 3801
+r smp032 3802
+r smp032 3803
+r smp032 3804
+r smp032 3805
+r smp032 3806
+r smp032 3807
+r smp032 3808
+r smp032 3809
+r smp032 3803
+r smp032 3802
+r fight035.grp 16
+r fight035.grp 17
+r fight035.grp 18
+r fight035.grp 19
+r fight035.grp 20
+r fight035.grp 21
+r fight035.grp 22
+r fight035.grp 23
+r fight035.grp 24
+r fight035.grp 25
+r fight035.grp 26
+r fight035.grp 27
+r fight035.grp 28
+r fight035.grp 29
+r fight035.grp 30
+r fight035.grp 31
+r smp081 3828
+p smp007 1771 187 09 217 070a 249 0709 257 08 283 0407 291 0809 317 09070407 324 0907040607 355 09060407080a08060306080a 370 0a090a0b 392 09080a 398 070507080a0908070708090a 436 0505 440 0a080608090b 474 0805 478 08070706080b 513 08 516 0809 520 0908 555 08 559 0907 599 07 638 07
+r smp041 3830
+o smap-3831.pic mmap.grp 1098
+r smp014 3832
+r smp014 3833
+r smp014 3834
+r smp014 3835
+r smp014 3836
+r smp014 3834
+r smp014 3838
+r smp014 3839
+r smp014 3840
+r smp014 3841
+r smp014 3842
+r smp014 3843
+r smp014 3844
+r smp014 3845
+r smp014 3845
+r smp014 3845
+r smp014 3848
+r smp014 3849
+r smp014 3850
+r smp014 3851
+r smp014 3845
+r smp014 3845
+r smp014 3845
+r smp014 3845
+r smp014 3845
+r smp014 3857
+r smp014 3858
+r smp014 3859
+r smp014 3860
+r smp014 3861
+r smp014 3862
+r smp014 3863
+r smp014 3864
+r smp014 3865
+r smp014 3866
+r smp014 3867
+r smp014 3868
+r smp014 3869
+r smp014 3870
+r smp014 3871
+r smp014 3872
+r smp014 3873
+r smp014 3874
+r smp014 3875
+r smp014 3876
+r smp014 3877
+r smp014 3878
+r smp014 3879
+r smp014 3880
+r smp014 3881
+r smp014 3882
+r smp014 3883
+r smp014 3874
+r smp014 3874
+r smp014 3886
+r smp014 3887
+r smp014 3888
+r smp014 3889
+r smp014 3890
+r smp014 3891
+r smp014 3892
+r smp014 3893
+r smp014 3894
+r smp014 3895
+r smp014 3896
+r smp014 3897
+r smp014 3898
+r smp014 3899
+r smp014 3900
+r smp014 3901
+r smp014 3902
+r smp014 3903
+r smp014 3904
+r smp014 3905
+r smp014 3906
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3903
+r smp014 3915
+r smp014 3916
+r smp014 3917
+r smp014 3918
+r smp014 3919
+r smp014 3920
+r smp014 3921
+r smp014 3922
+r smp014 3923
+r smp014 3924
+r smp014 3925
+r smp014 3925
+r smp014 3925
+r smp014 3925
+r smp014 3925
+r smp014 3925
+r smp014 3931
+r smp046 3932
+r smp046 3933
+r smp046 3934
+r smp046 3935
+r smp046 3936
+r smp046 3937
+r smp046 3938
+r smp046 3939
+r smp046 3940
+r smp046 3941
+r smp046 3942
+r smp046 3941
+r smp046 3944
+r smp046 3945
+r smp046 3946
+r smp046 3947
+r smp046 3948
+r smp046 3949
+r smp046 3944
+r smp046 3951
+r smp046 3952
+r smp046 3953
+r smp046 3954
+r smp046 3955
+r smp046 3956
+r smp046 3957
+r smp046 3958
+r smp046 3959
+r smp046 3960
+r smp046 3961
+r smp046 3962
+r smp046 3963
+r smp046 3964
+r smp046 3965
+r smp046 3966
+r smp046 3967
+r smp046 3968
+r smp046 3969
+r smp046 3970
+r smp046 3971
+r smp046 3972
+r smp046 3973
+r smp046 3974
+r smp046 3975
+r smp046 3976
+r smp046 3977
+r smp046 3978
+r smp046 3979
+r smp046 3980
+r smp046 3980
+r smp046 3980
+o smap-3983.pic - 0
+p smp000 1230 41 9797 58 979797979797 79 97979797666697979797 104 97979797666697977f977979 133 76769797977f7f9779794949 163 4949767697977a7a4949 197 4949767a4949 232 4949
+r smp025 3985
+r smp025 3986
+r smp011 2647
+r smp011 2667
+r smp011 2659
+r smp025 3990
+r smp011 2671
+r smp025 3992
+r smp025 3993
+r smp025 3994
+r smp025 3995
+r smp025 3996
+r fight003.grp 12
+r smp025 3998
+r smp025 3999
+r smp025 4000
+r smp025 4001
+r smp025 4002
+r smp025 4003
+r smp025 4004
+r smp025 4005
+r smp083 4006
+r smp083 4007
+r smp083 4008
+r smp083 4009
+r smp083 4010
+r smp083 4011
+r smp083 4012
+r smp083 4013
+r smp083 4014
+r smp083 4015
+r smp083 4016
+r smp083 4017
+r smp083 4018
+r smp083 4019
+r smp083 4020
+r smp083 4021
+r smp083 4022
+r smp083 4023
+r smp083 4024
+r smp083 4025
+r smp083 4026
+r smp083 4027
+r smp083 4028
+r smp083 4029
+r smp083 4030
+r smp083 4031
+r smp083 4032
+r smp083 4033
+r smp083 4034
+r smp083 4035
+r smp083 4036
+r smp083 4037
+r smp083 4038
+r smp083 4039
+r smp083 4040
+r smp083 4041
+r smp083 4042
+r smp083 4043
+r smp083 4044
+r smp083 4045
+r smp083 4046
+r smp083 4047
+r smp083 4048
+r smp083 4049
+r smp083 4050
+r smp083 4051
+r smp083 4052
+r smp083 4053
+r smp083 4054
+r smp083 4055
+r smp083 4056
+r smp083 4057
+r smp083 4058
+r smp083 4059
+r smp083 4060
+r smp083 4011
+r smp083 4012
+r smp083 4013
+r smp083 4014
+r smp083 4065
+r smp083 4066
+r smp083 4067
+r smp083 4068
+r smp083 4069
+r smp083 4070
+r smp083 4071
+r smp083 4072
+r smp083 4073
+r smp083 4074
+r smp083 4075
+r smp083 4076
+r smp083 4077
+r smp083 4078
+r smp083 4079
+r smp083 4080
+r smp083 4081
+r smp083 4082
+r smp083 4083
+r smp083 4084
+r smp083 4085
+r smp083 4086
+r smp083 4087
+r smp083 4088
+r smp083 4089
+r smp083 4090
+r smp083 4091
+r smp083 4092
+r smp083 4093
+r smp083 4094
+r smp083 4095
+r smp083 4096
+r smp083 4097
+r smp083 4020
+r smp083 4021
+r smp083 4022
+r smp083 4023
+r smp083 4024
+r smp025 3994
+r smp025 3995
+r smp083 4105
+r smp083 4106
+r fight026.grp 18
+r smp083 4108
+r smp083 4109
+r fight022.grp 0
+r smp083 4111
+r smp025 2676
+r smp025 4001
+r smp025 4002
+r smp083 4115
+r fight070.grp 28
+r fight005.grp 30
+r smp083 4118
+r smp083 4119
+r smp083 4120
+r smp025 4003
+r fight003.grp 12
+r smp083 4123
+r smp083 4124
+r smp083 4125
+o smap-4126.pic smp025 4001
+e
+o smap-4128.pic smp016 3407
+G data/wmap 812d515c 3701
+r smp000 0
+e
+r fmap.grp 2
+r fmap.grp 3
+r fmap.grp 4
+r fmap.grp 5
+r fmap.grp 6
+r fmap.grp 7
+r fmap.grp 8
+r fmap.grp 9
+r fmap.grp 10
+r fmap.grp 11
+r fmap.grp 12
+r fmap.grp 13
+r fmap.grp 14
+r fmap.grp 15
+r fmap.grp 16
+r fmap.grp 17
+r fmap.grp 18
+r fmap.grp 19
+r fmap.grp 20
+r fmap.grp 21
+r fmap.grp 22
+r fmap.grp 23
+r fmap.grp 24
+r fmap.grp 25
+r fmap.grp 26
+r fmap.grp 27
+r fmap.grp 28
+r fmap.grp 29
+r fmap.grp 30
+r fmap.grp 31
+r fmap.grp 32
+r fmap.grp 33
+r fmap.grp 34
+r fmap.grp 35
+e
+r fmap.grp 37
+r fmap.grp 38
+r fmap.grp 39
+r fmap.grp 40
+e
+e
+r fmap.grp 43
+r fmap.grp 44
+r fmap.grp 45
+e
+r fmap.grp 47
+r fmap.grp 48
+r fmap.grp 49
+r fmap.grp 50
+r fmap.grp 51
+r fmap.grp 52
+r fmap.grp 53
+r fmap.grp 54
+r fmap.grp 55
+r fmap.grp 56
+e
+r fmap.grp 58
+r fmap.grp 59
+r fmap.grp 60
+r fmap.grp 61
+r fmap.grp 62
+r fmap.grp 63
+r fmap.grp 64
+r fmap.grp 65
+r fmap.grp 66
+r fmap.grp 67
+r fmap.grp 68
+r fmap.grp 69
+r fmap.grp 35
+e
+r fmap.grp 72
+r fmap.grp 73
+r fmap.grp 74
+r fmap.grp 75
+r fmap.grp 76
+r fmap.grp 77
+r fmap.grp 78
+r fmap.grp 79
+r fmap.grp 80
+r fmap.grp 81
+r fmap.grp 82
+r fmap.grp 83
+r fmap.grp 84
+r fmap.grp 85
+r fmap.grp 86
+r fmap.grp 87
+r fmap.grp 88
+r fmap.grp 89
+e
+r fmap.grp 91
+r fmap.grp 92
+r fmap.grp 93
+r fmap.grp 94
+r fmap.grp 95
+r fmap.grp 96
+r fmap.grp 97
+r fmap.grp 98
+e
+r fmap.grp 100
+r fmap.grp 101
+r fmap.grp 102
+r fmap.grp 103
+r fmap.grp 104
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 154
+r fmap.grp 155
+r fmap.grp 156
+r fmap.grp 157
+r fmap.grp 158
+r fmap.grp 159
+r fmap.grp 160
+r fmap.grp 161
+r fmap.grp 162
+r fmap.grp 163
+r fmap.grp 164
+r fmap.grp 165
+r fmap.grp 166
+r fmap.grp 167
+r fmap.grp 168
+r fmap.grp 169
+r fmap.grp 170
+r fmap.grp 171
+r fmap.grp 172
+r fmap.grp 173
+r fmap.grp 174
+r fmap.grp 175
+r fmap.grp 176
+r fmap.grp 177
+r fmap.grp 178
+r fmap.grp 179
+e
+e
+r fmap.grp 182
+r fmap.grp 183
+r fmap.grp 184
+r fmap.grp 185
+r fmap.grp 186
+r fmap.grp 187
+r fmap.grp 188
+r fmap.grp 189
+r fmap.grp 190
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 393
+r fmap.grp 394
+r fmap.grp 395
+r fmap.grp 396
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 469
+r fmap.grp 470
+r fmap.grp 471
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp077 494
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 511
+e
+e
+e
+r fmap.grp 515
+r fmap.grp 516
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 531
+r fmap.grp 532
+r fmap.grp 533
+r fmap.grp 534
+e
+r fmap.grp 536
+r fmap.grp 537
+r fmap.grp 538
+r fmap.grp 539
+e
+e
+r fmap.grp 542
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 565
+r fmap.grp 566
+r fmap.grp 567
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 577
+r fmap.grp 578
+r fmap.grp 579
+r fmap.grp 580
+r fmap.grp 581
+r fmap.grp 582
+r fmap.grp 583
+r fmap.grp 584
+r fmap.grp 585
+r fmap.grp 586
+r fmap.grp 587
+e
+e
+e
+r fmap.grp 565
+r fmap.grp 566
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 625
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 683
+r fmap.grp 684
+r fmap.grp 685
+r fmap.grp 686
+e
+e
+e
+r fmap.grp 675
+r fmap.grp 676
+r fmap.grp 677
+r fmap.grp 678
+e
+r smp063 695
+r smp063 696
+r smp063 697
+r smp063 698
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp019 809
+r smp019 810
+r smp019 811
+r smp019 812
+r smp001 813
+e
+r smp019 815
+e
+r smp001 817
+r smp001 818
+r smp001 819
+r smp001 820
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp029 830
+r smp029 831
+r smp029 832
+r smp029 833
+r smp029 834
+e
+e
+r smp030 837
+r smp030 838
+r smp030 839
+r smp030 840
+e
+e
+e
+r smp030 844
+r smp030 845
+r smp030 846
+r smp030 847
+r smp030 848
+r smp030 849
+r smp030 850
+r smp019 851
+r smp000 852
+r smp001 853
+r smp001 854
+r smp001 855
+r smp001 856
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 809
+r fmap.grp 810
+r fmap.grp 811
+r fmap.grp 812
+e
+r fmap.grp 814
+e
+r fmap.grp 816
+r fmap.grp 817
+r fmap.grp 818
+e
+r fmap.grp 820
+r fmap.grp 821
+e
+e
+e
+e
+e
+e
+e
+e
+r smp001 893
+r smp001 894
+e
+e
+e
+e
+e
+e
+e
+r smp001 902
+e
+e
+r smp011 905
+e
+e
+r smp011 908
+r smp003 909
+r smp027 910
+e
+r smp011 912
+e
+e
+r smp011 915
+e
+r smp027 917
+e
+r smp008 919
+r smp011 920
+r smp008 921
+r smp011 922
+r smp011 923
+r smp011 924
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp011 974
+r smp001 975
+r smp011 976
+r smp011 977
+r smp026 978
+r smp011 979
+r smp011 980
+r smp011 981
+r smp001 982
+e
+r smp011 984
+e
+e
+e
+e
+r smp011 989
+e
+r fmap.grp 823
+r fmap.grp 824
+r fmap.grp 825
+e
+r fmap.grp 827
+e
+r fmap.grp 829
+r fmap.grp 830
+r fmap.grp 831
+e
+e
+r fmap.grp 834
+e
+r fmap.grp 836
+r fmap.grp 837
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp011 1021
+r smp011 1022
+r smp011 1023
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r wmp015 1048
+r smp008 1049
+e
+e
+e
+r wmp015 1053
+e
+e
+e
+e
+e
+r wmp015 1059
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp016 1134
+e
+e
+r smp037 1137
+e
+e
+e
+e
+e
+r fmap.grp 1151
+r fmap.grp 1152
+r fmap.grp 1153
+r fmap.grp 1154
+r fmap.grp 1155
+r fmap.grp 1156
+r fmap.grp 1157
+r fmap.grp 1158
+r fmap.grp 1159
+r fmap.grp 1160
+r fmap.grp 1161
+r fmap.grp 1162
+r fmap.grp 1163
+r fmap.grp 1164
+r fmap.grp 1165
+r fmap.grp 1166
+r fmap.grp 1167
+r fmap.grp 1168
+r fmap.grp 1169
+e
+r fmap.grp 1171
+r fmap.grp 1172
+r fmap.grp 1173
+r fmap.grp 1174
+e
+e
+r fmap.grp 1177
+r fmap.grp 1178
+r fmap.grp 1179
+r smp020 1172
+r smp020 1173
+r fmap.grp 1182
+r fmap.grp 1183
+r smp008 1176
+r smp008 1177
+r fmap.grp 1186
+r smp001 1179
+r smp001 1180
+r smp001 1181
+r smp001 1182
+r smp001 1183
+r smp001 1184
+r smp004 1185
+r smp004 1186
+r smp001 1187
+r smp001 1188
+r smp001 1189
+r smp048 1190
+r smp019 1191
+r smp001 1192
+r smp051 1193
+r smp021 1194
+e
+e
+e
+e
+e
+r smp001 1200
+e
+r smp016 1202
+r smp026 1203
+r smp011 1204
+r smp011 1205
+r smp011 1206
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp020 1217
+e
+e
+e
+e
+r smp026 1222
+r smp000 1223
+e
+r smp000 1226
+r smp000 1226
+r smp001 1228
+r smp001 1228
+r smp000 1229
+r smp000 1230
+r smp000 1231
+r smp000 1232
+r smp000 1233
+r smp000 1234
+r smp000 1235
+r smp000 1236
+r smp000 1237
+r smp000 1238
+e
+e
+e
+e
+r smp002 1243
+e
+r smp001 1245
+e
+r smp000 1247
+r smp009 1248
+r smp002 1249
+e
+e
+e
+e
+e
+r smp001 1255
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp024 1277
+r smp001 1278
+e
+e
+r smp022 1281
+r smp022 1282
+e
+e
+e
+r smp001 1286
+r smp001 1287
+r smp001 1288
+r smp001 1289
+r smp001 1290
+r smp001 1291
+r smp008 1292
+e
+r smp012 1294
+r smp001 1295
+r smp006 1296
+r smp011 1297
+r smp006 1298
+r smp033 1299
+r smp001 1300
+e
+r smp027 1302
+e
+e
+e
+e
+r smp022 1307
+r smp022 1308
+r smp022 1309
+r smp011 1310
+r smp011 1311
+r smp011 1312
+r smp006 1313
+r smp006 1314
+r smp006 1315
+e
+e
+e
+r smp000 1319
+r smp011 1320
+e
+e
+e
+e
+e
+r smp006 1326
+r smp006 1327
+r smp006 1328
+r smp012 1329
+r smp012 1330
+r smp012 1330
+r smp012 1332
+r smp012 1333
+r smp012 1334
+r smp012 1335
+r smp012 1336
+r smp000 1337
+r smp000 1338
+r smp002 1339
+e
+e
+r smp000 1342
+r smp000 1343
+r smp000 1344
+r smp011 1345
+r smp011 1346
+e
+e
+e
+e
+r smp011 1351
+r smp011 1352
+r smp011 1353
+r smp011 1354
+e
+e
+e
+r smp022 1358
+r smp000 1359
+r smp000 1360
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp012 1372
+r smp012 1373
+r smp016 1374
+r smp016 1375
+r smp016 1376
+r smp012 1377
+r smp012 1378
+r smp011 1379
+r smp011 1380
+r smp011 1381
+r smp011 1382
+e
+e
+e
+e
+e
+e
+r smp011 1389
+r smp011 1390
+r smp026 1391
+e
+e
+r fmap.grp 853
+r fmap.grp 854
+r fmap.grp 855
+r fmap.grp 856
+r fmap.grp 857
+r fmap.grp 858
+r fmap.grp 859
+r fmap.grp 860
+r fmap.grp 861
+r fmap.grp 862
+r fmap.grp 863
+r fmap.grp 864
+e
+e
+e
+e
+e
+e
+r fmap.grp 869
+r fmap.grp 870
+r fmap.grp 871
+r fmap.grp 872
+r fmap.grp 873
+r fmap.grp 874
+r fmap.grp 875
+r fmap.grp 876
+r fmap.grp 877
+r fmap.grp 878
+r fmap.grp 879
+e
+r fmap.grp 881
+r fmap.grp 882
+r fmap.grp 883
+r fmap.grp 884
+r fmap.grp 885
+r smp001 1429
+r smp001 1430
+r smp001 1431
+r smp001 1432
+r smp001 1433
+r smp001 1434
+r smp001 1435
+r smp001 1436
+r smp002 1437
+e
+e
+e
+e
+e
+e
+e
+e
+r smp026 1446
+r smp026 1447
+r smp026 1448
+r smp011 1449
+e
+e
+e
+e
+r smp011 1454
+r smp011 1455
+r smp043 1456
+e
+r smp019 1458
+e
+e
+e
+e
+e
+e
+e
+e
+r smp011 1467
+e
+e
+e
+e
+r smp008 1472
+r smp011 1473
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp011 1484
+e
+r fmap.grp 886
+r fmap.grp 887
+r fmap.grp 888
+e
+r fmap.grp 890
+r fmap.grp 891
+r fmap.grp 892
+r fmap.grp 893
+r fmap.grp 894
+r fmap.grp 895
+e
+e
+e
+e
+r fmap.grp 900
+e
+e
+e
+e
+r fmap.grp 905
+r fmap.grp 906
+r fmap.grp 907
+r fmap.grp 908
+r fmap.grp 909
+r fmap.grp 910
+r fmap.grp 911
+r fmap.grp 912
+r fmap.grp 913
+e
+r fmap.grp 915
+e
+e
+r fmap.grp 918
+r fmap.grp 919
+r fmap.grp 920
+r fmap.grp 921
+r fmap.grp 922
+r fmap.grp 923
+r fmap.grp 924
+r fmap.grp 925
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 945
+r fmap.grp 946
+e
+e
+e
+e
+r fmap.grp 951
+r fmap.grp 952
+r fmap.grp 953
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 972
+r fmap.grp 973
+r fmap.grp 974
+r fmap.grp 975
+r fmap.grp 976
+r fmap.grp 977
+r fmap.grp 978
+r fmap.grp 979
+e
+r fmap.grp 981
+r fmap.grp 982
+r fmap.grp 983
+r fmap.grp 984
+r fmap.grp 985
+r fmap.grp 986
+e
+r fmap.grp 988
+e
+r fmap.grp 990
+r fmap.grp 991
+e
+r fmap.grp 993
+e
+r fmap.grp 995
+r fmap.grp 996
+r fmap.grp 997
+r fmap.grp 998
+e
+e
+e
+r fmap.grp 1002
+e
+e
+e
+e
+e
+r fmap.grp 1008
+r fmap.grp 1009
+r fmap.grp 1010
+r fmap.grp 1011
+e
+e
+e
+e
+r fmap.grp 1016
+r fmap.grp 1017
+e
+e
+r fmap.grp 1020
+r fmap.grp 1021
+r fmap.grp 1022
+e
+r fmap.grp 1024
+r fmap.grp 1025
+r fmap.grp 1026
+r fmap.grp 1027
+r fmap.grp 1028
+r fmap.grp 1029
+r fmap.grp 1030
+r fmap.grp 1031
+e
+e
+r fmap.grp 1034
+r fmap.grp 1035
+r fmap.grp 1036
+r fmap.grp 1037
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 1045
+e
+r fmap.grp 1047
+r fmap.grp 1048
+r fmap.grp 1049
+r fmap.grp 1050
+r fmap.grp 1051
+r fmap.grp 1052
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 1053
+e
+r fmap.grp 1055
+r fmap.grp 1056
+r fmap.grp 1057
+e
+e
+r fmap.grp 1060
+e
+r fmap.grp 1062
+r fmap.grp 1063
+r fmap.grp 1064
+r fmap.grp 1065
+r fmap.grp 1066
+r fmap.grp 1067
+r smp000 1790
+r smp000 1791
+r smp000 1792
+r smp000 1793
+r smp000 1794
+r smp000 1795
+r smp000 1796
+r smp000 1797
+r smp000 1798
+r smp000 1799
+r smp000 1800
+r smp000 1801
+r smp000 1802
+r smp000 1803
+r smp026 1804
+r smp026 1805
+r smp026 1806
+r smp026 1807
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fmap.grp 1071
+r fmap.grp 1072
+r fmap.grp 1073
+r fmap.grp 1074
+e
+r fmap.grp 1076
+r fmap.grp 1077
+r fmap.grp 1078
+r fmap.grp 1079
+r fmap.grp 1080
+r fmap.grp 1081
+r fmap.grp 1082
+e
+r fmap.grp 1084
+e
+r fmap.grp 1086
+e
+r fmap.grp 1088
+r fmap.grp 1089
+r fmap.grp 1090
+r fmap.grp 1091
+e
+r fmap.grp 1093
+r fmap.grp 1094
+r fmap.grp 1095
+r fmap.grp 1096
+e
+e
+r fmap.grp 1099
+e
+e
+r fmap.grp 1102
+e
+e
+r fmap.grp 1105
+r fmap.grp 1106
+e
+r fmap.grp 1108
+r fmap.grp 1109
+e
+e
+e
+e
+r fmap.grp 1114
+r fmap.grp 1115
+e
+e
+r fmap.grp 1118
+r fmap.grp 1119
+r fmap.grp 1120
+e
+r fmap.grp 1122
+r fmap.grp 1123
+r fmap.grp 1124
+r smp005 1916
+r smp005 1917
+e
+r smp005 1919
+e
+r smp005 1921
+r smp005 1922
+r smp005 1923
+r smp005 1924
+r smp005 1925
+r smp005 1926
+e
+e
+e
+e
+e
+r smp018 1932
+e
+r smp018 1934
+r smp005 1935
+e
+r smp005 1937
+r smp005 1938
+r smp005 1939
+r smp005 1940
+r smp005 1941
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp018 2031
+e
+e
+e
+e
+r smp065 2036
+r smp065 2037
+r smp065 2038
+r smp065 2039
+e
+r smp065 2041
+r smp065 2042
+r smp066 2043
+r smp066 2044
+r smp065 2045
+r smp065 2046
+e
+e
+e
+e
+e
+e
+r smp065 2053
+r smp065 2054
+e
+e
+e
+r smp065 2058
+r smp065 2059
+r smp066 2060
+r smp065 2061
+e
+e
+e
+e
+e
+r smp066 2067
+e
+e
+r smp065 2070
+r smp065 2071
+e
+r smp065 2073
+e
+r smp065 2075
+r smp065 2076
+e
+e
+e
+r smp065 2080
+r smp065 2081
+r smp079 2082
+e
+r smp065 2084
+r smp065 2085
+r smp065 2086
+r smp065 2087
+e
+e
+r fmap.grp 1027
+r fmap.grp 1028
+r fmap.grp 1029
+r fmap.grp 1030
+r fmap.grp 1031
+r fmap.grp 1032
+r fmap.grp 1033
+r fmap.grp 1034
+r fmap.grp 1035
+r fmap.grp 1036
+r fmap.grp 1037
+e
+e
+e
+e
+e
+r fmap.grp 1043
+r fmap.grp 1044
+r fmap.grp 1045
+e
+r fmap.grp 1047
+r fmap.grp 1048
+r fmap.grp 1049
+r fmap.grp 1050
+r fmap.grp 1051
+r fmap.grp 1052
+r smp008 2116
+r smp012 2117
+r smp012 2118
+r smp008 2119
+e
+r smp008 2121
+r smp008 2122
+r smp008 2123
+r smp008 2124
+r smp008 2125
+r smp008 2126
+r smp008 2127
+r smp008 2128
+r smp008 2129
+r smp008 2130
+r smp008 2131
+r smp008 2132
+r smp008 2133
+r smp008 2134
+r wmp015 2135
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp032 2182
+r smp032 2183
+r wmp008 2184
+r wmp008 2185
+r wmp008 2186
+r wmp008 2187
+r wmp008 2188
+r wmp008 2189
+r wmp008 2190
+r wmp008 2191
+e
+r wmp008 2193
+e
+e
+r wmp008 2196
+e
+e
+r wmp008 2199
+e
+r wmp008 2201
+e
+r wmp008 2203
+r smp013 2204
+r smp013 2205
+r smp013 2206
+r smp013 2207
+r smp013 2208
+r smp013 2209
+e
+e
+r smp013 2212
+r smp013 2213
+e
+e
+e
+e
+e
+r smp013 2219
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp012 2241
+r smp012 2242
+r smp012 2243
+e
+e
+e
+e
+r smp012 2248
+r smp012 2249
+r smp012 2250
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp055 2289
+r smp055 2290
+e
+r smp075 2292
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp083 2332
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r smp083 2351
+r smp083 2352
+r smp083 2353
+r smp083 2354
+r smp083 2355
+r smp083 2356
+r smp083 2357
+r smp083 2358
+r smp083 2359
+r smp083 2360
+r smp083 2361
+r smp083 2362
+r smp083 2363
+r smp083 2364
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+r fbk.grp 0
+r fbk.grp 12
+r fbk.grp 24
+r fbk.grp 36
+r fight001.grp 0
+r fight001.grp 11
+r fight001.grp 22
+r fight001.grp 33
+r fight002.grp 0
+r fight002.grp 8
+r fight002.grp 16
+r fight002.grp 24
+r fight003.grp 0
+r fight003.grp 13
+r fight003.grp 26
+r fight003.grp 39
+r fight004.grp 0
+r fight004.grp 8
+r fight004.grp 16
+r fight004.grp 24
+r fight005.grp 0
+r fight005.grp 15
+r fight005.grp 30
+r fight005.grp 45
+r fight006.grp 0
+r fight006.grp 13
+r fight006.grp 26
+r fight006.grp 39
+r fight007.grp 0
+r fight007.grp 12
+r fight007.grp 24
+r fight007.grp 36
+r fight008.grp 0
+r fight008.grp 9
+r fight008.grp 18
+r fight008.grp 27
+r fight009.grp 0
+r fight009.grp 14
+r fight009.grp 28
+r fight009.grp 42
+r fight010.grp 0
+r fight010.grp 11
+r fight010.grp 22
+r fight010.grp 33
+r fight011.grp 0
+r fight011.grp 10
+r fight011.grp 20
+r fight011.grp 30
+r fight012.grp 0
+r fight012.grp 9
+r fight012.grp 18
+r fight012.grp 27
+r fight013.grp 36
+r fight013.grp 9
+r fight013.grp 54
+r fight013.grp 27
+r fight014.grp 0
+r fight014.grp 12
+r fight014.grp 24
+r fight014.grp 36
+r fight015.grp 0
+r fight015.grp 14
+r fight015.grp 28
+r fight015.grp 42
+r fight016.grp 0
+r fight016.grp 13
+r fight016.grp 26
+r fight016.grp 39
+r fight017.grp 0
+r fight017.grp 10
+r fight017.grp 20
+r fight017.grp 30
+r fight018.grp 0
+r fight018.grp 12
+r fight018.grp 24
+r fight018.grp 36
+r fight019.grp 0
+r fight019.grp 14
+r fight019.grp 28
+r fight019.grp 42
+r fight020.grp 0
+r fight020.grp 10
+r fight020.grp 20
+r fight020.grp 30
+r fight021.grp 0
+r fight021.grp 14
+r fight021.grp 28
+r fight021.grp 42
+r fight022.grp 0
+r fight022.grp 16
+r fight022.grp 32
+r fight022.grp 48
+r fight023.grp 0
+r fight023.grp 12
+r fight023.grp 24
+r fight023.grp 36
+r fight024.grp 0
+r fight024.grp 11
+r fight024.grp 22
+r fight024.grp 33
+r fight025.grp 44
+r fight025.grp 52
+r fight025.grp 60
+r fight025.grp 68
+r fight026.grp 0
+r fight026.grp 9
+r fight026.grp 18
+r fight026.grp 27
+r fight027.grp 0
+r fight027.grp 12
+r fight027.grp 24
+r fight027.grp 36
+r fight028.grp 64
+r fight028.grp 77
+r fight028.grp 90
+r fight028.grp 103
+r fight029.grp 0
+r fight029.grp 14
+r fight029.grp 28
+r fight029.grp 42
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight031.grp 0
+r fight031.grp 11
+r fight031.grp 22
+r fight031.grp 33
+r fight032.grp 0
+r fight032.grp 11
+r fight032.grp 22
+r fight032.grp 33
+r fight033.grp 0
+r fight033.grp 15
+r fight033.grp 30
+r fight033.grp 45
+r fight034.grp 0
+r fight034.grp 13
+r fight034.grp 26
+r fight034.grp 39
+r fight035.grp 0
+r fight035.grp 16
+r fight035.grp 32
+r fight035.grp 48
+r fight036.grp 0
+r fight036.grp 13
+r fight036.grp 26
+r fight036.grp 39
+r fight037.grp 0
+r fight037.grp 10
+r fight037.grp 20
+r fight037.grp 30
+r fight038.grp 0
+r fight038.grp 20
+r fight038.grp 40
+r fight038.grp 60
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight043.grp 0
+r fight043.grp 12
+r fight043.grp 24
+r fight043.grp 36
+r fight044.grp 0
+r fight044.grp 11
+r fight044.grp 22
+r fight044.grp 33
+r fight045.grp 40
+r fight045.grp 50
+r fight045.grp 60
+r fight045.grp 70
+r fight046.grp 0
+r fight046.grp 13
+r fight046.grp 26
+r fight046.grp 39
+r fight047.grp 0
+r fight047.grp 11
+r fight047.grp 22
+r fight047.grp 33
+r fight048.grp 0
+r fight048.grp 17
+r fight048.grp 34
+r fight048.grp 51
+r fight049.grp 0
+r fight049.grp 13
+r fight049.grp 26
+r fight049.grp 39
+r fight050.grp 0
+r fight050.grp 14
+r fight050.grp 28
+r fight050.grp 42
+r fight051.grp 0
+r fight051.grp 11
+r fight051.grp 22
+r fight051.grp 33
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight053.grp 0
+r fight053.grp 14
+r fight053.grp 28
+r fight053.grp 42
+r fight054.grp 0
+r fight054.grp 9
+r fight054.grp 18
+r fight054.grp 27
+r fight055.grp 0
+r fight055.grp 14
+r fight055.grp 28
+r fight055.grp 42
+r fight056.grp 0
+r fight056.grp 9
+r fight056.grp 18
+r fight056.grp 27
+r fight057.grp 0
+r fight057.grp 13
+r fight057.grp 26
+r fight057.grp 39
+r fight058.grp 0
+r fight058.grp 13
+r fight058.grp 26
+r fight058.grp 39
+r fight059.grp 0
+r fight059.grp 9
+r fight059.grp 18
+r fight059.grp 27
+r fight060.grp 0
+r fight060.grp 18
+r fight060.grp 36
+r fight060.grp 54
+r fight061.grp 0
+r fight061.grp 12
+r fight061.grp 24
+r fight061.grp 36
+r fight062.grp 0
+r fight062.grp 10
+r fight062.grp 20
+r fight062.grp 30
+r fight063.grp 0
+r fight063.grp 14
+r fight063.grp 28
+r fight063.grp 42
+r fight064.grp 0
+r fight064.grp 12
+r fight064.grp 24
+r fight064.grp 36
+r fight065.grp 0
+r fight065.grp 13
+r fight065.grp 26
+r fight065.grp 39
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight067.grp 0
+r fight067.grp 15
+r fight067.grp 30
+r fight067.grp 45
+r fight068.grp 0
+r fight068.grp 11
+r fight068.grp 22
+r fight068.grp 33
+r fight069.grp 0
+r fight069.grp 14
+r fight069.grp 28
+r fight069.grp 42
+r fight070.grp 0
+r fight070.grp 14
+r fight070.grp 28
+r fight070.grp 42
+r fight071.grp 0
+r fight071.grp 13
+r fight071.grp 26
+r fight071.grp 39
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight076.grp 0
+r fight076.grp 8
+r fight076.grp 16
+r fight076.grp 24
+r fight077.grp 0
+r fight077.grp 8
+r fight077.grp 16
+r fight077.grp 24
+r fight078.grp 0
+r fight078.grp 11
+r fight078.grp 22
+r fight078.grp 33
+r fight079.grp 0
+r fight079.grp 11
+r fight079.grp 22
+r fight079.grp 33
+r fight080.grp 0
+r fight080.grp 16
+r fight080.grp 32
+r fight080.grp 48
+r fight081.grp 0
+r fight081.grp 12
+r fight081.grp 24
+r fight081.grp 36
+r fight082.grp 0
+r fight082.grp 9
+r fight082.grp 18
+r fight082.grp 27
+r fight083.grp 0
+r fight083.grp 9
+r fight083.grp 18
+r fight083.grp 27
+r fight084.grp 0
+r fight084.grp 9
+r fight084.grp 18
+r fight084.grp 27
+r fight085.grp 0
+r fight085.grp 8
+r fight085.grp 16
+r fight085.grp 24
+r fight086.grp 0
+r fight086.grp 11
+r fight086.grp 22
+r fight086.grp 33
+r fight087.grp 0
+r fight087.grp 9
+r fight087.grp 18
+r fight087.grp 27
+r fight088.grp 0
+r fight088.grp 10
+r fight088.grp 20
+r fight088.grp 30
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight090.grp 0
+r fight090.grp 8
+r fight090.grp 16
+r fight090.grp 24
+r fight091.grp 0
+r fight091.grp 8
+r fight091.grp 16
+r fight091.grp 24
+r fight092.grp 0
+r fight092.grp 8
+r fight092.grp 16
+r fight092.grp 24
+r fight093.grp 0
+r fight093.grp 9
+r fight093.grp 18
+r fight093.grp 27
+r fight094.grp 0
+r fight094.grp 10
+r fight094.grp 20
+r fight094.grp 30
+r fight095.grp 0
+r fight095.grp 9
+r fight095.grp 18
+r fight095.grp 27
+r fight096.grp 0
+r fight096.grp 11
+r fight096.grp 22
+r fight096.grp 33
+r fight097.grp 0
+r fight097.grp 7
+r fight097.grp 14
+r fight097.grp 21
+r fight098.grp 0
+r fight098.grp 8
+r fight098.grp 16
+r fight098.grp 24
+r fight099.grp 0
+r fight099.grp 12
+r fight099.grp 24
+r fight099.grp 36
+r fight100.grp 0
+r fight100.grp 9
+r fight100.grp 18
+r fight100.grp 27
+r fight101.grp 0
+r fight101.grp 8
+r fight101.grp 16
+r fight101.grp 24
+r fight102.grp 0
+r fight102.grp 11
+r fight102.grp 22
+r fight102.grp 33
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r wmp000 2673
+r wmp000 2674
+r wmp000 2675
+r wmp000 2676
+r fight109.grp 0
+r fight109.grp 10
+r fight109.grp 20
+r fight109.grp 30
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 479
+r fmap.grp 480
+r fmap.grp 481
+r fmap.grp 482
+r fmap.grp 483
+r fmap.grp 484
+r fmap.grp 485
+r fmap.grp 486
+r fmap.grp 487
+r fmap.grp 480
+r fmap.grp 489
+r fmap.grp 490
+r fmap.grp 491
+r fmap.grp 492
+r fmap.grp 493
+r fmap.grp 494
+r fmap.grp 495
+r fmap.grp 496
+r fmap.grp 497
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r fmap.grp 478
+r mmap.grp 3501
+r mmap.grp 3502
+r mmap.grp 3503
+r mmap.grp 3504
+r fmap.grp 3002
+r fmap.grp 3003
+r fmap.grp 3001
+r fmap.grp 3004
+r fmap.grp 3006
+r fmap.grp 3005
+r mmap.grp 3511
+r fmap.grp 3013
+r fmap.grp 3007
+r fmap.grp 3009
+r fmap.grp 3012
+r fmap.grp 3011
+r fmap.grp 3016
+r fmap.grp 3010
+r fmap.grp 3015
+r fmap.grp 3008
+r fmap.grp 3018
+r mmap.grp 3522
+r mmap.grp 3523
+r fmap.grp 3022
+r fmap.grp 3023
+r fmap.grp 3024
+r fmap.grp 3027
+r fmap.grp 3025
+r fmap.grp 3014
+r fmap.grp 3020
+r fmap.grp 3021
+r fmap.grp 3026
+r mmap.grp 3533
+r mmap.grp 3534
+r fmap.grp 3019
+r mmap.grp 3536
+r fmap.grp 3029
+r mmap.grp 3538
+r mmap.grp 3539
+r fmap.grp 3067
+r fmap.grp 3089
+r fmap.grp 3096
+r fmap.grp 3094
+r fmap.grp 3091
+r mmap.grp 3545
+r fmap.grp 3079
+r mmap.grp 3547
+r fmap.grp 3092
+r mmap.grp 3549
+r mmap.grp 3550
+r fmap.grp 3082
+r fmap.grp 3070
+r fmap.grp 3081
+r fmap.grp 3084
+r mmap.grp 3555
+r fmap.grp 3072
+r fmap.grp 3088
+r fmap.grp 3073
+r fmap.grp 3077
+r mmap.grp 3560
+r mmap.grp 3561
+r mmap.grp 3562
+r fmap.grp 3099
+r fmap.grp 3090
+r fmap.grp 3065
+r mmap.grp 3566
+r mmap.grp 3567
+r mmap.grp 3568
+r mmap.grp 3569
+r mmap.grp 3570
+r mmap.grp 3571
+r fmap.grp 3074
+r mmap.grp 3573
+r fmap.grp 3069
+r fmap.grp 3086
+r fmap.grp 3078
+r mmap.grp 3577
+r mmap.grp 3578
+r mmap.grp 3579
+r fmap.grp 3097
+r fmap.grp 3095
+r fmap.grp 3093
+r mmap.grp 3583
+r mmap.grp 3584
+r fmap.grp 3085
+r mmap.grp 3586
+r mmap.grp 3587
+r mmap.grp 3588
+r mmap.grp 3589
+r mmap.grp 3590
+r mmap.grp 3591
+r fmap.grp 3080
+r fmap.grp 3080
+r fmap.grp 3068
+r fmap.grp 3076
+r fmap.grp 3075
+r fmap.grp 3055
+r fmap.grp 3052
+r fmap.grp 3053
+r mmap.grp 3600
+r mmap.grp 3601
+r mmap.grp 3602
+r mmap.grp 3603
+r mmap.grp 3604
+r mmap.grp 3605
+r mmap.grp 3606
+r mmap.grp 3607
+r fmap.grp 3033
+r fmap.grp 3034
+r mmap.grp 3610
+r mmap.grp 3611
+r fmap.grp 3037
+r fmap.grp 3038
+r fmap.grp 3039
+r fmap.grp 3040
+r fmap.grp 3041
+r fmap.grp 3042
+r mmap.grp 3618
+r fmap.grp 3044
+r mmap.grp 3620
+r fmap.grp 3048
+r fmap.grp 3049
+r fmap.grp 3050
+r fmap.grp 3051
+r fmap.grp 3017
+r fmap.grp 3100
+r fmap.grp 3101
+r mmap.grp 3628
+r fmap.grp 3103
+r fmap.grp 3104
+r fmap.grp 3105
+r fmap.grp 3106
+r fmap.grp 3107
+r fmap.grp 3108
+r mmap.grp 3635
+r mmap.grp 3636
+r fmap.grp 3111
+r mmap.grp 3638
+r fmap.grp 3113
+r fmap.grp 3114
+r fmap.grp 3115
+r fmap.grp 3116
+r fmap.grp 3117
+r mmap.grp 3644
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r mmap.grp 3659
+r fmap.grp 3148
+r fmap.grp 3083
+r mmap.grp 3662
+r mmap.grp 3663
+r mmap.grp 3664
+r mmap.grp 3665
+r mmap.grp 3666
+r mmap.grp 3667
+r mmap.grp 3668
+r mmap.grp 3669
+r mmap.grp 3670
+r mmap.grp 3671
+r mmap.grp 3672
+r mmap.grp 3673
+r mmap.grp 3674
+r mmap.grp 3675
+r mmap.grp 3676
+r mmap.grp 3677
+r mmap.grp 3678
+r mmap.grp 3679
+r mmap.grp 3680
+r mmap.grp 3681
+r mmap.grp 3682
+r mmap.grp 3683
+r mmap.grp 3684
+r mmap.grp 3685
+r mmap.grp 3686
+r mmap.grp 3687
+r mmap.grp 3688
+r mmap.grp 3689
+r mmap.grp 3690
+r mmap.grp 3691
+r mmap.grp 3692
+r mmap.grp 3693
+r mmap.grp 3694
+r mmap.grp 3695
+r mmap.grp 3696
+r mmap.grp 3697
+r mmap.grp 3698
+r mmap.grp 3699
+r mmap.grp 3700
+G data/thing cf008587 200
+r mmap.grp 3501
+r mmap.grp 3502
+r mmap.grp 3503
+r mmap.grp 3504
+r fmap.grp 3002
+r fmap.grp 3003
+r fmap.grp 3001
+r fmap.grp 3004
+r fmap.grp 3006
+r fmap.grp 3005
+r mmap.grp 3511
+r fmap.grp 3013
+r fmap.grp 3007
+r fmap.grp 3009
+r fmap.grp 3012
+r fmap.grp 3011
+r fmap.grp 3016
+r fmap.grp 3010
+r fmap.grp 3015
+r fmap.grp 3008
+r fmap.grp 3018
+r mmap.grp 3522
+r mmap.grp 3523
+r fmap.grp 3022
+r fmap.grp 3023
+r fmap.grp 3024
+r fmap.grp 3027
+r fmap.grp 3025
+r fmap.grp 3014
+r fmap.grp 3020
+r fmap.grp 3021
+r fmap.grp 3026
+r mmap.grp 3533
+r mmap.grp 3534
+r fmap.grp 3019
+r mmap.grp 3536
+r fmap.grp 3029
+r mmap.grp 3538
+r mmap.grp 3539
+r fmap.grp 3067
+r fmap.grp 3089
+r fmap.grp 3096
+r fmap.grp 3094
+r fmap.grp 3091
+r mmap.grp 3545
+r fmap.grp 3079
+r mmap.grp 3547
+r fmap.grp 3092
+r mmap.grp 3549
+r mmap.grp 3550
+r fmap.grp 3082
+r fmap.grp 3070
+r fmap.grp 3081
+r fmap.grp 3084
+r mmap.grp 3555
+r fmap.grp 3072
+r fmap.grp 3088
+r fmap.grp 3073
+r fmap.grp 3077
+r mmap.grp 3560
+r mmap.grp 3561
+r mmap.grp 3562
+r fmap.grp 3099
+r fmap.grp 3090
+r fmap.grp 3065
+r mmap.grp 3566
+r mmap.grp 3567
+r mmap.grp 3568
+r mmap.grp 3569
+r mmap.grp 3570
+r mmap.grp 3571
+r fmap.grp 3074
+r mmap.grp 3573
+r fmap.grp 3069
+r fmap.grp 3086
+r fmap.grp 3078
+r mmap.grp 3577
+r mmap.grp 3578
+r mmap.grp 3579
+r fmap.grp 3097
+r fmap.grp 3095
+r fmap.grp 3093
+r mmap.grp 3583
+r mmap.grp 3584
+r fmap.grp 3085
+r mmap.grp 3586
+r mmap.grp 3587
+r mmap.grp 3588
+r mmap.grp 3589
+r mmap.grp 3590
+r mmap.grp 3591
+r fmap.grp 3080
+r fmap.grp 3080
+r fmap.grp 3068
+r fmap.grp 3076
+r fmap.grp 3075
+r fmap.grp 3055
+r fmap.grp 3052
+r fmap.grp 3053
+r mmap.grp 3600
+r mmap.grp 3601
+r mmap.grp 3602
+r mmap.grp 3603
+r mmap.grp 3604
+r mmap.grp 3605
+r mmap.grp 3606
+r mmap.grp 3607
+r fmap.grp 3033
+r fmap.grp 3034
+r mmap.grp 3610
+r mmap.grp 3611
+r fmap.grp 3037
+r fmap.grp 3038
+r fmap.grp 3039
+r fmap.grp 3040
+r fmap.grp 3041
+r fmap.grp 3042
+r mmap.grp 3618
+r fmap.grp 3044
+r mmap.grp 3620
+r fmap.grp 3048
+r fmap.grp 3049
+r fmap.grp 3050
+r fmap.grp 3051
+r fmap.grp 3017
+r fmap.grp 3100
+r fmap.grp 3101
+r mmap.grp 3628
+r fmap.grp 3103
+r fmap.grp 3104
+r fmap.grp 3105
+r fmap.grp 3106
+r fmap.grp 3107
+r fmap.grp 3108
+r mmap.grp 3635
+r mmap.grp 3636
+r fmap.grp 3111
+r mmap.grp 3638
+r fmap.grp 3113
+r fmap.grp 3114
+r fmap.grp 3115
+r fmap.grp 3116
+r fmap.grp 3117
+r mmap.grp 3644
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r fmap.grp 3119
+r mmap.grp 3659
+r fmap.grp 3148
+r fmap.grp 3083
+r mmap.grp 3662
+r mmap.grp 3663
+r mmap.grp 3664
+r mmap.grp 3665
+r mmap.grp 3666
+r mmap.grp 3667
+r mmap.grp 3668
+r mmap.grp 3669
+r mmap.grp 3670
+r mmap.grp 3671
+r mmap.grp 3672
+r mmap.grp 3673
+r mmap.grp 3674
+r mmap.grp 3675
+r mmap.grp 3676
+r mmap.grp 3677
+r mmap.grp 3678
+r mmap.grp 3679
+r mmap.grp 3680
+r mmap.grp 3681
+r mmap.grp 3682
+r mmap.grp 3683
+r mmap.grp 3684
+r mmap.grp 3685
+r mmap.grp 3686
+r mmap.grp 3687
+r mmap.grp 3688
+r mmap.grp 3689
+r mmap.grp 3690
+r mmap.grp 3691
+r mmap.grp 3692
+r mmap.grp 3693
+r mmap.grp 3694
+r mmap.grp 3695
+r mmap.grp 3696
+r mmap.grp 3697
+r mmap.grp 3698
+r mmap.grp 3699
+r mmap.grp 3700
+E 220 0

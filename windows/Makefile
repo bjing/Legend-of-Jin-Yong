@@ -14,13 +14,17 @@ LUA_DIR ?= /opt/lua
 EDITIONS := original clzr
 # platform.c and video.c are shared with Linux.
 SOURCES := $(addprefix ../src/,charset.c jymain.c list.c luafun.c mainmap.c piccache.c sdlfun.c \
-	linux/platform.c linux/video.c windows/main.c)
-HEADERS := $(wildcard ../src/*.h ../src/linux/*.h)
-PACKAGES := sdl SDL_image SDL_ttf SDL_mixer
+	linux/platform.c linux/video.c linux/assets.c linux/dos.c linux/dosfont.c linux/xmi.c \
+	windows/main.c windows/dialogs.c)
+HEADERS := $(wildcard ../src/*.h ../src/linux/*.h) ../third_party/tsf.h
+PACKAGES := sdl SDL_image SDL_ttf SDL_mixer minizip zlib
+# See ../linux/Makefile.
+ASSET_BASE_URL ?=
 CFLAGS ?= -g -O2
 ALL_CFLAGS = $(CFLAGS) -std=gnu11 -Wall -Wextra -I../src \
+	-DASSET_BASE_URL=\"$(ASSET_BASE_URL)\" \
 	-I$(LUA_DIR)/include $(shell $(PKG_CONFIG) --cflags $(PACKAGES))
-LIBS = $(LUA_DIR)/lib/liblua.a $(shell $(PKG_CONFIG) --libs $(PACKAGES)) -lm
+LIBS = $(LUA_DIR)/lib/liblua.a $(shell $(PKG_CONFIG) --libs $(PACKAGES)) -lcomdlg32 -lshell32 -lole32 -lm
 BUILD := ../build/windows
 
 .PHONY: all engines stage package image container
@@ -41,7 +45,7 @@ stage:
 package: engines stage
 	python3 package.py
 
-$(BUILD)/%/resources.o: app.rc app.manifest icon.py ../meta/logo.png ../mods/clzr/data/dragon.png
+$(BUILD)/%/resources.o: app.rc app.manifest icon.py ../meta/logo.png
 	@mkdir -p $(@D)
 	python3 icon.py $* $(@D)/app.ico
 	$(WINDRES) -I$(@D) -I. app.rc -o $@
@@ -54,4 +58,4 @@ $(BUILD)/clzr/engine.exe: $(SOURCES) $(HEADERS) $(BUILD)/clzr/resources.o
 
 container: image
 	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
-		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) all
+		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) all "ASSET_BASE_URL=$(ASSET_BASE_URL)"
