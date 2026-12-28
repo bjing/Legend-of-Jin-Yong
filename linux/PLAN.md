@@ -120,6 +120,11 @@ tests and root Makefile targets were not done; use `make -C linux`.
 
 **Check:** runs on a clean system without the SDL or Lua packages.
 
+**Result (2026-12-28):** built on Debian 12 with `make -C linux appimage`. Both
+editions started and played on clean Fedora 44, Ubuntu 24.04 and Ubuntu 22.04
+containers.
+Audio and Wayland have not been checked on a real desktop.
+
 ## Risks
 
 - **64-bit bugs.** The engine has only been built for 32-bit on 3DS recently.
