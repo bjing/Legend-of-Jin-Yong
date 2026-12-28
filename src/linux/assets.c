@@ -29,10 +29,10 @@
 #define PACK_MARKER_TEXT "canglong-zhuri 1\n"
 #else
 #define PACK_NAME "jinyong-legend-dos.zip"
-#define NEEDED "the original DOS game, as a folder or a zip"
+#define NEEDED "the original DOS game: its folder, a zip or a CD image"
 #define FROM_DOS true
 // Raise when installed data has to be built again.
-#define PACK_MARKER_TEXT "jinyong-legend dos 1\n"
+#define PACK_MARKER_TEXT "jinyong-legend dos 2\n"
 #endif
 
 #ifndef ASSET_BASE_URL

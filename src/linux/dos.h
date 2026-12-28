@@ -9,8 +9,9 @@
 // Whether a folder, or one folder below it, holds the DOS game.
 bool DosFound(const char *folder);
 
-// source is that folder or a zip of it, target an empty directory and code the
-// program's scripts. Returns NULL, or what went wrong.
+// source is that folder, a zip of it or an image of its CD (.img, .iso, .cue).
+// target is an empty directory and code the program's scripts. Returns NULL, or
+// what went wrong.
 const char *DosImport(const char *source, const char *target, const char *code);
 
 // Render an XMI song to a 22050 Hz mono WAV file. soundfont is an .sf2 file.

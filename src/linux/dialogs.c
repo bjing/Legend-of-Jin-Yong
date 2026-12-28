@@ -54,7 +54,7 @@ AssetChoice UiChooseSource(const char *what, bool canFolder, bool canDownload)
     char message[512];
     snprintf(message, sizeof(message), "Before the first start this game needs %s.", what);
     static const struct { const char *label; AssetChoice choice; } all[] = {
-        {"Choose folder", ASSET_FOLDER}, {"Choose zip", ASSET_FILE}, {"Download", ASSET_DOWNLOAD}};
+        {"Choose folder", ASSET_FOLDER}, {"Choose file", ASSET_FILE}, {"Download", ASSET_DOWNLOAD}};
     int count = 0;
     const char *labels[3];
     AssetChoice choices[3];
@@ -99,9 +99,10 @@ AssetChoice UiChooseSource(const char *what, bool canFolder, bool canDownload)
 
 bool UiPickFile(char *path, size_t size)
 {
-    char *zenity[] = {"zenity", "--file-selection", "--title=Choose the zip",
-                      "--file-filter=Zip files | *.zip *.ZIP", NULL};
-    char *kdialog[] = {"kdialog", "--getopenfilename", ".", "*.zip *.ZIP", NULL};
+    char *zenity[] = {"zenity", "--file-selection", "--title=Choose the zip or CD image",
+                      "--file-filter=Zip files and CD images | *.zip *.ZIP *.img *.IMG *.iso *.ISO *.cue *.CUE",
+                      NULL};
+    char *kdialog[] = {"kdialog", "--getopenfilename", ".", "*.zip *.ZIP *.img *.IMG *.iso *.ISO *.cue *.CUE", NULL};
     return Run(Has("zenity") ? zenity : kdialog, path, size) == 0 && path[0];
 }
 

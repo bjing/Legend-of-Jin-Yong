@@ -5,8 +5,8 @@ Status as of 2026-12-29. Branch `feat/first-run-assets`.
 ## What it does
 
 The original edition (Linux and Windows) builds its game data on first run from
-the player's copy of the DOS game. The player picks the game folder or a zip of
-it, or puts the program inside the game folder and gets no prompt.
+the player's copy of the DOS game. The player picks the game folder, a zip of it
+or a CD image (`.img`, `.iso`, `.cue`), or puts the program inside the game folder and gets no prompt.
 
 苍龙逐日 is a separate mod that the DOS game does not contain, so it unpacks its
 own zip, `build/assets/canglong-zhuri-assets.zip`.
@@ -28,6 +28,16 @@ Run `build/appimage/jinyong-legend-v1.1.0-x86_64.AppImage` and choose
 - Linux dialogs need `zenity` or `kdialog`. Without either, put the zip or the
   program where no prompt is needed.
 
+## Asset zip for distribution
+
+```sh
+python3 tools/make_asset_zip.py ~/Games/jyqxz1/LEGEND
+```
+
+This writes `build/assets/jinyong-legend-dos.zip`: the DOS files that setup reads,
+plus `sound/game25.wav` and `font/simsun.ttf` (a Microsoft font). Players put it next to the program or choose it on first
+run. 苍龙逐日 has its own zip, which already includes the track.
+
 ## Checked (Linux AppImage, dialogs replaced by a stand-in)
 
 - Installing from the folder, from a zip, and from inside the game folder.
@@ -40,8 +50,11 @@ Run `build/appimage/jinyong-legend-v1.1.0-x86_64.AppImage` and choose
 
 - Music is rendered from the DOS XMI files with the TimGM6mb soundfont, so it
   sounds different and somewhat quieter. Not yet listened to.
-- The DOS game lacks the 25th track (ending), so the title theme plays instead.
-- Font is `bkai00mp` in place of SimSun.
+- The DOS game lacks the 25th track (ending). The asset zip below adds it; from a
+  plain DOS folder the title theme plays instead.
+- Text: the asset zip brings SimSun. From a plain DOS folder the game uses its
+  own 16-pixel font, whose lowercase letters are drawn as capitals; `bkai00mp`
+  covers anything that font lacks.
 - Title, game-over and ending screens come from the DOS art.
 
 ## What the app still carries
@@ -61,11 +74,12 @@ Run `build/appimage/jinyong-legend-v1.1.0-x86_64.AppImage` and choose
 
 The 3DS build is unchanged and was not rebuilt.
 
-## Your two DOS copies
+## The CD and the padded MMAP.IDX
 
-Of the 493 files the setup reads, 492 are identical in `~/Games/jyqxz1` and
-`~/Games/jin-yong-qun-xia-chuan`. The second has a 358 MB `MMAP.IDX` (the normal
-35 KB sits at its end), so setup rejects it. Left as is.
+The CD in `~/Games/jin-yong-qun-xia-chuan/cd` has a 358 MB `MMAP.IDX`; the real
+35 KB index is at its end, and only that is read. Its other files match
+`~/Games/jyqxz1`. Tested: the `.img`, the `.cue`, a plain `.iso` made from it,
+the `game/` folder copied from it and a zip of that folder.
 
 ## Existing releases
 

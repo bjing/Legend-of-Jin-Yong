@@ -14,7 +14,7 @@ LUA_DIR ?= /opt/lua
 EDITIONS := original clzr
 # platform.c and video.c are shared with Linux.
 SOURCES := $(addprefix ../src/,charset.c jymain.c list.c luafun.c mainmap.c piccache.c sdlfun.c \
-	linux/platform.c linux/video.c linux/assets.c linux/dos.c linux/xmi.c \
+	linux/platform.c linux/video.c linux/assets.c linux/dos.c linux/dosfont.c linux/xmi.c \
 	windows/main.c windows/dialogs.c)
 HEADERS := $(wildcard ../src/*.h ../src/linux/*.h) ../third_party/tsf.h
 PACKAGES := sdl SDL_image SDL_ttf SDL_mixer minizip zlib

@@ -7,6 +7,9 @@
 
 #include <stdlib.h>
 #include "jymain.h"
+#if defined(__linux__) || defined(_WIN32)
+#include "linux/dosfont.h"
+#endif
 
 
 // 显示TTF 字符串
@@ -172,14 +175,27 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 	    rect=RotateReverseRect(&g_Surface->clip_rect);
 	}
 
-    TTF_SizeUNICODE(myfont, (Uint16*)tmp2, &w, &h);
-	
+#if defined(__linux__) || defined(_WIN32)
+    // Both branches for traditional text above leave or start with Big5.
+    if(size==DOS_FONT_SIZE && OScharset==1)
+        fontSurface=DosFontRender(charset==0 ? tmp1 : str, c);
+#endif
+    if(fontSurface){
+        w=fontSurface->w;
+        h=fontSurface->h;
+    }
+    else{
+        TTF_SizeUNICODE(myfont, (Uint16*)tmp2, &w, &h);
+    }
+
 	if( (x>=rect.x+rect.w) || (x+w+1) <=rect.x ||
 		(y>=rect.y+rect.h) || (y+h+1) <=rect.y){      // 超出裁剪范围则不显示
-        return 1;
+		SDL_FreeSurface(fontSurface);
+		return 1;
 	}
 
-    fontSurface=TTF_RenderUNICODE_Blended(myfont, (Uint16*)tmp2, c);  //生成表面
+    if(!fontSurface)
+        fontSurface=TTF_RenderUNICODE_Blended(myfont, (Uint16*)tmp2, c);  //生成表面
     
     if(fontSurface==NULL)
 		return 1;

@@ -23,7 +23,7 @@ AssetChoice UiChooseSource(const char *what, bool canFolder, bool canDownload)
     if (canFolder) {
         snprintf(message, sizeof(message),
                  "Before the first start this game needs %s.\n\n"
-                 "Yes: choose the folder\nNo: choose a zip\nCancel: quit", what);
+                 "Yes: choose the folder\nNo: choose a zip or CD image\nCancel: quit", what);
         const int answer = MessageBoxA(NULL, message, TITLE, MB_YESNOCANCEL | MB_ICONQUESTION);
         return answer == IDYES ? ASSET_FOLDER : answer == IDNO ? ASSET_FILE : ASSET_QUIT;
     }
@@ -38,7 +38,7 @@ bool UiPickFile(char *path, size_t size)
     OPENFILENAMEA dialog = {0};
     path[0] = '\0';
     dialog.lStructSize = sizeof(dialog);
-    dialog.lpstrFilter = "Zip files\0*.zip\0";
+    dialog.lpstrFilter = "Zip files and CD images\0*.zip;*.img;*.iso;*.cue\0";
     dialog.lpstrFile = path;
     dialog.nMaxFile = (DWORD)size;
     // Keep the working directory.

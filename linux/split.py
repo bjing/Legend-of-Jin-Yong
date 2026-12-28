@@ -34,11 +34,18 @@ def original(data, code):
         names += [p.relative_to(data).as_posix() for p in sorted((data / folder).glob("*.lua"))]
     for name in names:
         copy(data / name, code / name)
-    # The DOS game has no usable font, and SimSun is not free to pass on.
+    # The asset zip brings SimSun; config.lua prefers it. From a plain DOS folder
+    # text uses the game's own font (src/linux/dosfont.c), and this one covers
+    # other sizes and characters that font lacks.
     copy(ROOT / "font/bkai00mp.ttf", code / "font/bkai00mp.ttf")
     config = code / "config.lua"
     config.write_bytes(build_clzr.replace_once(
-        config.read_bytes().decode("utf-8"), "font/simsun.ttf", "font/bkai00mp.ttf").encode("utf-8"))
+        config.read_bytes().decode("utf-8"),
+        'CONFIG.FontName=CONFIG.CurrentPath .."font/simsun.ttf";',
+        'CONFIG.FontName=CONFIG.CurrentPath .."font/simsun.ttf";\n'
+        'local simsun=io.open(CONFIG.FontName,"rb");\n'
+        'if simsun then simsun:close() else CONFIG.FontName=CONFIG.CurrentPath .."font/bkai00mp.ttf" end'
+    ).encode("utf-8"))
     copy(ROOT / "linux/dos-recipe.txt", code / "setup/dos-recipe.txt")
     copy(SOUNDFONT, code / "setup/soundfont.sf2")
     copy(SOUNDFONT.parent / "copyright", code / "setup/soundfont-copyright.txt")
