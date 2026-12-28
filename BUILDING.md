@@ -74,3 +74,15 @@ the original edition, `make clzr-cia` for Canglong Zhuri, or `make package` for
 both. Native packaging requires Python 3 and makerom on `PATH` (or set
 `MAKEROM=/path/to/makerom`). Canglong Zhuri also requires Pillow, FluidSynth,
 FFmpeg, and the bundled `mods/clzr/sound/mid.sf2` SoundFont.
+
+## Linux and AppImage
+
+With Podman or Docker installed, from the project root:
+
+```sh
+make -C linux            # engines and game data in build/linux/
+make -C linux appimage   # one AppImage per edition in build/appimage/
+```
+
+See [linux/README.md](linux/README.md) for running the game, controls and system
+requirements.
