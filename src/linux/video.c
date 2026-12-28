@@ -33,6 +33,12 @@ void LinuxPresent(SDL_Surface *screen)
         SDL_UpdateRect(window, 0, 0, 0, 0);
 }
 
+void LinuxToggleFullScreen(SDL_Surface *screen)
+{
+    SDL_WM_ToggleFullScreen(window);
+    LinuxPresent(screen);
+}
+
 bool LinuxWindowEvent(const SDL_Event *event, SDL_Surface *screen)
 {
     switch (event->type) {
@@ -42,8 +48,8 @@ bool LinuxWindowEvent(const SDL_Event *event, SDL_Surface *screen)
     case SDL_KEYDOWN:
         if (event->key.keysym.sym != SDLK_RETURN || !(event->key.keysym.mod & KMOD_ALT))
             return false;
-        SDL_WM_ToggleFullScreen(window);
-        break;
+        LinuxToggleFullScreen(screen);
+        return true;
     default:
         return false;
     }
