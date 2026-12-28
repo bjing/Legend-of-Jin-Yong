@@ -1,6 +1,7 @@
 # Run from the project root: make -C linux <target>
 CONTAINER_RUNTIME ?= $(shell command -v podman >/dev/null 2>&1 && echo podman || echo docker)
 CONTAINER_IMAGE ?= jinyong-legend-linux-builder
+APPIMAGE_IMAGE ?= jinyong-legend-appimage-builder
 # Preserve file ownership on Linux, including rootless Podman.
 CONTAINER_RUN_FLAGS ?= $(if $(findstring podman,$(notdir $(CONTAINER_RUNTIME))),--userns=keep-id,--user $(shell id -u):$(shell id -g))
 ROOT := $(abspath $(CURDIR)/..)
@@ -47,3 +48,12 @@ $(BUILD)/clzr/engine: $(SOURCES) $(HEADERS)
 container: image
 	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
 		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) all
+
+# One self-contained file per edition, in ../build/appimage. Data is staged in
+# the Fedora image, then compiled and packaged on an older distribution.
+.PHONY: appimage
+appimage: stage-container
+	$(CONTAINER_RUNTIME) build -t $(APPIMAGE_IMAGE) -f appimage.Dockerfile .
+	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
+		-v "$(ROOT):/jinyong-legend-3ds:Z" --entrypoint sh \
+		$(APPIMAGE_IMAGE) linux/appimage.sh
