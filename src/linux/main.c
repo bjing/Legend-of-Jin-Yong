@@ -5,6 +5,7 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
+#include "assets.h"
 #include "jymain.h"
 #include "diagnostics.h"
 
@@ -48,30 +49,36 @@ static bool InitSavePath(void)
     return length < (int)sizeof(savePath) && MakeDirectories(savePath);
 }
 
-// Game files are addressed relative to the data directory. It is the first
-// argument, or "data" next to the executable.
+// Where the program is, and where to look for an asset pack beside it: next to
+// the AppImage file, which is not where the running program is mounted.
 static bool EnterDataDirectory(const char *argument)
 {
-    if (argument) return chdir(argument) == 0;
-
-    char path[PATH_MAX];
-    ssize_t length = readlink("/proc/self/exe", path, sizeof(path) - 1);
+    char app[PATH_MAX], packs[PATH_MAX];
+    ssize_t length = readlink("/proc/self/exe", app, sizeof(app) - 1);
     if (length < 0) return false;
-    path[length] = '\0';
-    char *slash = strrchr(path, '/');
+    app[length] = '\0';
+    char *slash = strrchr(app, '/');
     if (!slash) return false;
-    *slash = '\0';
-    return chdir(path) == 0 && chdir("data") == 0;
+    slash[1] = '\0';
+
+    // An AppImage keeps the scripts in share, next to the usr/bin directory.
+    char shared[PATH_MAX + 32];
+    snprintf(shared, sizeof(shared), "%s../share/jinyong/", app);
+    const char *image = getenv("APPIMAGE");
+    snprintf(packs, sizeof(packs), "%s", image ? image : app);
+    slash = strrchr(packs, '/');
+    if (slash) slash[1] = '\0';
+    return AssetsEnter(argument, savePath, access(shared, F_OK) == 0 ? shared : app, packs);
 }
 
 int main(int argc, char *argv[])
 {
-    if (!EnterDataDirectory(argc > 1 ? argv[1] : NULL)) {
-        JY_Error("Cannot open the game data directory: %s", strerror(errno));
-        return 1;
-    }
     if (!InitSavePath()) {
         JY_Error("Cannot create the save directory");
+        return 1;
+    }
+    if (!EnterDataDirectory(argc > 1 ? argv[1] : NULL)) {
+        diagnosticsLog("BOOT", "No game data; setup was cancelled or failed");
         return 1;
     }
     diagnosticsLog("BOOT", savePath);

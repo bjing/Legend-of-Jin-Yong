@@ -9,16 +9,20 @@ ROOT := $(abspath $(CURDIR)/..)
 EDITIONS := original clzr
 SOURCES := $(addprefix ../src/,charset.c jymain.c list.c luafun.c mainmap.c piccache.c sdlfun.c) \
 	$(wildcard ../src/linux/*.c)
-HEADERS := $(wildcard ../src/*.h ../src/linux/*.h)
-PACKAGES := sdl SDL_image SDL_ttf SDL_mixer lua-5.1
+HEADERS := $(wildcard ../src/*.h ../src/linux/*.h) ../third_party/tsf.h
+PACKAGES := sdl SDL_image SDL_ttf SDL_mixer lua-5.1 minizip zlib
+# Where first run can download <name>-dos.zip or <name>-assets.zip from, without
+# the file name. Leave empty to offer only local files.
+ASSET_BASE_URL ?=
 CFLAGS ?= -g -O2
 # Discard unused functions, as the 3DS link does: list.c has dead code that
 # calls a list_empty() which is not defined anywhere.
-ALL_CFLAGS = $(CFLAGS) -std=gnu11 -ffunction-sections -Wl,--gc-sections -Wall -Wextra -I../src $(shell pkg-config --cflags $(PACKAGES))
+ALL_CFLAGS = $(CFLAGS) -std=gnu11 -ffunction-sections -Wl,--gc-sections -Wall -Wextra -I../src \
+	-DASSET_BASE_URL=\"$(ASSET_BASE_URL)\" $(shell pkg-config --cflags $(PACKAGES))
 LIBS = $(shell pkg-config --libs $(PACKAGES)) -lm
 BUILD := ../build/linux
 
-.PHONY: all engines image stage container stage-container
+.PHONY: all engines image stage split container stage-container
 .DEFAULT_GOAL := container
 
 image:
@@ -28,9 +32,13 @@ image:
 stage:
 	python3 stage.py
 
+# Separate the staged data into the program's scripts and the asset packs.
+split: stage
+	python3 split.py
+
 stage-container: image
 	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
-		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) stage
+		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) split
 
 # Inside the container: everything needed to run both editions.
 all: engines stage
@@ -56,4 +64,4 @@ appimage: stage-container
 	$(CONTAINER_RUNTIME) build -t $(APPIMAGE_IMAGE) -f appimage.Dockerfile .
 	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
 		-v "$(ROOT):/jinyong-legend-3ds:Z" --entrypoint sh \
-		$(APPIMAGE_IMAGE) linux/appimage.sh
+		-e "ASSET_BASE_URL=$(ASSET_BASE_URL)" $(APPIMAGE_IMAGE) linux/appimage.sh
