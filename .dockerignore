@@ -1,0 +1,3 @@
+# Only tools go into the image; mount the checkout when running it.
+**
+!Dockerfile
