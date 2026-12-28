@@ -114,7 +114,7 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 			   int charset, int OScharset)
 {
     SDL_Color c;
-	#ifndef __3DS__
+	#if !defined(__3DS__) && !defined(__linux__)
     SDL_Color c2;
     #endif	
 	SDL_Surface *fontSurface=NULL;
@@ -139,7 +139,7 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 	c.g=(Uint8) ((color & 0xff00)>>8);
 	c.b=(Uint8) ((color & 0xff));
 
-	#ifndef __3DS__
+	#if !defined(__3DS__) && !defined(__linux__)
 	c2.r=c.r>>1;   //阴影色
 	c2.b=c.b>>1;
 	c2.g=c.g>>1;
@@ -192,7 +192,7 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 	if(g_Rotate==0){
 	    rect2=rect1;
 
-		#ifndef __3DS__
+		#if !defined(__3DS__) && !defined(__linux__)
 		rect_dest.x=rect2.x+1;
 		rect_dest.y=rect2.y+1;
 		SDL_SetColors(fontSurface,&c2,1,1);
@@ -211,7 +211,7 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 		fontSurface=tempSurface;
 		rect2=RotateRect(&rect1);
 
-		#ifndef __3DS__
+		#if !defined(__3DS__) && !defined(__linux__)
 		rect_dest.x=rect2.x-1;
 		rect_dest.y=rect2.y+1;
 		SDL_SetColors(fontSurface,&c2,1,1);
