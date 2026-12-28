@@ -1,3 +1,35 @@
+# Optional container builds do not require a host devkitARM installation.
+ifneq ($(filter container-image package-container package-container-original package-container-clzr,$(MAKECMDGOALS)),)
+.DEFAULT_GOAL := package-container
+CONTAINER_RUNTIME ?= $(shell command -v podman >/dev/null 2>&1 && echo podman || echo docker)
+CONTAINER_IMAGE ?= jinyong-legend-3ds-builder
+CONTAINER_PLATFORM ?= linux/amd64
+DEVKIT_IMAGE ?= docker.io/devkitpro/devkitarm:latest
+BUILD_JOBS ?= 4
+# Preserve file ownership on Linux, including rootless Podman.
+CONTAINER_RUN_FLAGS ?= $(if $(findstring podman,$(notdir $(CONTAINER_RUNTIME))),--userns=keep-id,--user $(shell id -u):$(shell id -g))
+
+CONTAINER_BUILD = $(CONTAINER_RUNTIME) run --rm --network=none \
+	--platform $(CONTAINER_PLATFORM) $(CONTAINER_RUN_FLAGS) \
+	-v "$(CURDIR):/jinyong-legend-3ds:Z" \
+	$(CONTAINER_IMAGE) -j$(BUILD_JOBS)
+
+.PHONY: container-image package-container package-container-original package-container-clzr
+.NOTPARALLEL: package-container package-container-original package-container-clzr
+container-image:
+	$(CONTAINER_RUNTIME) build --platform $(CONTAINER_PLATFORM) \
+		--build-arg DEVKIT_IMAGE=$(DEVKIT_IMAGE) -t $(CONTAINER_IMAGE) .
+
+package-container: container-image
+	$(CONTAINER_BUILD) package
+
+package-container-original: container-image
+	$(CONTAINER_BUILD) cia
+
+package-container-clzr: container-image
+	$(CONTAINER_BUILD) clzr-cia
+
+else
 #---------------------------------------------------------------------------------
 .SUFFIXES:
 #---------------------------------------------------------------------------------
@@ -233,3 +265,5 @@ endef
 #---------------------------------------------------------------------------------------
 endif
 #---------------------------------------------------------------------------------------
+
+endif # container or native build
