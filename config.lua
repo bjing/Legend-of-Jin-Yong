@@ -29,8 +29,8 @@ CONFIG.EnableSound=1     -- 是否打开声音    1 打开 0 关闭   关闭了�
 
 CONFIG.KeyRepeat=0       -- 是否激活键盘重复 0 不激活，只在走路菜单时键盘重复，1激活，包括对话的所有时候键盘均重复
 -- 方向键长按连发，首次延迟和后续间隔均为毫秒
-CONFIG.KeyRepeatDelay=30;       -- 走路
-CONFIG.KeyRepeatInterval=30;
+CONFIG.KeyRepeatDelay=150;      -- 走路：从按下方向键到第二步的时间
+CONFIG.KeyRepeatInterval=50;    -- 持续按住时每步的间隔
 CONFIG.MenuRepeatDelay=400;     -- 菜单和战斗选格
 CONFIG.MenuRepeatInterval=160;
 
