@@ -132,7 +132,7 @@ function Menu_System_new()
 end
 
 function Menu_FullScreen()
-    -- lib.FullScreen();
+    lib.FullScreen();
 	lib.Debug("finish fullscreen");
 end
 

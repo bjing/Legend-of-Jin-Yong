@@ -2,6 +2,9 @@
 #include <stdbool.h>
 #include "SDL.h"
 
+// Switch between a window and full screen.
+void LinuxToggleFullScreen(SDL_Surface *screen);
+
 // Open the window and return the surface the game draws into, at the game's
 // own resolution. The window starts JY_SCALE times larger (default 2) and can
 // be resized.

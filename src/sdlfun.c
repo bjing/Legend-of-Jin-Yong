@@ -1140,6 +1140,9 @@ int JY_PlayMPEG(const char* filename,int esckey)
 // 全屏切换
 int JY_FullScreen()
 {    
+#ifndef __3DS__
+    LinuxToggleFullScreen(g_Surface);
+#endif
     #if 0
     SDL_Surface *tmpsurface;
 	const SDL_VideoInfo *info;
