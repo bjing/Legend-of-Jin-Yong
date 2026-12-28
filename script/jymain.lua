@@ -277,15 +277,34 @@ function JY_Main_sub()        --真正的游戏主程序入口
     else
         menu[2][3]=0
     end
-    local menuReturn=ShowMenu(menu,#menu,0,menux,menuY,0,0,0,0,CC.StartMenuFontSize,C_STARTMENU,C_RED)
+    local menuReturn, slot
+    while true do
+        menuReturn=ShowMenu(menu,#menu,0,menux,menuY,0,0,0,0,CC.StartMenuFontSize,C_STARTMENU,C_RED)
+        if menuReturn == 1 then
+            Cls();
+            DrawString(menux,CC.StartMenuY,"请稍候...",C_RED,CC.StartMenuFontSize);
+            ShowScreen();
+            --选择属性时按返回键回到标题菜单。
+            if NewGame() ~= false then break end
+            if menu[2][3] == 2 then menu[2][3]=1 end    --选中“重新开始”
+        elseif menuReturn == 2 then
+            --存档列表按返回键回到标题菜单。
+            Cls();
+            local loadMenu={ {"进度一",nil,1},
+                             {"进度二",nil,1},
+                             {"进度三",nil,1} };
+            showSavedSlots(loadMenu)
+            slot=ShowMenu(loadMenu,3,0,(CC.ScreenW-3*CC.StartMenuFontSize-2*CC.MenuBorderPixel)/2,
+                          CC.StartMenuY,0,0,0,1,CC.StartMenuFontSize,C_STARTMENU, C_RED)
+            if slot > 0 then break end
+            menu[2][3]=2           --返回后仍选中“载入进度”
+        else
+            break
+        end
+        drawTitleScreen()
+    end
 
     if menuReturn == 1 then        --重新开始游戏
-		Cls();
-		DrawString(menux,CC.StartMenuY,"请稍候...",C_RED,CC.StartMenuFontSize);
-		ShowScreen();
-
-		NewGame();          --设置新游戏数据
-
         JY.SubScene=CC.NewGameSceneID;         --新游戏直接进入场景
         JY.Scene[JY.SubScene]["名称"]=JY.Person[0]["姓名"] .. "居";
         JY.Base["人X1"]=CC.NewGameSceneX;
@@ -306,18 +325,9 @@ function JY_Main_sub()        --真正的游戏主程序入口
 
 	elseif menuReturn == 2 then         --载入旧的进度
 		Cls();
-    	local loadMenu={ {"进度一",nil,1},
-	                     {"进度二",nil,1},
-	                     {"进度三",nil,1} };
-
-	    local menux=(CC.ScreenW-3*CC.StartMenuFontSize-2*CC.MenuBorderPixel)/2
-
-    	showSavedSlots(loadMenu)
-        local r=ShowMenu(loadMenu,3,0,menux,CC.StartMenuY,0,0,0,0,CC.StartMenuFontSize,C_STARTMENU, C_RED)
-		Cls();
-		DrawString(menux,CC.StartMenuY,"请稍候...",C_RED,CC.StartMenuFontSize);
+		DrawString((CC.ScreenW-3*CC.StartMenuFontSize-2*CC.MenuBorderPixel)/2,CC.StartMenuY,"请稍候...",C_RED,CC.StartMenuFontSize);
 		ShowScreen();
-        LoadRecord(r);
+        LoadRecord(slot);
 		Cls();
 		ShowScreen();
 		JY.Status=GAME_FIRSTMMAP;
@@ -410,8 +420,10 @@ function NewGame()     --选择新游戏，设置主角初始属性
 		local menu={{"是 ",nil,1},
 		            {"否 ",nil,2},
 			       };
-        local ok=ShowMenu2(menu,2,0,x1+11*fontsize,CC.NewGameY-CC.MenuBorderPixel,0,0,0,0,fontsize,C_RED, C_WHITE)
-        if ok==1 then
+        local ok=ShowMenu2(menu,2,0,x1+11*fontsize,CC.NewGameY-CC.MenuBorderPixel,0,0,0,1,fontsize,C_RED, C_WHITE)
+        if ok==0 then          --放弃新游戏
+            return false
+        elseif ok==1 then
             break;
         end
     end
