@@ -106,6 +106,11 @@ scene, talk, fight, save, quit and load.
 
 **Check:** no sanitizer reports during a normal session.
 
+**Result (2026-12-28):** headless runs covering new game, save, load and a
+battle showed no AddressSanitizer errors. UndefinedBehaviorSanitizer reports
+unaligned access in `piccache.c` and `charset.c`, left as is. The two emulator
+tests and root Makefile targets were not done; use `make -C linux`.
+
 ### 6. AppImage
 
 - Bundle the engine, staged data, SDL libraries and Lua, one AppImage per
