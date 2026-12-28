@@ -46,6 +46,9 @@ Each phase ends with a check that must pass before the next starts.
 
 **Check:** both CIAs build, and the existing test results are known.
 
+**Result (2026-12-28, at `f108330`):** both editions built with
+`make package-container`; all 54 host routes passed.
+
 ### 1. Container and data staging
 
 - `linux/Dockerfile` with gcc, make, `sdl12-compat-devel`, `SDL_image-devel`,
