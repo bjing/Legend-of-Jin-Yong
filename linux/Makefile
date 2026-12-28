@@ -8,7 +8,7 @@ ROOT := $(abspath $(CURDIR)/..)
 EDITIONS := original clzr
 SOURCES := $(addprefix ../src/,charset.c jymain.c list.c luafun.c mainmap.c piccache.c sdlfun.c) \
 	$(wildcard ../src/linux/*.c)
-HEADERS := $(wildcard ../src/*.h)
+HEADERS := $(wildcard ../src/*.h ../src/linux/*.h)
 PACKAGES := sdl SDL_image SDL_ttf SDL_mixer lua-5.1
 CFLAGS ?= -g -O2
 # Discard unused functions, as the 3DS link does: list.c has dead code that
