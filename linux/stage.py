@@ -70,8 +70,6 @@ def stage(build, edition):
     for folder in ORIGINAL_FOLDERS:
         for path in sorted((ROOT / folder).glob("*.lua")):
             script(path.relative_to(ROOT).as_posix(), code)
-    for name in ("feedback-bilibili.png", "feedback-xiaohongshu.png"):
-        copy(ROOT / "pic" / name, code / "pic" / name)
     copy(ROOT / "font/bkai00mp.ttf", code / "font/bkai00mp.ttf")
     copy(ROOT / "linux/dos-recipe.txt", code / "setup/dos-recipe.txt")
     copy(SOUNDFONT, code / "setup/soundfont.sf2")

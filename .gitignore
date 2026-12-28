@@ -18,7 +18,6 @@ data/
 sound/
 mods/
 /pic/*.png
-!/pic/feedback-*.png
 font/simsun.ttf
 meta/banner.png
 meta/banner.bin
