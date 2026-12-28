@@ -3,6 +3,9 @@
 // SDL 相关函数
 
 #include "jymain.h"
+#ifndef __3DS__
+#include "linux/video.h"
+#endif
  
 Mix_Music *currentMusic=NULL;         //播放音乐数据，由于同时只播放一个，用一个变量
 
@@ -195,7 +198,12 @@ int InitSDL(void)
 	soundInit();
 #endif
 	
+#ifdef __3DS__
     r=Mix_OpenAudio(11025, 0, 2, 4096);
+#else
+    // The 3DS mixer ignores these arguments; SDL_mixer does not.
+    r=Mix_OpenAudio(MIX_DEFAULT_FREQUENCY, MIX_DEFAULT_FORMAT, 2, 1024);
+#endif
 
    if( r < 0 ) {
         JY_Error(
@@ -275,7 +283,7 @@ int InitGame(void)
         if (!scaledTop) return 1;
     }
 #else
-    g_Surface = SDL_SetVideoMode(w, h, g_ScreenBpp, SDL_SWSURFACE);
+    g_Surface = LinuxCreateScreen(w, h, g_ScreenBpp);
 #endif
     if (!g_Surface) return 1;
 
@@ -394,14 +402,7 @@ int JY_ShowSurface(int flag)
     DrawBottomMap(false);
     if (flag != 1 || currentRect > 0) PresentTop();
 #else
-	if(flag==1){
-		if(currentRect>0){
-			SDL_UpdateRects(g_Surface,currentRect,ClipRect);
-		}
-	}
-	else{
-        SDL_UpdateRect(g_Surface,0,0,0,0);
-	}
+    if (flag != 1 || currentRect > 0) LinuxPresent(g_Surface);
 #endif
 	return 0;
 }
@@ -537,7 +538,11 @@ int JY_PlayMIDI(const char *filename)
 
 	Mix_VolumeMusic(g_MusicVolume);
 
+#ifdef __3DS__
 	Mix_PlayMusic(currentMusic, 1);
+#else
+	Mix_PlayMusic(currentMusic, -1);    // the 3DS mixer treats 1 as "loop forever"
+#endif
 
     strcpy(currentfile,filename);
 
