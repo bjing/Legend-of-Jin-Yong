@@ -648,6 +648,7 @@ int JY_GetKey()
 #ifndef __3DS__
     SDL_Event event;
     while(SDL_PollEvent(&event)){   
+        if (LinuxWindowEvent(&event, g_Surface)) continue;
 		switch(event.type){   
         case SDL_KEYDOWN:  
             keyPress=event.key.keysym.sym;
