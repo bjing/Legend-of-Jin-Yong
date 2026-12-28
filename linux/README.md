@@ -32,8 +32,10 @@ build/linux/original/engine    # or build/linux/clzr/engine
 | Arrows | Move, choose |
 | Enter or Space | Confirm, interact |
 | Esc | Menu, back |
+| Alt+Enter | Full screen on and off |
 
-- `JY_SCALE=3` sets the window size as a multiple of 400x240 (default 2).
+- The window can be resized or maximised; the picture keeps its proportions.
+- `JY_SCALE=3` sets the starting size as a multiple of 400x240 (default 2).
 - Saves are in `~/.local/share/jinyong-legend/` and
   `~/.local/share/canglong-zhuri/`, or under `$XDG_DATA_HOME`.
 - The engine takes another data directory as its first argument.
