@@ -9,7 +9,8 @@ build/
 dumps/
 games/
 __pycache__/
-发布视频/
+
+.vscode/
 
 # Game assets. Not tracked: supply the two zips in assets/ to build for 3DS.
 assets/
