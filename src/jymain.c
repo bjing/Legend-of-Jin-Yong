@@ -54,11 +54,17 @@ static char JYMain_Lua[255];  //lua主函数
 #else
 #define SD_SAVE_DIR "sdmc:/3ds/jinyong-legend-saves"
 #endif
+#ifdef __3DS__
 static bool nativeSave;
+#else
+const char *LinuxSavePath(void);    // src/linux/main.c
+#endif
 
 static int LogLuaCrash(lua_State *L)
 {
+#ifdef __3DS__
     if (restartRequested) return 0;
+#endif
     const char *trace = luaL_checkstring(L, 1);
     diagnosticsCrash("\nLua error:\n");
     diagnosticsCrash(trace);
@@ -69,8 +75,10 @@ static int LogLuaCrash(lua_State *L)
 
 static int CommitSave(lua_State *L)
 {
+#ifdef __3DS__
     if (nativeSave && R_FAILED(archiveCommitSaveData("save")))
         return luaL_error(L, "Could not commit game save");
+#endif
     return 0;
 }
 
@@ -157,6 +165,7 @@ const struct luaL_reg bytelib [] = {
 
 
 
+#ifdef __3DS__
 bool restartRequested;
 
 static void LogStartupResult(const char *operation, Result rc)
@@ -248,12 +257,18 @@ int main(int argc, char *argv[])
 }
 
 
+#endif
+
 //Lua主函数
 int Lua_Main(lua_State *pL_main)
 {
 	int result=0; 
  
+#ifdef __3DS__
     lua_pushstring(pL_main, nativeSave ? "save:/" : SD_SAVE_DIR "/");
+#else
+    lua_pushstring(pL_main, LinuxSavePath());
+#endif
     lua_setglobal(pL_main, "SavePath");
 
     //注册lua函数
@@ -381,7 +396,9 @@ int JY_Debug(const char * fmt,...)
     vsnprintf(message, sizeof(message), fmt, args);
     va_end(args);
     diagnosticsLog("DEBUG", message);
+#ifdef __3DS__
     svcOutputDebugString(message, strlen(message));
+#endif
     return 0;
 }
 // 调试函数
