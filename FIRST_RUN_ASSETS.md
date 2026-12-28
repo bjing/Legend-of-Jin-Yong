@@ -65,7 +65,7 @@ one.
 
 - Story event scripts and the other game scripts, which include game text
   (original edition).
-- The logo, the feedback QR images, a free font and a soundfont.
+- The logo, a free font and a soundfont.
 
 ## To do
 

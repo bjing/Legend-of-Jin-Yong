@@ -62,8 +62,7 @@ def stage(dest):
         with Image.open(path) as image:
             picture = image.convert("RGB")
         picture.save(path, "PNG")
-    for name in ("config.lua", "hzmb.dat", "pic/feedback-bilibili.png",
-                 "pic/feedback-xiaohongshu.png"):
+    for name in ("config.lua", "hzmb.dat"):
         shutil.copyfile(ROOT / name, dest / name)
     scripts = [ROOT / "script" / name for name in
                ("jyconst.lua", "jymain.lua", "editor.lua", "jymodify.lua")]
