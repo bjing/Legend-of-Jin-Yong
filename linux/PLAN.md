@@ -75,8 +75,8 @@ Each phase ends with a check that must pass before the next starts.
 
 ### 3. Boot to the title screen
 
-- Set the data root from the C side. In `config.lua`, change `CurrentPath` to
-  use it and fall back to `romfs:/`.
+- Run from inside the data directory, and have staging make `CurrentPath`
+  relative in its copy of `config.lua`. The shared file stays unchanged.
 - Save to `~/.local/share/jinyong-legend/` and
   `~/.local/share/canglong-zhuri/`, honouring `XDG_DATA_HOME`.
 - Set `CONFIG.SkipLegacyImport` so the 3DS save import doesn't run.
