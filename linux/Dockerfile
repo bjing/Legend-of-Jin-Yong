@@ -6,7 +6,7 @@ RUN dnf install -y --setopt=install_weak_deps=False \
         gcc make pkgconf-pkg-config binutils tar xz zlib-devel \
         sdl12-compat-devel SDL_image-devel SDL_ttf-devel SDL_mixer-devel \
         compat-lua compat-lua-devel libasan libubsan \
-        minizip-ng-compat-devel python3 python3-pillow fluidsynth ffmpeg-free \
+        minizip-ng-compat-devel python3 python3-pillow \
     && dnf clean all
 
 # The General MIDI soundfont used to render the DOS game's music on first run

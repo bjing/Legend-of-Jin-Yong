@@ -67,6 +67,6 @@ EOF
 }
 
 package original jinyong-legend "金庸群侠传" meta/logo.png
-package clzr canglong-zhuri "苍龙逐日" mods/clzr/data/dragon.png
+package clzr canglong-zhuri "苍龙逐日" meta/logo.png
 
 rm -rf "$out/obj" "$out/AppRun" "$out"/*.desktop "$out"/*.png

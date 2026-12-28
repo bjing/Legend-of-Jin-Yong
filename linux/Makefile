@@ -22,7 +22,7 @@ ALL_CFLAGS = $(CFLAGS) -std=gnu11 -ffunction-sections -Wl,--gc-sections -Wall -W
 LIBS = $(shell pkg-config --libs $(PACKAGES)) -lm
 BUILD := ../build/linux
 
-.PHONY: all engines image stage split container stage-container
+.PHONY: all engines image stage container stage-container
 .DEFAULT_GOAL := container
 
 image:
@@ -32,13 +32,9 @@ image:
 stage:
 	python3 stage.py
 
-# Separate the staged data into the program's scripts and the asset packs.
-split: stage
-	python3 split.py
-
 stage-container: image
 	$(CONTAINER_RUNTIME) run --rm --network=none $(CONTAINER_RUN_FLAGS) \
-		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) split
+		-v "$(ROOT):/jinyong-legend-3ds:Z" $(CONTAINER_IMAGE) stage
 
 # Inside the container: everything needed to run both editions.
 all: engines stage

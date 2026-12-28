@@ -450,6 +450,8 @@ static const char *BuildBank(Source *source, const char *target, const char *lin
         return "The setup recipe is damaged.";
     uint8_t *data = NULL, *index = malloc(count * 4 + 1);
     size_t size = 0, room = 0;
+    // Of the bank as the DOS game alone builds it.
+    uLong built = crc32(0, NULL, 0);
     const char *error = index ? NULL : "Out of memory.";
     for (unsigned i = 0; !error && i < count; ++i) {
         const char *entry = NextLine(cursor);
@@ -468,7 +470,19 @@ static const char *BuildBank(Source *source, const char *target, const char *lin
                 break;
             }
         }
-        const size_t length = entry[0] == 'x' ? strlen(entry + 2) / 2 : record.size;
+        // "o name file number": a picture only our asset zip has, with a DOS
+        // picture (or nothing, "-") to use without it.
+        const Buffer *extra = NULL;
+        if (entry[0] == 'o') {
+            char own[NAME_LENGTH];
+            if (sscanf(entry + 1, " %63s %63s %u", own, file, &number) != 3
+                || (strcmp(file, "-") && !Record(source, file, number, &record))) {
+                error = Fail("A game picture is missing from", output);
+                break;
+            }
+            extra = Load(source, own);
+        }
+        const size_t length = extra ? extra->size : record.size;
         if (size + length > room) {
             room = (size + length) * 2 + 65536;
             uint8_t *larger = realloc(data, room);
@@ -478,18 +492,22 @@ static const char *BuildBank(Source *source, const char *target, const char *lin
             }
             data = larger;
         }
-        if (entry[0] == 'x') {
-            Decode(entry + 2, data + size, length);
+        if (extra) {
+            memcpy(data + size, extra->data, length);
         } else if (length) {
             memcpy(data + size, record.data, length);
             if (entry[0] == 'p' && !Patch(entry + 1 + used, data + size, length))
                 error = "The setup recipe is damaged.";
         }
+        const uint8_t *plain = extra ? record.data : data + size;
+        const size_t plainLength = extra ? record.size : length;
+        // zlib takes a null pointer to mean "start again".
+        if (plainLength) built = crc32(built, plain, (uInt)plainLength);
         size += length;
         for (int byte = 0; byte < 4; ++byte)
             index[i * 4 + byte] = (uint8_t)(size >> (8 * byte));
     }
-    if (!error && crc32(0, data, (uInt)size) != checksum)
+    if (!error && built != checksum)
         error = Fail("This version of the game is not supported; pictures differ in", output);
     if (!error) {
         snprintf(name, sizeof(name), "%s.grp", output);

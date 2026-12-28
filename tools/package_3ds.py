@@ -1,6 +1,7 @@
 """Build the installable CIA and both filenames for the same CCI cartridge."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from zipfile import ZipFile
 import os
 import re
 import shutil
@@ -21,7 +22,7 @@ def card_settings(rsf):
     return rsf
 
 
-def package(name, engine, rsf, icon):
+def package(name, engine, rsf, icon, banner):
     config = (ROOT / "config.lua").read_text(encoding="utf-8")
     match = re.search(r'(?m)^CONFIG\.Version\s*=\s*"([0-9]+(?:\.[0-9]+)*)"', config)
     if not match:
@@ -36,7 +37,7 @@ def package(name, engine, rsf, icon):
             spec.write_text(settings, encoding="utf-8")
             subprocess.run([os.environ.get("MAKEROM", "makerom"), "-f", fmt,
                             "-o", work / f"{name}.{fmt}", "-elf", engine, "-rsf", spec,
-                            "-icon", icon, "-banner", ROOT / "meta/banner.bin",
+                            "-icon", icon, "-banner", banner,
                             "-exefslogo", "-target", "t"], cwd=ROOT, check=True)
         shutil.copyfile(work / f"{name}.cci", work / f"{name}.3ds")
         # Stage all outputs before replacing any previous build.
@@ -49,6 +50,14 @@ def package(name, engine, rsf, icon):
             print(f"Built {output.relative_to(ROOT)}")
 
 
+def extract(archive, name, work):
+    """A file of an asset zip that goes into the package rather than the RomFS."""
+    with ZipFile(archive) as assets:
+        return Path(assets.extract(name, work))
+
+
 if __name__ == "__main__":
-    package("jinyong-legend-3ds", Path(sys.argv[1]).resolve(),
-            (ROOT / "meta/jy.rsf").read_text(), ROOT / "meta/logo.bin")
+    with TemporaryDirectory() as temp:
+        package("jinyong-legend-3ds", Path(sys.argv[1]).resolve(),
+                (ROOT / "meta/jy.rsf").read_text(), ROOT / "meta/logo.bin",
+                extract(ROOT / "assets/jinyong-legend-dos.zip", "3ds/banner.bin", temp))

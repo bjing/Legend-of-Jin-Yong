@@ -1,4 +1,4 @@
-# Cross-compiles the Windows build and stages the game data.
+# Cross-compiles the Windows build and stages its scripts.
 ARG FEDORA_VERSION=44
 FROM registry.fedoraproject.org/fedora:${FEDORA_VERSION}
 
@@ -6,7 +6,7 @@ RUN dnf install -y --setopt=install_weak_deps=False \
         make tar gzip xz binutils mingw64-zlib mingw64-gcc mingw64-binutils mingw64-pkg-config \
         mingw64-sdl12-compat mingw64-sdl2-compat mingw64-SDL3 \
         mingw64-SDL_image mingw64-SDL_ttf mingw64-SDL_mixer mingw64-minizip \
-        python3 python3-pillow fluidsynth ffmpeg-free \
+        python3 python3-pillow \
     && dnf clean all
 
 # Fedora has no MinGW package for Lua 5.1, so build it as a static library.

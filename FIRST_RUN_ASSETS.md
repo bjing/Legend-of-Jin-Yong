@@ -28,15 +28,19 @@ Run `build/appimage/jinyong-legend-v1.1.0-x86_64.AppImage` and choose
 - Linux dialogs need `zenity` or `kdialog`. Without either, put the zip or the
   program where no prompt is needed.
 
-## Asset zip for distribution
+## The two asset files
 
-```sh
-python3 tools/make_asset_zip.py ~/Games/jyqxz1/LEGEND
-```
+`assets/jinyong-legend-dos.zip` and `assets/canglong-zhuri-assets.zip`, ignored
+by git. **These are now the master copies: back them up.** They are what you give
+players, and 3DS builds are made from them.
 
-This writes `build/assets/jinyong-legend-dos.zip`: the DOS files that setup reads,
-plus `sound/game25.wav` and `font/simsun.ttf` (a Microsoft font). Players put it next to the program or choose it on first
-run. 苍龙逐日 has its own zip, which already includes the track.
+The first holds the DOS files that setup reads, `game25.wav`, `simsun.ttf`, four
+pictures the DOS game lacks and the 3DS banner. The second is the complete mod
+plus its 3DS banner and icon. Nothing rebuilds either from the repository any
+more.
+
+A plain DOS copy gets a similar DOS picture for three of the four, and a blank for
+one.
 
 ## Checked (Linux AppImage, dialogs replaced by a stand-in)
 
@@ -57,11 +61,11 @@ run. 苍龙逐日 has its own zip, which already includes the track.
   covers anything that font lacks.
 - Title, game-over and ending screens come from the DOS art.
 
-## What the app still carries
+## What the builds still carry
 
-- Story event scripts and a few other game scripts, which include game text.
-- Four small images the DOS game does not have, stored in
-  `linux/dos-recipe.txt`.
+- Story event scripts and the other game scripts, which include game text
+  (original edition).
+- The logo, the feedback QR images, a free font and a soundfont.
 
 ## To do
 
@@ -81,11 +85,15 @@ The CD in `~/Games/jin-yong-qun-xia-chuan/cd` has a 358 MB `MMAP.IDX`; the real
 `~/Games/jyqxz1`. Tested: the `.img`, the `.cue`, a plain `.iso` made from it,
 the `game/` folder copied from it and a zip of that folder.
 
-## Existing releases
+## Git and releases
 
-When checked on 2026-12-28, the published 1.0.0 and 1.0.1 AppImages and the
-1.1.0 draft on GitHub contained the full game assets. Nothing was changed there.
-The assets are also still in the repository and its history.
+The assets are still tracked, though no build reads them. When checked on
+2026-12-28, the 1.0.0 and 1.0.1 releases and the 1.1.0 draft on GitHub contained
+the full assets; nothing was changed there.
+
+`tests/editor.lua`, `tests/walk_host.lua`, `tests/clzr_events.lua` and
+`tools/make_dos_recipe.py` still read `data/` and `mods/`, so they only work
+where those files are still on disk.
 
 ## Files
 
@@ -95,7 +103,8 @@ The assets are also still in the repository and its history.
 | `src/linux/dos.c` | builds the data from the DOS game |
 | `src/linux/xmi.c` | renders the music |
 | `src/linux/dialogs.c`, `src/windows/dialogs.c` | setup dialogs |
-| `linux/split.py` | separates what ships from what the player supplies |
+| `linux/stage.py` | stages what the Linux and Windows builds ship |
+| `tools/import_assets.c`, `tools/stage_romfs.py` | 3DS assets from the DOS zip |
 | `tools/make_dos_recipe.py` | regenerates the recipe when `data/` or `sound/` changes |
 | `linux/dos-recipe.txt` | where each output file comes from in the DOS game |
 | `third_party/tsf.h` | TinySoundFont (MIT) |

@@ -40,13 +40,12 @@ engines: $(EDITIONS:%=$(BUILD)/%/engine.exe)
 
 stage:
 	JY_BUILD=build/windows python3 ../linux/stage.py
-	JY_BUILD=build/windows python3 ../linux/split.py
 
 # One zip per edition, in ../build/windows.
 package: engines stage
 	python3 package.py
 
-$(BUILD)/%/resources.o: app.rc app.manifest icon.py ../meta/logo.png ../mods/clzr/data/dragon.png
+$(BUILD)/%/resources.o: app.rc app.manifest icon.py ../meta/logo.png
 	@mkdir -p $(@D)
 	python3 icon.py $* $(@D)/app.ico
 	$(WINDRES) -I$(@D) -I. app.rc -o $@

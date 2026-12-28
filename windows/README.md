@@ -17,7 +17,10 @@ canglong-zhuri-v<version>-windows-x86_64.zip
 
 ## Run
 
-Extract the whole zip, then run the `.exe` inside it. Needs 64-bit Windows;
+Extract the whole zip, then run the `.exe` inside it. It contains no game assets:
+on first run the original edition asks for the DOS game (its folder, a zip or a CD
+image) or `jinyong-legend-dos.zip`, and Canglong Zhuri asks for
+`canglong-zhuri-assets.zip`. Needs 64-bit Windows;
 saves under a non-English user name need Windows 10 1903 or later.
 
 | Key | Action |

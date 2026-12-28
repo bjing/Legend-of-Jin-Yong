@@ -10,3 +10,6 @@ dumps/
 games/
 __pycache__/
 发布视频/
+
+# The asset zips that 3DS builds are made from.
+assets/
