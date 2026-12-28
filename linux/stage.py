@@ -5,6 +5,7 @@ packaging tools, so both platforms load the same data.
 """
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import os
 import shutil
 import sys
 
@@ -42,6 +43,7 @@ def clzr(dest):
 
 if __name__ == "__main__":
     editions = {"original": original, "clzr": clzr}
+    out = ROOT / os.environ.get("JY_BUILD", "build/linux")
     for name in sys.argv[1:] or editions:
-        editions[name](ROOT / "build/linux" / name / "data")
-        print(f"Staged build/linux/{name}/data")
+        editions[name](out / name / "data")
+        print(f"Staged {out / name / 'data'}")

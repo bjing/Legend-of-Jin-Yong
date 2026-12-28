@@ -86,3 +86,14 @@ make -C linux appimage   # one AppImage per edition in build/appimage/
 
 See [linux/README.md](linux/README.md) for running the game, controls and system
 requirements.
+
+## Windows
+
+Cross-compiled on Linux. With Podman or Docker installed, from the project root:
+
+```sh
+make -C windows          # one zip per edition in build/windows/
+```
+
+See [windows/README.md](windows/README.md) for running the game, controls and
+system requirements.
