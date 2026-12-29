@@ -2132,30 +2132,26 @@ end
 
 --绘制一个带背景的白色方框，四角凹进
 function DrawBox(x1,y1,x2,y2,color)         --绘制一个带背景的白色方框
-    local s=4;
-    lib.Background(x1,y1+s,x1+s,y2-s,128);    --阴影，四角空出
-    lib.Background(x1+s,y1,x2-s,y2,128);
-    lib.Background(x2-s,y1+s,x2,y2-s,128);
+    --阴影，四角空出 (Background 不含右下边界)
+    lib.Background(x1+4,y1+1,x2-3,y1+3,128);
+    lib.Background(x1+1,y1+4,x2,y2-3,128);
+    lib.Background(x1+4,y2-3,x2-3,y2,128);
     local r,g,b=GetRGB(color);
     DrawBox_1(x1+1,y1+1,x2,y2,RGB(math.modf(r/2),math.modf(g/2),math.modf(b/2)));
     DrawBox_1(x1,y1,x2-1,y2-1,color);
 end
 
---绘制四角凹进的方框
-function DrawBox_1(x1,y1,x2,y2,color)       --绘制四角凹进的方框
-    local s=4;
-    lib.DrawRect(x1+s,y1,x2-s,y1,color);
-    lib.DrawRect(x2-s,y1,x2-s,y1+s,color);
-    lib.DrawRect(x2-s,y1+s,x2,y1+s,color);
-    lib.DrawRect(x2,y1+s,x2,y2-s,color);
-    lib.DrawRect(x2,y2-s,x2-s,y2-s,color);
-    lib.DrawRect(x2-s,y2-s,x2-s,y2,color);
-    lib.DrawRect(x2-s,y2,x1+s,y2,color);
-    lib.DrawRect(x1+s,y2,x1+s,y2-s,color);
-    lib.DrawRect(x1+s,y2-s,x1,y2-s,color);
-    lib.DrawRect(x1,y2-s,x1,y1+s,color);
-    lib.DrawRect(x1,y1+s,x1+s,y1+s,color);
-    lib.DrawRect(x1+s,y1+s,x1+s,y1,color);
+--绘制圆角方框，四角形状同原版DOS游戏
+function DrawBox_1(x1,y1,x2,y2,color)
+    lib.DrawRect(x1+4,y1,x2-4,y1,color);      --上下左右四条边
+    lib.DrawRect(x1+4,y2,x2-4,y2,color);
+    lib.DrawRect(x1,y1+4,x1,y2-4,color);
+    lib.DrawRect(x2,y1+4,x2,y2-4,color);
+    for _,c in ipairs({{x1,y1,1,1},{x2,y1,-1,1},{x1,y2,1,-1},{x2,y2,-1,-1}}) do
+        local x,y,sx,sy=c[1],c[2],c[3],c[4];
+        lib.DrawRect(x+3*sx,y+sy,x+3*sx,y+2*sy,color);
+        lib.DrawRect(x+sx,y+3*sy,x+2*sx,y+3*sy,color);
+    end
 end
 
 --显示阴影字符串
@@ -3078,35 +3074,33 @@ end
 --复杂版本对话
 --s 字符串，必须加上*作为分行，如果里面没有*,则会自动加上
 function TalkEx(s,headid,flag)          --复杂版本对话
-    local picw=100;       --最大头像图片宽高
-	local pich=100;
+    local picw=56;        --最大头像图片宽高
+	local pich=58;
 	local talkxnum=12;         --对话一行字数
 	local talkynum=3;          --对话行数
-	local dx=2;
-	local dy=2;
-    local boxpicw=picw+10;
-	local boxpich=pich+10;
-	local boxtalkw=12*CC.DefaultFont+10;
-	local boxtalkh=boxpich;
-
-    local talkBorder=(pich-talkynum*CC.DefaultFont)/(talkynum+1);
+	local dx=9;           --对话框离屏幕边缘的距离
+	local dy=10;
+	local gap=13;         --头像框与对话框的间距
+    local boxpicw=picw+2;
+	local boxpich=pich+2;
+	local talkPadX=12;    --文字离对话框左边的距离
+	local talkPadY=4;
+	local linePitch=CC.DefaultFont+1;
+	local boxtalkw=talkxnum*CC.DefaultFont+2*talkPadX;
+	local boxtalkh=talkynum*linePitch+2*talkPadY;
 
 	--显示头像和对话的坐标
-    local xy={ [0]={headx=dx,heady=dy,
-	                talkx=dx+boxpicw+2,talky=dy,
-					showhead=1},
-                   {headx=CC.ScreenW-1-dx-boxpicw,heady=CC.ScreenH-dy-boxpich,
-				    talkx=CC.ScreenW-1-dx-boxpicw-boxtalkw-2,talky= CC.ScreenH-dy-boxpich,
-					showhead=1},
-                   {headx=dx,heady=dy,
-				   talkx=dx+boxpicw+2,talky=dy,
-				   showhead=0},
-                   {headx=CC.ScreenW-1-dx-boxpicw,heady=CC.ScreenH-dy-boxpich,
-				   talkx=CC.ScreenW-1-dx-boxpicw-boxtalkw-2,talky= CC.ScreenH-dy-boxpich,
-					showhead=1},
-                   {headx=CC.ScreenW-1-dx-boxpicw,heady=dy,
-				    talkx=CC.ScreenW-1-dx-boxpicw-boxtalkw-2,talky=dy,showhead=1},
-                   {headx=dx,heady=CC.ScreenH-dy-boxpich,talkx=dx+boxpicw+2,talky=CC.ScreenH-dy-boxpich,showhead=1}, }
+	local left,top=dx,dy;
+	local right,bottom=CC.ScreenW-1-dx,CC.ScreenH-1-dy;
+	local headR,headB=right-boxpicw,bottom-boxpich;       --靠右/靠下时头像框坐标
+	local talkL,talkR=left+boxpicw+gap,headR-gap-boxtalkw; --对话框在头像右侧/左侧
+	local talkB=bottom-boxtalkh;
+    local xy={ [0]={headx=left,heady=top,talkx=talkL,talky=top,showhead=1},
+                   {headx=headR,heady=headB,talkx=talkR,talky=talkB,showhead=1},
+                   {headx=left,heady=top,talkx=talkL,talky=top,showhead=0},
+                   {headx=headR,heady=headB,talkx=talkR,talky=talkB,showhead=1},
+                   {headx=headR,heady=top,talkx=talkR,talky=top,showhead=1},
+                   {headx=left,heady=headB,talkx=talkL,talky=talkB,showhead=1}, }
 
     if flag<0 or flag>5 then
         flag=0;
@@ -3134,20 +3128,20 @@ function TalkEx(s,headid,flag)          --复杂版本对话
             if headid>=0 then
                 DrawBox(xy[flag].headx, xy[flag].heady, xy[flag].headx + boxpicw, xy[flag].heady + boxpich,C_WHITE);
 				local w,h=lib.PicGetXY(1,headid*2);
-                local x=(picw-w)/2;
-				local y=(pich-h)/2;
-				lib.PicLoadCache(1,headid*2,xy[flag].headx+5+x,xy[flag].heady+5+y,1);
+                local x=math.floor((picw-w)/2);
+				local y=math.floor((pich-h)/2);
+				lib.PicLoadCache(1,headid*2,xy[flag].headx+1+x,xy[flag].heady+1+y,1);
             end
             DrawBox(xy[flag].talkx, xy[flag].talky, xy[flag].talkx +boxtalkw, xy[flag].talky + boxtalkh,C_WHITE);
         end
         endp=string.find(s,"*",startp);
         if endp==nil then
-            DrawString(xy[flag].talkx + 5, xy[flag].talky + 5+talkBorder + dy * (CC.DefaultFont+talkBorder),string.sub(s,startp),C_WHITE,CC.DefaultFont);
+            DrawString(xy[flag].talkx + talkPadX, xy[flag].talky + talkPadY + dy * linePitch,string.sub(s,startp),C_WHITE,CC.DefaultFont);
             ShowScreen();
             WaitKey();
             break;
         else
-            DrawString(xy[flag].talkx + 5, xy[flag].talky + 5+talkBorder + dy * (CC.DefaultFont+talkBorder),string.sub(s,startp,endp-1),C_WHITE,CC.DefaultFont);
+            DrawString(xy[flag].talkx + talkPadX, xy[flag].talky + talkPadY + dy * linePitch,string.sub(s,startp,endp-1),C_WHITE,CC.DefaultFont);
         end
         dy=dy+1;
         startp=endp+1;
