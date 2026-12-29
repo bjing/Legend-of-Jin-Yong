@@ -360,7 +360,9 @@ static bool Record(Source *source, const char *name, unsigned number, Buffer *re
     const Buffer *ends = Load(source, index), *data = Load(source, name);
     if (!ends || !data || number >= ends->size / 4) return false;
     const size_t start = number ? Get32(ends->data + 4 * (number - 1)) : 0;
-    const size_t end = Get32(ends->data + 4 * number);
+    size_t end = Get32(ends->data + 4 * number);
+    // The DOS game writes 0 for the end of a bank's last record.
+    if (!end && number + 1 == ends->size / 4) end = data->size;
     if (start > end || end > data->size) return false;
     record->data = data->data + start;
     record->size = end - start;
