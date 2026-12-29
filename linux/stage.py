@@ -41,13 +41,15 @@ def config(code, edition):
     # The engine runs from inside the data directory, not from a RomFS mount.
     text = replace_once(text, 'CONFIG.CurrentPath ="romfs:/"', 'CONFIG.CurrentPath =""')
     if edition == "original":
-        # The asset zip brings SimSun. From a plain DOS copy text uses the game's
-        # own font (src/linux/dosfont.c), and this one covers what that lacks.
+        # The asset zip brings SimSun. From a plain DOS copy Traditional text uses
+        # the game's own font (src/linux/dosfont.c), and bkai00mp covers what that
+        # lacks. bkai00mp is missing many Simplified characters, so those use Unifont.
         font = 'CONFIG.FontName=CONFIG.CurrentPath .."font/simsun.ttf";'
         text = replace_once(text, font, font + '\n'
                             'local simsun=io.open(CONFIG.FontName,"rb");\n'
                             'if simsun then simsun:close() '
-                            'else CONFIG.FontName=CONFIG.CurrentPath .."font/bkai00mp.ttf" end')
+                            'else CONFIG.FontName=CONFIG.CurrentPath .."font/bkai00mp.ttf"; '
+                            'CONFIG.SimplifiedFontName=CONFIG.CurrentPath .."font/unifont.otf" end')
     # There is no 3DS save to import.
     text += "\nCONFIG.SkipLegacyImport = true\n"
     (code / "config.lua").write_bytes(text.encode("utf-8"))
@@ -70,7 +72,8 @@ def stage(build, edition):
     for folder in ORIGINAL_FOLDERS:
         for path in sorted((ROOT / folder).glob("*.lua")):
             script(path.relative_to(ROOT).as_posix(), code)
-    copy(ROOT / "font/bkai00mp.ttf", code / "font/bkai00mp.ttf")
+    for name in ("bkai00mp.ttf", "unifont.otf", "unifont-LICENSE.txt"):
+        copy(ROOT / "font" / name, code / "font" / name)
     copy(ROOT / "linux/dos-recipe.txt", code / "setup/dos-recipe.txt")
     copy(SOUNDFONT, code / "setup/soundfont.sf2")
     copy(SOUNDFONT.parent / "copyright", code / "setup/soundfont-copyright.txt")

@@ -191,16 +191,71 @@ local function drawTitleScreen()
     DrawString(12,CC.ScreenH-24,"v"..CONFIG.Version,RGB(255,222,151),16)
 end
 
+-- 简繁切换。选择和存档放在一起，下次启动时沿用；config.lua 里的值只作默认值。
+local function languageFile()
+    return SavePath .. "language.txt"
+end
+
+local function loadLanguage()
+    local file = io.open(languageFile(), "rb")
+    if not file then return end
+    local value = tonumber(file:read(1) or "")
+    file:close()
+    if value == 0 or value == 1 then CC.OSCharSet = value end
+end
+
+--菜单项显示将要切换到的语言
+local function languageLabel()
+    return CC.OSCharSet == 0 and "繁体中文" or "简体中文"
+end
+
+local function toggleLanguage()
+    CC.OSCharSet = 1 - CC.OSCharSet
+    --写入失败时，本次运行仍使用新语言。
+    local ok, err = pcall(function()
+        local file = assert(io.open(languageFile(), "wb"))
+        assert(file:write(tostring(CC.OSCharSet)))
+        assert(file:close())
+        lib.CommitSave()
+    end)
+    if not ok then lib.Debug("Save language: " .. tostring(err)) end
+end
+
+function Menu_Language()
+    toggleLanguage()
+    return 1;       --关闭全部菜单，重新打开时使用新语言
+end
+
+--两版各自的 jymodify.lua 都会替换系统菜单，所以在 SetModify 之后在这里统一定义。
+local function systemMenu()
+    local menu={ {"读取进度",Menu_ReadRecord,1},
+                 {"保存进度",Menu_SaveRecord,1},
+                 {JY.EnableMusic==0 and "打开音乐" or "关闭音乐",Menu_SetMusic,1},
+                 {JY.EnableSound==0 and "打开音效" or "关闭音效",Menu_SetSound,1},
+                 {"全屏切换",Menu_FullScreen,1},
+                 {languageLabel(),Menu_Language,1},
+                 {"离开游戏",Menu_Exit,1},   };
+
+    local r=ShowMenu(menu,#menu,0,CC.MainSubMenuX,CC.MainSubMenuY,0,0,1,1,CC.DefaultFont,C_ORANGE, C_WHITE);
+    if r == 0 then
+        return 0;
+    elseif r<0 then   --要退出全部菜单，
+        return 1;
+    end
+end
+
 function JY_Main_sub()        --真正的游戏主程序入口
     IncludeFile();         --导入其他模块
     SetGlobalConst();    --设置全程变量CC, 程序使用的常量
     SetGlobal();         --设置全程变量JY
+    loadLanguage();
 
     for id = 1, 3 do
         local ok, err = pcall(importLegacySlot, id)
         if not ok then lib.Debug("Save import " .. id .. ": " .. tostring(err)) end
     end
     SetModify();         --设置对函数的修改，定义新的物品，事件等等
+    Menu_System=systemMenu;
 
     --禁止访问全程变量
     setmetatable(_G,{ __newindex =function (_,n)
@@ -230,6 +285,7 @@ function JY_Main_sub()        --真正的游戏主程序入口
     local menu={
         {"重新开始",nil,1},
         {"载入进度",nil,1},
+        {languageLabel(),nil,1},
         {"离开游戏",nil,1},
     }
     local menux=(CC.ScreenW-4*CC.StartMenuFontSize-2*CC.MenuBorderPixel)/2
@@ -243,6 +299,7 @@ function JY_Main_sub()        --真正的游戏主程序入口
     local menuReturn, slot
     while true do
         menuReturn=ShowMenu(menu,#menu,0,menux,menuY,0,0,0,0,CC.StartMenuFontSize,C_STARTMENU,C_RED)
+        if menu[3][3] == 2 then menu[3][3]=1 end
         if menuReturn == 1 then
             Cls();
             DrawString(menux,CC.StartMenuY,"请稍候...",C_RED,CC.StartMenuFontSize);
@@ -261,6 +318,11 @@ function JY_Main_sub()        --真正的游戏主程序入口
                           CC.StartMenuY,0,0,0,1,CC.StartMenuFontSize,C_STARTMENU, C_RED)
             if slot > 0 then break end
             menu[2][3]=2           --返回后仍选中“载入进度”
+        elseif menuReturn == 3 then
+            toggleLanguage()
+            menu[3][1]=languageLabel()
+            if menu[2][3] == 2 then menu[2][3]=1 end
+            menu[3][3]=2           --切换后仍选中语言项
         else
             break
         end
@@ -295,7 +357,7 @@ function JY_Main_sub()        --真正的游戏主程序入口
 		ShowScreen();
 		JY.Status=GAME_FIRSTMMAP;
 
-	elseif menuReturn == 3 then
+	elseif menuReturn == 4 then
         return ;
 	end
 	lib.LoadPicture("",0,0);
@@ -2100,7 +2162,8 @@ end
 function DrawString(x,y,str,color,size)         --显示阴影字符串
 --    local r,g,b=GetRGB(color);
 --    lib.DrawStr(x+1,y+1,str,RGB(math.modf(r/2),math.modf(g/2),math.modf(b/2)),size,CC.FontName,CC.SrcCharSet,CC.OSCharSet);
-    lib.DrawStr(x,y,str,color,size,CC.FontName,CC.SrcCharSet,CC.OSCharSet);
+    local font=CC.OSCharSet==0 and CONFIG.SimplifiedFontName or CC.FontName;
+    lib.DrawStr(x,y,str,color,size,font,CC.SrcCharSet,CC.OSCharSet);
 end
 
 --显示带框的字符串
@@ -3160,6 +3223,8 @@ function ReadTalk(talkid)            --从文件读取一条对话
     p:seek("set",id1);
 	local talk=p:read("*line");
 	p:close();
+    --对白以 CRLF 分行。Unifont 会把残留的 \r 画成方框。
+    if talk then talk=(string.gsub(talk,"\r$","")) end
 
 	return talk;
 

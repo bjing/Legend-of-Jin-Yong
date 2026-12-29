@@ -105,6 +105,49 @@ TTF_Font *GetFont(const char *filename,int size)
 
 }
 
+// 对白里残留的繁体和旧字形，码表不会转换，简体显示时在这里替换。
+static const Uint16 variants[][2] = {
+    {0x9EBD, 0x4E48},  // 麽 么
+    {0x5F8C, 0x540E},  // 後 后
+    {0x65BC, 0x4E8E},  // 於 于
+    {0x9D70, 0x96D5},  // 鵰 雕
+    {0x5690, 0x5C1D},  // 嚐 尝
+    {0x5169, 0x4E24},  // 兩 两
+    {0x939A, 0x9524},  // 鎚 锤
+    {0x5C4D, 0x5C38},  // 屍 尸
+    {0x6642, 0x65F6},  // 時 时
+    {0x9573, 0x9556},  // 镳 镖
+    {0x7260, 0x5B83},  // 牠 它
+    {0x6607, 0x5347},  // 昇 升
+    {0x617E, 0x6B32},  // 慾 欲
+    {0x7D2E, 0x624E},  // 紮 扎
+    {0x5D11, 0x6606},  // 崑 昆
+    {0x8C3F, 0x6EAA},  // 谿 溪
+    {0x7343, 0x5446},  // 獃 呆
+    {0x95B0, 0x960E},  // 閰 阎
+    {0x7652, 0x6108},  // 癒 愈
+    {0x6DE9, 0x51CC},  // 淩 凌
+    {0x6BAD, 0x50F5},  // 殭 僵
+    {0x6425, 0x6376},  // 搥 捶
+    {0x5FB5, 0x5F81},  // 徵 征
+};
+
+static void SimplifyVariants(Uint16 *text)
+{
+    for (int i = 0; text[i]; i++) {
+        const Uint16 c = text[i], next = text[i + 1], prev = i ? text[i - 1] : 0;
+        for (size_t j = 0; j < sizeof(variants) / sizeof(variants[0]); j++)
+            if (c == variants[j][0]) text[i] = variants[j][1];
+        // 以下几个字只在特定词语里替换
+        if (c == 0x4E7E && next != 0x5764 && next != 0x9686) text[i] = 0x5E72;       // 乾净，保留乾坤、乾隆
+        if (c == 0x85C9 && (next == 0x53E3 || next == 0x6B64)) text[i] = 0x501F;       // 藉口、藉此
+        if (c == 0x77AD && next == 0x89E3) text[i] = 0x4E86;                        // 瞭解
+        if (c == 0x8986 && prev == 0x53CD) text[i] = 0x590D;                             // 反覆
+        if (c == 0x5412 && prev == 0x53F1) text[i] = 0x54A4;                           // 叱吒，保留哪吒
+        if (c == 0x751A && next == 0x9EBD) text[i] = 0x4EC0;                          // 甚麽
+    }
+}
+
 // 写字符串
 // x,y 坐标
 // str 字符串
@@ -168,6 +211,9 @@ int JY_DrawStr(int x, int y, const char *str,int color,int size,const char *font
 	}
 
 	 
+	if(OScharset==0)
+		SimplifyVariants((Uint16*)tmp2);
+
 	if(g_Rotate==0){
 		rect=g_Surface->clip_rect; 
 	}
