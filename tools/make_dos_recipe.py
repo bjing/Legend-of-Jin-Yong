@@ -25,8 +25,12 @@ END_TOP, END_BOTTOM = 220, 0
 
 def records(grp, idx):
     data, index = grp.read_bytes(), idx.read_bytes()
+    ends = [end for end, in struct.iter_unpack("<I", index[:len(index) // 4 * 4])]
+    # The DOS game writes 0 for the end of a bank's last record.
+    if ends and not ends[-1]:
+        ends[-1] = len(data)
     start = 0
-    for end, in struct.iter_unpack("<I", index[:len(index) // 4 * 4]):
+    for end in ends:
         yield data[start:end]
         start = end
 
